@@ -100,6 +100,11 @@ export const DEFAULT_PROVIDERS: Record<string, ProviderConfig> = {
     apiKey: 'env:GEMINI_API_KEY',
     baseURL: 'env:GOOGLE_GENERATIVE_AI_BASE_URL',
   },
+  meta: {
+    type: 'openai',
+    apiKey: 'env:META_API_KEY',
+    baseURL: 'https://api.meta.ai/v1',
+  },
   local: {
     type: 'openai',
     apiKey: 'local',
@@ -298,6 +303,7 @@ export const configFileTemplate = {
     anthropic: { apiKey: 'env:ANTHROPIC_API_KEY' },
     openai: { apiKey: 'env:OPENAI_API_KEY' },
     google: { apiKey: 'env:GEMINI_API_KEY' },
+    meta: { apiKey: 'env:META_API_KEY' },
     local: { baseURL: 'http://127.0.0.1:11434/v1' },
   },
 };

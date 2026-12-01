@@ -23,7 +23,7 @@ export function createProvider(
       return new GoogleProvider(id, config, fetchImpl);
     case 'openai': {
       const baseURL = config.baseURL ?? 'https://api.openai.com/v1';
-      const isCloud = /api\.openai\.com|openrouter\.ai|api\.groq\.com|api\.mistral\.ai|api\.together\.xyz|api\.deepseek\.com/.test(
+      const isCloud = /api\.openai\.com|api\.meta\.ai|openrouter\.ai|api\.groq\.com|api\.mistral\.ai|api\.together\.xyz|api\.deepseek\.com/.test(
         baseURL,
       );
       if (!config.apiKey && isCloud) {

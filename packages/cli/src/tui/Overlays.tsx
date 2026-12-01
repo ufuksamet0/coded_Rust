@@ -328,6 +328,14 @@ const PROVIDERS: ProviderOption[] = [
     type: 'google',
   },
   {
+    id: 'meta',
+    name: 'Meta',
+    description: 'Muse Spark, Ember and Wonder',
+    env: 'META_API_KEY',
+    defaultModel: 'meta/muse-spark-1.2-contributor',
+    type: 'openai',
+  },
+  {
     id: 'local',
     name: 'Local / Ollama',
     description: 'Any OpenAI-compatible server on your machine',

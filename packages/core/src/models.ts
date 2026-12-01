@@ -37,6 +37,15 @@ export const MODEL_CATALOG: ModelInfo[] = [
   { id: 'gemini-2.5-flash', provider: 'google', label: 'Gemini 2.5 Flash', contextWindow: 1_000_000, maxOutput: 16_000 },
   { id: 'gemini-2.0-flash', provider: 'google', label: 'Gemini 2.0 Flash', contextWindow: 1_000_000, maxOutput: 8_192 },
 
+  // Meta (OpenAI-compatible endpoint)
+  { id: 'muse-spark-1.3-contributor', provider: 'meta', label: 'Muse Spark 1.3 Contributor', contextWindow: 128_000, recommended: true },
+  { id: 'muse-spark-1.3', provider: 'meta', label: 'Muse Spark 1.3', contextWindow: 128_000 },
+  { id: 'muse-spark-1.2-contributor', provider: 'meta', label: 'Muse Spark 1.2 Contributor', contextWindow: 128_000 },
+  { id: 'muse-spark-1.2', provider: 'meta', label: 'Muse Spark 1.2', contextWindow: 128_000 },
+  { id: 'muse-spark-1.1', provider: 'meta', label: 'Muse Spark 1.1', contextWindow: 128_000 },
+  { id: 'muse-ember-1.0', provider: 'meta', label: 'Muse Ember 1.0', contextWindow: 128_000 },
+  { id: 'muse-wonder-1.0', provider: 'meta', label: 'Muse Wonder 1.0', contextWindow: 128_000 },
+
   // Local (served through an OpenAI-compatible endpoint such as Ollama)
   { id: 'qwen2.5-coder:32b', provider: 'local', label: 'Qwen2.5 Coder 32B', contextWindow: 32_768, local: true },
   { id: 'qwen2.5-coder:7b', provider: 'local', label: 'Qwen2.5 Coder 7B', contextWindow: 32_768, local: true },
