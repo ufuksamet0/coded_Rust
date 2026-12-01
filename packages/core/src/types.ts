@@ -92,6 +92,9 @@ export interface ToolDefinition {
 export type PermissionPolicy = 'allow' | 'ask' | 'deny';
 
 export type PermissionCategory = 'read' | 'write' | 'shell' | 'network';
+// NOTE: no built-in tool currently uses the 'network' category (providers call
+// the network directly). It is reserved for future web-fetch tools; plan-mode
+// 'network: deny' takes effect as soon as such a tool is registered.
 
 export interface PermissionRequest {
   tool: string;

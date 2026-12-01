@@ -4,13 +4,13 @@
   "description": "Coded — an AI coding agent desktop app",
   "license": "MIT",
   "type": "module",
-  "main": "dist/main/index.js",
+  "main": "out/main/index.js",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
     "preview": "electron-vite preview",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
-    "lint": "eslint src --ext ts,tsx"
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.renderer.json --noEmit",
+    "dist": "electron-builder"
   },
   "dependencies": {
     "@coded/core": "workspace:*",
@@ -38,7 +38,8 @@
       "output": "dist-electron"
     },
     "files": [
-      "dist/**/*"
+      "out/**/*",
+      "package.json"
     ],
     "mac": {
       "category": "public.app-category.developer-tools",
@@ -47,8 +48,7 @@
           "target": "dmg",
           "arch": ["x64", "arm64"]
         }
-      ],
-      "icon": "public/icon.icns"
+      ]
     },
     "win": {
       "target": [
@@ -56,8 +56,7 @@
           "target": "nsis",
           "arch": ["x64", "ia32"]
         }
-      ],
-      "icon": "public/icon.ico"
+      ]
     },
     "linux": {
       "target": [
@@ -66,8 +65,7 @@
           "arch": ["x64", "arm64"]
         }
       ],
-      "category": "Development",
-      "icon": "public/icon.png"
+      "category": "Development"
     },
     "nsis": {
       "oneClick": false,

@@ -1,5 +1,6 @@
 import path from 'node:path';
 import os from 'node:os';
+import fs from 'node:fs';
 import { CodedError } from '../errors.js';
 
 export function expandHome(input: string): string {
@@ -37,7 +38,49 @@ export function resolveInside(workspace: string, input: string): string {
       'permission',
     );
   }
+  // A symlink inside the workspace could point outside of it. Compare the
+  // real paths as well so tools cannot escape through symlinks.
+  try {
+    const realWorkspace = realpathIfExists(workspace);
+    const realTarget = realpathIfExists(resolved);
+    if (!isInside(realWorkspace, realTarget)) {
+      throw new CodedError(
+        `Path "${input}" resolves outside the workspace (${workspace}). Refusing to access it.`,
+        'permission',
+      );
+    }
+  } catch (error) {
+    if (error instanceof CodedError) throw error;
+    // If the filesystem cannot be inspected, fall back to the lexical check above.
+  }
   return resolved;
+}
+
+/**
+ * realpath, but tolerant of paths that do not exist yet (e.g. a file about
+ * to be created): resolve the nearest existing ancestor instead.
+ */
+function realpathIfExists(candidate: string): string {
+  try {
+    return fs.realpathSync(candidate);
+  } catch {
+    // Not found or unreadable — walk up to the nearest existing ancestor.
+  }
+  let current = candidate;
+  const remainder: string[] = [];
+  for (;;) {
+    const parent = path.dirname(current);
+    if (parent === current) {
+      // Filesystem root: nothing more to resolve.
+      return path.resolve(candidate);
+    }
+    remainder.unshift(path.basename(current));
+    try {
+      return path.join(fs.realpathSync(parent), ...remainder);
+    } catch {
+      current = parent;
+    }
+  }
 }
 
 export function relativeDisplay(workspace: string, absolute: string): string {

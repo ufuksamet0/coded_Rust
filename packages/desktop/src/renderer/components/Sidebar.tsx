@@ -1,11 +1,7 @@
-import React from 'react';
-
 interface SidebarProps {
   workspace: string;
   modelRef: string;
   mode: { id: string; name: string; description: string } | null;
-  onModelChange: (model: string) => void;
-  onModeChange: (mode: { id: string; name: string; description: string }) => void;
   onNewWorkspace: () => void;
   onOpenSettings: () => void;
   onOpenSessions: () => void;
@@ -17,8 +13,6 @@ export function Sidebar({
   workspace,
   modelRef,
   mode,
-  onModelChange,
-  onModeChange,
   onNewWorkspace,
   onOpenSettings,
   onOpenSessions,

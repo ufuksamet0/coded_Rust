@@ -1,4 +1,3 @@
-import React from 'react';
 import { Markdown } from './Markdown';
 
 interface TranscriptItem {
@@ -13,6 +12,9 @@ interface TranscriptItem {
   diff?: string;
   tone?: 'info' | 'success' | 'warning';
   hint?: string;
+  workspace?: string;
+  model?: string;
+  version?: string;
 }
 
 interface TranscriptProps {

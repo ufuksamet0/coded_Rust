@@ -103,6 +103,8 @@ export class OpenAiProvider implements Provider {
     const pending = new Map<number, { id: string; name: string; arguments: string }>();
     let stopReason = 'stop';
     let emittedDone = false;
+    let sawUsage = false;
+    let textChars = 0;
 
     try {
       for await (const event of readSse(response.body)) {
@@ -117,6 +119,7 @@ export class OpenAiProvider implements Provider {
           throw new CodedError(`${this.name}: ${chunk.error.message}`, 'provider');
         }
         if (chunk.usage) {
+          sawUsage = true;
           yield {
             type: 'usage',
             usage: {
@@ -127,7 +130,10 @@ export class OpenAiProvider implements Provider {
         }
         for (const choice of chunk.choices ?? []) {
           const delta = choice.delta;
-          if (delta?.content) yield { type: 'text', delta: delta.content };
+          if (delta?.content) {
+            textChars += delta.content.length;
+            yield { type: 'text', delta: delta.content };
+          }
           for (const call of delta?.tool_calls ?? []) {
             const index = call.index ?? 0;
             const existing = pending.get(index) ?? { id: '', name: '', arguments: '' };
@@ -160,6 +166,23 @@ export class OpenAiProvider implements Provider {
 
     if (!emittedDone) {
       emittedDone = true;
+      // Servers other than api.openai.com (Ollama, LM Studio, …) usually do
+      // not send usage. Fall back to a rough character-based estimate so the
+      // UI token counters and context budgeting still work.
+      if (!sawUsage && textChars > 0) {
+        let inputChars = request.system.length;
+        for (const message of request.messages) {
+          if (message.role === 'user' || message.role === 'assistant') inputChars += message.content.length;
+          else inputChars += message.result.content.length;
+        }
+        yield {
+          type: 'usage',
+          usage: {
+            inputTokens: Math.ceil(inputChars / 4),
+            outputTokens: Math.ceil(textChars / 4),
+          },
+        };
+      }
       yield { type: 'done', stopReason: pending.size > 0 ? 'tool_calls' : stopReason };
     }
   }

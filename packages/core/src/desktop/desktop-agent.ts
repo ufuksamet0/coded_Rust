@@ -1,15 +1,7 @@
-import { Agent, ProviderRegistry, type AgentEvent, type CodedConfig, type ModeDefinition, getMode, parseModelRef, contextWindowFor } from '../index.js';
-import { configDir, sessionsDir, projectKey, normalizeWorkspace } from '../utils/paths.js';
-import { SessionStore } from '../agent/session.js';
-import { createToolRegistry } from '../tools/index.js';
-import { PermissionEngine } from '../permissions.js';
-import { buildSystemPrompt } from '../agent/prompt.js';
-import { estimateTokens, truncateMiddle } from '../utils/text.js';
-import { CodedError, errorMessage, isAbortError } from '../errors.js';
-import type { ChatMessage, ToolCall, ToolResult, ToolDefinition, Usage, Provider, ConfirmFn } from '../types.js';
-import { fileURLToPath } from 'node:url';
-
-const __dirname = fileURLToPath(new URL('.', import.meta.url));
+import { Agent, ProviderRegistry, type AgentEvent, type CodedConfig, type ModeDefinition, getMode } from '../index.js';
+import { normalizeWorkspace } from '../utils/paths.js';
+import { CodedError, errorMessage } from '../errors.js';
+import type { ChatMessage } from '../types.js';
 
 export interface CreateAgentOptions {
   workspace: string;
@@ -32,6 +24,7 @@ export interface AgentHandle {
   destroy: () => Promise<void>;
   run: (input: string) => Promise<void>;
   abort: () => void;
+  updateMode: (mode: ModeDefinition) => void;
   getMessages: () => ChatMessage[];
 }
 
@@ -50,6 +43,7 @@ export function createAgent(options: CreateAgentOptions): AgentHandle {
     destroy: () => desktopAgent.destroy(),
     run: (input) => desktopAgent.run(input),
     abort: () => desktopAgent.abort(),
+    updateMode: (mode) => desktopAgent.updateMode(mode),
     getMessages: () => desktopAgent.getMessages(),
   };
 }
@@ -138,6 +132,10 @@ class DesktopAgent {
       this.pendingConfirm('deny');
       this.pendingConfirm = null;
     }
+  }
+
+  updateMode(mode: ModeDefinition): void {
+    this.agent.updateMode(mode);
   }
 
   async destroy(): Promise<void> {

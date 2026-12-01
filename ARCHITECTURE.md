@@ -245,6 +245,8 @@ pnpm --filter @coded/cli build
 
 ```bash
 pnpm --filter @coded/desktop build
+# Dev/build output at packages/desktop/out/
+pnpm --filter @coded/desktop dist
 # Packaged app at packages/desktop/dist-electron/
 ```
 

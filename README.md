@@ -27,14 +27,16 @@ An open-source, model-agnostic AI coding assistant for the terminal and desktop.
 
 ```bash
 # Clone and install
-git clone https://github.com/yourusername/coded.git
+git clone https://github.com/ufuksamet0/coded.git
 cd coded
 pnpm install
 
 # Build all packages
 pnpm run build
 
-# Run CLI
+# Link the CLI globally (optional, enables the `coded` command)
+pnpm --filter @coded/cli link --global
+# ...or run without linking:
 pnpm --filter @coded/cli start
 
 # Run Desktop app
@@ -226,9 +228,6 @@ pnpm run typecheck
 
 # Format code
 pnpm run format
-
-# Lint
-pnpm run lint
 
 # Build all packages
 pnpm run build

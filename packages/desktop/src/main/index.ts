@@ -3,7 +3,9 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createAgent, type AgentHandle, type CreateAgentOptions } from '@coded/core/desktop/desktop-agent.js';
 import { loadConfig } from '@coded/core';
+import { SessionStore } from '@coded/core/agent/session.js';
 import { configDir, normalizeWorkspace, resolveInside } from '@coded/core/utils/paths.js';
+import { saveProviderConfig, saveThemeConfig } from './config-store.js';
 import Store from 'electron-store';
 import { safeStorage } from 'electron';
 
@@ -137,6 +139,25 @@ ipcMain.handle('app:add-recent-workspace', (_event, workspace: string) => {
   setStoreValue('recentWorkspaces', filtered.slice(0, 10));
 });
 
+ipcMain.handle(
+  'app:save-provider',
+  async (_event, providerId: string, setup: { apiKey?: string; baseURL?: string }) => {
+    saveProviderConfig(providerId, setup);
+  },
+);
+
+ipcMain.handle('app:save-theme', async (_event, theme: 'dark' | 'light') => {
+  saveThemeConfig(theme);
+});
+
+ipcMain.handle('sessions:list', async (_event, workspace: string) => {
+  return new SessionStore(normalizeWorkspace(workspace)).list();
+});
+
+ipcMain.handle('sessions:load', async (_event, workspace: string, id: string) => {
+  return new SessionStore(normalizeWorkspace(workspace)).load(id);
+});
+
 ipcMain.handle('app:pick-workspace', async () => {
   if (!mainWindow) return null;
   const result = await dialog.showOpenDialog(mainWindow, {
@@ -199,6 +220,11 @@ ipcMain.handle('agent:get-messages', async (_event, agentId: number) => {
   return handle?.getMessages() ?? [];
 });
 
+ipcMain.handle('agent:update-mode', async (_event, agentId: number, mode: unknown) => {
+  const handle = agents.get(agentId);
+  handle?.updateMode(mode as import('@coded/core').ModeDefinition);
+});
+
 ipcMain.handle('agent:answer-permission', async (_event, agentId: number, answer: 'allow' | 'always' | 'deny') => {
   const agent = desktopAgents.get(agentId);
   agent?.answerPermission(answer);
@@ -211,8 +237,10 @@ ipcMain.handle('fs:read', async (_event, workspace: string, path: string) => {
 });
 
 ipcMain.handle('fs:write', async (_event, workspace: string, path: string, content: string) => {
-  const { writeFile } = await import('node:fs/promises');
+  const { mkdir, writeFile } = await import('node:fs/promises');
+  const { dirname } = await import('node:path');
   const fullPath = resolveInside(normalizeWorkspace(workspace), path);
+  await mkdir(dirname(fullPath), { recursive: true });
   await writeFile(fullPath, content, 'utf8');
 });
 
@@ -229,12 +257,24 @@ ipcMain.handle('fs:list', async (_event, workspace: string, path: string) => {
 
 ipcMain.handle('shell:execute', async (_event, workspace: string, command: string, args: string[]) => {
   const { spawn } = await import('node:child_process');
-  return new Promise((resolve) => {
-    const proc = spawn(command, args, { cwd: normalizeWorkspace(workspace), shell: true });
+  if (typeof command !== 'string' || !command.trim()) throw new Error('No command provided.');
+  if (command.length > 8000) throw new Error('Command too long.');
+  const safeArgs = Array.isArray(args) ? args.filter((a) => typeof a === 'string').slice(0, 50) : [];
+  return new Promise((resolve, reject) => {
+    const proc = spawn(command, safeArgs, { cwd: normalizeWorkspace(workspace), shell: false, timeout: 120_000 });
     let stdout = '';
     let stderr = '';
-    proc.stdout.on('data', (d) => (stdout += d.toString()));
-    proc.stderr.on('data', (d) => (stderr += d.toString()));
+    const append = (current: string, chunk: unknown): string => {
+      if (current.length >= 300_000) return current;
+      return current + String(chunk);
+    };
+    proc.stdout.on('data', (d) => {
+      stdout = append(stdout, d);
+    });
+    proc.stderr.on('data', (d) => {
+      stderr = append(stderr, d);
+    });
+    proc.on('error', (error) => reject(error));
     proc.on('close', (code) => resolve({ code: code ?? 0, stdout, stderr }));
   });
 });

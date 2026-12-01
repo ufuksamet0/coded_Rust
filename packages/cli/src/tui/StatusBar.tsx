@@ -21,7 +21,7 @@ export function StatusBar({
   inputTokens: number;
   outputTokens: number;
   busy: boolean;
-  status: 'thinking' | 'streaming' | 'tool' | 'permission';
+  status: 'idle' | 'thinking' | 'streaming' | 'tool' | 'permission';
   running?: RunningTool;
   elapsedMs: number;
   spinner: string;

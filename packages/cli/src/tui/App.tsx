@@ -36,7 +36,7 @@ import {
   SetupOverlay,
   type SetupResult,
 } from './Overlays.js';
-import { theme, spinnerFrames } from './theme.js';
+import { theme, applyTheme, spinnerFrames } from './theme.js';
 import { formatTokens, summarizeCall, toolStats, uid } from './format.js';
 import type {
   RunningTool,
@@ -98,6 +98,10 @@ export function App(props: AppProps): React.JSX.Element {
   const [staticKey, setStaticKey] = useState(0);
   const [clearSignal, setClearSignal] = useState(0);
   const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    applyTheme(config.ui.theme);
+  }, [config.ui.theme]);
 
   const agentRef = useRef<Agent | null>(null);
   const abortRef = useRef<AbortController | null>(null);
@@ -464,12 +468,9 @@ export function App(props: AppProps): React.JSX.Element {
       addNotice('Nothing to compact yet.');
       return;
     }
-    const keep = agent.messages.slice(-8);
-    while (keep[0]?.role === 'tool') keep.shift();
-    agent.reset();
-    agent.messages.push(...keep);
+    const kept = agent.retainRecent(8);
     messagesRef.current = [...agent.messages];
-    addNotice(`Compacted context to ${keep.length} messages.`, 'success');
+    addNotice(`Compacted context to ${kept} messages.`, 'success');
   }, [addNotice]);
 
   const runCommand = useCallback(
@@ -651,7 +652,7 @@ export function App(props: AppProps): React.JSX.Element {
             inputTokens={tokens.inputTokens}
             outputTokens={tokens.outputTokens}
             busy={busy}
-            status={status === 'idle' ? 'thinking' : status}
+            status={status}
             running={running[running.length - 1]}
             elapsedMs={elapsed}
             spinner={spinner}

@@ -1384,3 +1384,83 @@ html, body, #root {
 ::-webkit-scrollbar-corner {
   background: var(--bg-primary);
 }
+/* Message bubbles — user and assistant are visually distinct */
+.message {
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+}
+
+.message.user {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--success);
+}
+
+.message.user .message-content {
+  padding-left: 0;
+}
+
+.message.assistant {
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid var(--accent);
+  padding-left: 11px;
+}
+
+.message.assistant .message-content {
+  padding-left: 0;
+}
+
+/* Settings modal content wrapper */
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-content .muted {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.theme-picker {
+  display: flex;
+  gap: 8px;
+}
+
+/* Animated spinners */
+@keyframes coded-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  display: inline-block;
+  animation: coded-spin 1s linear infinite;
+}
+
+/* Light theme — follows document.body[data-theme] set from config ui.theme */
+body[data-theme='light'] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f8fa;
+  --bg-tertiary: #eaeef2;
+  --bg-hover: #e6eaef;
+  --border-color: #d0d7de;
+  --border-bright: #afb8c1;
+  --text-primary: #1f2328;
+  --text-secondary: #42526b;
+  --text-muted: #59636e;
+  --accent: #5b4bd6;
+  --accent-hover: #4538b8;
+  --accent-muted: #e4e0fb;
+  --success: #1a7f37;
+  --success-muted: #dafbe1;
+  --warning: #9a6700;
+  --warning-muted: #fff8c5;
+  --error: #d1242f;
+  --error-muted: #ffebe9;
+  --code: #24292f;
+  --shadow-sm: 0 1px 2px rgba(31, 35, 40, 0.08);
+  --shadow-md: 0 4px 12px rgba(31, 35, 40, 0.12);
+  --shadow-lg: 0 8px 24px rgba(31, 35, 40, 0.16);
+}

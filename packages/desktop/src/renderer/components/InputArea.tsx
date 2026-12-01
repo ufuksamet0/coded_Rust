@@ -1,4 +1,4 @@
-import React, { useRef, useEffect, useState, useCallback } from 'react';
+import { useRef, useEffect, useState } from 'react';
 
 interface InputAreaProps {
   value: string;
@@ -57,8 +57,7 @@ export function InputArea({ value, onChange, onSubmit, disabled, placeholder }: 
       setShowCompletions(filtered.length > 0);
       setSelectedCompletion(0);
     } else if (atMatch) {
-      const query = atMatch[1].toLowerCase();
-      // Would show file completions here
+      // File mentions are not yet supported in the desktop app.
       setCompletions([]);
       setShowCompletions(false);
     } else {

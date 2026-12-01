@@ -1,5 +1,3 @@
-import React from 'react';
-
 interface StatusBarProps {
   mode: { id: string; name: string; description: string } | null;
   model: string;
@@ -29,9 +27,9 @@ export function StatusBar({ mode, model, tokens, status, busy }: StatusBarProps)
         <span className="model-badge">{model}</span>
       </div>
       <div className="status-center">
-        <span className={`status-indicator ${status}`}>
+        <span className={`status-indicator ${status}${busy ? ' busy' : ''}`}>
           <span className="status-dot"></span>
-          {statusLabels[status] || status}
+          {busy && status === 'idle' ? 'Working...' : statusLabels[status] || status}
         </span>
       </div>
       <div className="status-right">

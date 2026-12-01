@@ -15,11 +15,15 @@ contextBridge.exposeInMainWorld('api', {
     abort: (id: number) => ipcRenderer.send('agent:abort', id),
     destroy: (id: number) => ipcRenderer.invoke('agent:destroy', id),
     getMessages: (id: number) => ipcRenderer.invoke('agent:get-messages', id),
+    updateMode: (id: number, mode: unknown) => ipcRenderer.invoke('agent:update-mode', id, mode),
     onEvent: (id: number, callback: (event: any) => void) => {
       const channel = `agent:event:${id}`;
-      ipcRenderer.on(channel, (_e, event) => callback(event));
-      return () => ipcRenderer.off(channel, (_e, event) => callback(event));
+      const listener = (_e: unknown, event: any): void => callback(event);
+      ipcRenderer.on(channel, listener);
+      return () => ipcRenderer.off(channel, listener);
     },
+    answerPermission: (id: number, answer: 'allow' | 'always' | 'deny') =>
+      ipcRenderer.invoke('agent:answer-permission', id, answer),
   },
   fs: {
     read: (workspace: string, path: string) => ipcRenderer.invoke('fs:read', workspace, path),

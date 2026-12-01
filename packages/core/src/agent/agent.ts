@@ -94,6 +94,20 @@ export class Agent {
     this.totals = { inputTokens: 0, outputTokens: 0 };
   }
 
+  /**
+   * Drop old history down to the most recent messages without touching the
+   * usage totals, so the UI token counters stay consistent. Never leaves a
+   * tool result without its assistant tool call.
+   */
+  retainRecent(count: number): number {
+    if (this.messages.length <= count) return this.messages.length;
+    const keep = this.messages.slice(-count);
+    while (keep[0]?.role === 'tool') keep.shift();
+    this.messages.length = 0;
+    this.messages.push(...keep);
+    return this.messages.length;
+  }
+
   async *run(userText: string, signal?: AbortSignal): AsyncGenerator<AgentEvent, void, unknown> {
     if (this.busy) {
       yield { type: 'error', error: new CodedError('The agent is already running.', 'unknown') };

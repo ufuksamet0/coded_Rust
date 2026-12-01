@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { api } from './api';
+import { useState, useEffect, useCallback } from 'react';
+import { api, type DesktopAgentEvent, type SessionListItem } from './api';
 import { Transcript } from './components/Transcript';
 import { InputArea } from './components/InputArea';
 import { StatusBar } from './components/StatusBar';
@@ -10,9 +10,9 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { SessionListModal } from './components/SessionListModal';
 import { ModelPickerModal } from './components/ModelPickerModal';
 import { ModePickerModal } from './components/ModePickerModal';
-import type { ChatMessage, ToolCall, ToolResult, CodedConfig, ModeDefinition, AgentEvent } from '@coded/core';
+import type { ChatMessage, CodedConfig, ModeDefinition } from '@coded/core';
 
-interface TranscriptItem {
+export interface TranscriptItem {
   id: string;
   type: 'user' | 'assistant' | 'tool' | 'notice' | 'error' | 'banner';
   text?: string;
@@ -24,9 +24,41 @@ interface TranscriptItem {
   diff?: string;
   tone?: 'info' | 'success' | 'warning';
   hint?: string;
+  workspace?: string;
+  model?: string;
+  version?: string;
+}
+
+export interface PermissionRequestState {
+  tool: string;
+  category: string;
+  input: Record<string, unknown>;
+  summary: string;
+  diff?: string;
+  reason?: string;
+  warning?: string;
 }
 
 type OverlayType = 'settings' | 'sessions' | 'models' | 'modes' | null;
+
+const PROJECT_CONFIG_TEMPLATE = `{
+  "$schema": "https://coded.dev/config.schema.json",
+  "permissions": {
+    "allow": [],
+    "deny": []
+  },
+  "limits": {
+    "maxSteps": 40
+  }
+}
+`;
+
+function normalizeUsage(usage?: { inputTokens?: number; outputTokens?: number }): {
+  inputTokens: number;
+  outputTokens: number;
+} {
+  return { inputTokens: usage?.inputTokens ?? 0, outputTokens: usage?.outputTokens ?? 0 };
+}
 
 export function App() {
   const [workspace, setWorkspace] = useState<string>('');
@@ -40,62 +72,91 @@ export function App() {
   const [busy, setBusy] = useState(false);
   const [tokens, setTokens] = useState({ inputTokens: 0, outputTokens: 0 });
   const [overlay, setOverlay] = useState<OverlayType>(null);
-  const [permissionRequest, setPermissionRequest] = useState<any>(null);
+  const [permissionRequest, setPermissionRequest] = useState<PermissionRequestState | null>(null);
   const [agentId, setAgentId] = useState<number | null>(null);
   const [recentWorkspaces, setRecentWorkspaces] = useState<string[]>([]);
+  const [sessions, setSessions] = useState<SessionListItem[]>([]);
+  const [sessionsLoading, setSessionsLoading] = useState(false);
   const [showWelcome, setShowWelcome] = useState(true);
-  const messagesRef = useRef<ChatMessage[]>([]);
-  const turnStartRef = useRef<number>(Date.now());
+  const [inputValue, setInputValue] = useState('');
 
-  const loadConfigAndInit = useCallback(async (ws: string) => {
-    try {
-      const loadedConfig = await api.loadConfig(ws);
-      setConfig(loadedConfig);
-      setWorkspace(ws);
-      const recent = await api.getRecentWorkspaces();
-      setRecentWorkspaces(recent);
-      await api.addRecentWorkspace(ws);
+  const addItem = useCallback((item: TranscriptItem) => {
+    setItems((current) => [...current, item]);
+  }, []);
 
-      const m = loadedConfig.modes ? Object.values(loadedConfig.modes).find((m: any) => m.id === 'build') : null;
-      if (!m && loadedConfig.modes) {
-        const modes = Object.values(loadedConfig.modes);
-        setMode(modes[0] as ModeDefinition);
-      } else if (m) {
-        setMode(m as ModeDefinition);
-      }
+  const addError = useCallback(
+    (error: unknown) => {
+      const message = error instanceof Error ? error.message : String(error);
+      addItem({ id: `error-${Date.now()}`, type: 'error', text: message });
+    },
+    [addItem],
+  );
 
-      const handle = await api.agent.create({
-        workspace: ws,
-        modelRef,
-        modeId: mode?.id || 'build',
-        config: loadedConfig,
-        yolo: false,
-        autoApprove: false,
-      });
-      setAgentId(handle.id);
-
-      setItems([{ id: `banner-${Date.now()}`, type: 'banner', workspace: ws, model: modelRef, version: '0.1.0' }]);
-      setShowWelcome(false);
-    } catch (error) {
-      console.error('Failed to load config:', error);
-      addError(error);
+  const applyConfig = useCallback((loadedConfig: CodedConfig) => {
+    setConfig(loadedConfig);
+    if (loadedConfig.ui.theme === 'light' || loadedConfig.ui.theme === 'dark') {
+      document.body.dataset.theme = loadedConfig.ui.theme;
     }
-  }, [modelRef, mode]);
+  }, []);
+
+  const loadConfigAndInit = useCallback(
+    async (ws: string) => {
+      try {
+        const loadedConfig = (await api.loadConfig(ws)) as CodedConfig;
+        applyConfig(loadedConfig);
+        setWorkspace(ws);
+        const recent = await api.getRecentWorkspaces();
+        setRecentWorkspaces(recent);
+        await api.addRecentWorkspace(ws);
+
+        const builtIn: ModeDefinition = {
+          id: 'build',
+          name: 'Build',
+          description: 'Full agent: reads, writes and runs commands',
+          prompt: '',
+          tools: '*',
+          permissions: { read: 'allow', write: 'allow', shell: 'ask', network: 'allow' },
+          autoAllow: [],
+        };
+        setMode(builtIn);
+
+        const handle = await api.agent.create({
+          workspace: ws,
+          modelRef,
+          modeId: 'build',
+          config: loadedConfig,
+          yolo: false,
+          autoApprove: false,
+        });
+        setAgentId(handle.id);
+
+        setItems([{ id: `banner-${Date.now()}`, type: 'banner', workspace: ws, model: modelRef, version: '0.1.0' }]);
+        setShowWelcome(false);
+      } catch (error) {
+        // eslint-disable-next-line no-console
+        console.error('Failed to load config:', error);
+        addError(error);
+      }
+    },
+    [addError, applyConfig, modelRef],
+  );
 
   useEffect(() => {
-    const handleEvent = (event: AgentEvent) => {
+    if (!agentId) return undefined;
+    const unsubscribe = api.agent.onEvent(agentId, (event: DesktopAgentEvent) => {
       switch (event.type) {
         case 'turn_start':
           setStatus('thinking');
           setBusy(true);
-          turnStartRef.current = Date.now();
           break;
         case 'assistant_start':
           setStreaming({ id: `stream-${Date.now()}`, text: '' });
           setStatus('streaming');
           break;
         case 'text':
-          setStreaming((current) => current ? { id: current.id, text: current.text + (event.delta || '') } : null);
+          setStreaming((current) =>
+            current ? { id: current.id, text: current.text + (event.delta ?? '') } : null,
+          );
           break;
         case 'assistant_end':
           setStreaming(null);
@@ -105,38 +166,39 @@ export function App() {
           break;
         case 'tool_start':
           if (event.id) {
-            setRunningTools((current) => [...current, {
-              callId: event.id,
-              name: event.name || '',
-              summary: summarizeCall(event.name || '', event.input),
-              startedAt: Date.now(),
-            }]);
+            const callId = event.id;
+            const name = event.name ?? '';
+            setRunningTools((current) => [
+              ...current,
+              { callId, name, summary: summarizeCall(name, event.input), startedAt: Date.now() },
+            ]);
             setStatus('tool');
           }
           break;
         case 'tool_end':
           if (event.id) {
-            setRunningTools((current) => current.filter((t) => t.callId !== event.id));
+            const callId = event.id;
+            setRunningTools((current) => current.filter((t) => t.callId !== callId));
             addItem({
               id: `tool-${Date.now()}`,
               type: 'tool',
-              callId: event.id,
-              name: event.name || '',
-              summary: summarizeCall(event.name || '', undefined),
+              callId,
+              name: event.name ?? '',
+              summary: summarizeCall(event.name ?? '', undefined),
               status: event.isError ? 'error' : 'done',
               output: event.content,
-              diff: event.metadata?.diff as string | undefined,
+              diff: typeof event.metadata?.diff === 'string' ? (event.metadata.diff as string) : undefined,
             });
             setStatus('thinking');
           }
           break;
         case 'turn_end':
-          if (event.usage) setTokens(event.usage);
+          if (event.usage) setTokens(normalizeUsage(event.usage));
           setBusy(false);
           setStatus('idle');
           break;
         case 'error':
-          addError(new Error(event.error));
+          addError(new Error(event.error ?? 'Unknown error'));
           setBusy(false);
           setStatus('idle');
           break;
@@ -144,25 +206,12 @@ export function App() {
           setPermissionRequest(event.request);
           setStatus('permission');
           break;
+        default:
+          break;
       }
-    };
-
-    if (agentId) {
-      api.agent.onEvent(agentId, handleEvent);
-    }
-    return () => {
-      // Cleanup would go here
-    };
-  }, [agentId]);
-
-  const addItem = (item: TranscriptItem) => {
-    setItems((current) => [...current, item]);
-  };
-
-  const addError = (error: unknown) => {
-    const message = error instanceof Error ? error.message : String(error);
-    addItem({ id: `error-${Date.now()}`, type: 'error', text: message });
-  };
+    });
+    return unsubscribe;
+  }, [agentId, addItem, addError]);
 
   const send = async (text: string) => {
     if (!agentId || busy) return;
@@ -192,8 +241,66 @@ export function App() {
     }
   };
 
+  const handleCreateProject = async () => {
+    const ws = await api.pickWorkspace();
+    if (!ws) return;
+    try {
+      await api.fs.write(ws, '.coded/config.json', PROJECT_CONFIG_TEMPLATE);
+    } catch {
+      // Config may already exist — continue anyway.
+    }
+    await loadConfigAndInit(ws);
+  };
+
+  useEffect(() => {
+    if (!showWelcome) return undefined;
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'o') {
+        e.preventDefault();
+        void handleNewWorkspace();
+      } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'n') {
+        e.preventDefault();
+        void handleCreateProject();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [showWelcome, workspace]);
+
   const handleOpenRecent = async (ws: string) => {
     await loadConfigAndInit(ws);
+  };
+
+  const openSessions = async () => {
+    if (!workspace) return;
+    setSessionsLoading(true);
+    try {
+      setSessions(await api.listSessions(workspace));
+    } catch (error) {
+      addError(error);
+    } finally {
+      setSessionsLoading(false);
+    }
+    setOverlay('sessions');
+  };
+
+  const resumeSession = async (id: string) => {
+    if (!workspace) return;
+    try {
+      const data = (await api.loadSession(workspace, id)) as {
+        meta: { model: string; mode: string; title: string };
+        messages: ChatMessage[];
+      };
+      setOverlay(null);
+      setModelRef(data.meta.model);
+      setItems([
+        { id: `banner-${Date.now()}`, type: 'banner', workspace, model: data.meta.model, version: '0.1.0' },
+        ...convertMessages(data.messages),
+      ]);
+      addItem({ id: `notice-${Date.now()}`, type: 'notice', text: `Resumed "${data.meta.title}"`, tone: 'success' });
+    } catch (error) {
+      addError(error);
+    }
   };
 
   if (showWelcome || !workspace) {
@@ -201,6 +308,7 @@ export function App() {
       <WelcomeScreen
         recentWorkspaces={recentWorkspaces}
         onNewWorkspace={handleNewWorkspace}
+        onCreateProject={handleCreateProject}
         onOpenRecent={handleOpenRecent}
       />
     );
@@ -212,11 +320,9 @@ export function App() {
         workspace={workspace}
         modelRef={modelRef}
         mode={mode}
-        onModelChange={setModelRef}
-        onModeChange={setMode}
         onNewWorkspace={handleNewWorkspace}
         onOpenSettings={() => setOverlay('settings')}
-        onOpenSessions={() => setOverlay('sessions')}
+        onOpenSessions={() => void openSessions()}
         onOpenModels={() => setOverlay('models')}
         onOpenModes={() => setOverlay('modes')}
       />
@@ -235,8 +341,8 @@ export function App() {
           busy={busy}
         />
         <InputArea
-          value=""
-          onChange={() => {}}
+          value={inputValue}
+          onChange={setInputValue}
           onSubmit={send}
           disabled={busy || status === 'permission'}
           placeholder={status === 'permission' ? 'Waiting for permission...' : 'Describe a change, ask about the code, or type / for commands'}
@@ -246,15 +352,21 @@ export function App() {
       {overlay === 'settings' && (
         <SettingsModal
           config={config}
-          workspace={workspace}
           onClose={() => setOverlay(null)}
-          onEncrypt={api.encrypt}
-          onDecrypt={api.decrypt}
+          onSaved={async () => {
+            if (workspace) {
+              const reloaded = (await api.loadConfig(workspace)) as CodedConfig;
+              applyConfig(reloaded);
+            }
+            setOverlay(null);
+          }}
         />
       )}
       {overlay === 'sessions' && (
         <SessionListModal
-          workspace={workspace}
+          sessions={sessions}
+          loading={sessionsLoading}
+          onResume={(id) => void resumeSession(id)}
           onClose={() => setOverlay(null)}
         />
       )}
@@ -262,7 +374,10 @@ export function App() {
         <ModelPickerModal
           config={config}
           current={modelRef}
-          onSelect={setModelRef}
+          onSelect={(ref) => {
+            setModelRef(ref);
+            setOverlay(null);
+          }}
           onClose={() => setOverlay(null)}
         />
       )}
@@ -270,7 +385,11 @@ export function App() {
         <ModePickerModal
           config={config}
           current={mode?.id}
-          onSelect={setMode}
+          onSelect={(next) => {
+            setMode(next);
+            if (agentId) void api.agent.updateMode(agentId, next);
+            setOverlay(null);
+          }}
           onClose={() => setOverlay(null)}
         />
       )}
@@ -284,22 +403,46 @@ export function App() {
   );
 }
 
+function convertMessages(messages: ChatMessage[]): TranscriptItem[] {
+  const items: TranscriptItem[] = [];
+  messages.forEach((message, index) => {
+    const id = `resume-${index}`;
+    if (message.role === 'user') {
+      items.push({ id, type: 'user', text: message.content });
+    } else if (message.role === 'assistant') {
+      if (message.content.trim()) items.push({ id, type: 'assistant', text: message.content });
+    } else {
+      items.push({
+        id,
+        type: 'tool',
+        callId: message.result.toolCallId,
+        name: message.result.name,
+        summary: message.result.name,
+        status: message.result.isError ? 'error' : 'done',
+        output: message.result.content,
+      });
+    }
+  });
+  return items;
+}
+
 function summarizeCall(name: string, input?: Record<string, unknown>): string {
   if (!input) return name;
   switch (name) {
     case 'read_file':
     case 'write_file':
     case 'edit_file':
-      return `${name} ${input.path || ''}`.trim();
+      return `${name} ${typeof input.path === 'string' ? input.path : ''}`.trim();
     case 'list_dir':
-      return `list_dir ${input.path || '.'}`;
+      return `list_dir ${typeof input.path === 'string' ? input.path : '.'}`;
     case 'glob':
-      return `glob ${input.pattern || ''}`;
+      return `glob ${typeof input.pattern === 'string' ? input.pattern : ''}`;
     case 'grep':
-      return `grep ${input.pattern || ''}`;
-    case 'run_command':
-      const cmd = input.command || '';
-      return `$ ${cmd.length > 80 ? cmd.slice(0, 77) + '...' : cmd}`;
+      return `grep ${typeof input.pattern === 'string' ? input.pattern : ''}`;
+    case 'run_command': {
+      const cmd = typeof input.command === 'string' ? input.command : '';
+      return `$ ${cmd.length > 80 ? `${cmd.slice(0, 77)}...` : cmd}`;
+    }
     default:
       return name;
   }

@@ -16,6 +16,7 @@ import {
   loadConfig,
   parseModelRef,
   sessionsDir,
+  stripAnsi,
   type CodedConfig,
   type SessionData,
 } from '@coded/core';
@@ -166,7 +167,10 @@ function commandDoctor(workspace: string, config: CodedConfig, modelRef: string)
   process.stdout.write(`${bold('coded doctor')} ${dim(`v${VERSION}`)}\n\n`);
   process.stdout.write(`${lines.join('\n')}\n`);
 
-  const problems = lines.filter((line) => line.startsWith('✗')).length;
+  // Lines may contain ANSI color codes when stdout is a TTY — strip them
+  // before counting, otherwise errors are invisible in interactive use.
+  const plain = lines.map((line) => stripAnsi(line));
+  const problems = plain.filter((line) => line.startsWith('✗')).length;
   process.stdout.write(
     problems === 0
       ? `\n${green('Ready.')} ${dim('Run `coded` to start.')}\n`

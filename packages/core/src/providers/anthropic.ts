@@ -1,6 +1,7 @@
 import type { ChatMessage, ChatRequest, Provider, ProviderEvent } from '../types.js';
 import { CodedError, errorMessage, isAbortError } from '../errors.js';
 import { readSse } from '../utils/sse.js';
+import { findModel } from '../models.js';
 import type { ProviderConfig } from '../config.js';
 import { assertOk, mergeSignals, requireApiKey, trimBaseUrl } from './http.js';
 
@@ -41,9 +42,11 @@ export class AnthropicProvider implements Provider {
   }
 
   async *stream(request: ChatRequest): AsyncGenerator<ProviderEvent, void, unknown> {
+    // Use the model's full output capacity when known instead of a fixed low cap.
+    const maxOutput = findModel(this.id, request.model)?.maxOutput;
     const body: Record<string, unknown> = {
       model: request.model,
-      max_tokens: request.maxTokens ?? 8192,
+      max_tokens: request.maxTokens ?? maxOutput ?? 8192,
       system: request.system,
       messages: toAnthropicMessages(request.messages),
       stream: true,

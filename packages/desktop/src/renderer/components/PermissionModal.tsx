@@ -1,5 +1,3 @@
-import React from 'react';
-
 interface PermissionModalProps {
   request: {
     tool: string;
@@ -10,6 +8,13 @@ interface PermissionModalProps {
     warning?: string;
   };
   onAnswer: (answer: 'allow' | 'always' | 'deny') => void;
+}
+
+function getDiffLineClass(line: string): string {
+  if (line.startsWith('+')) return 'diff-add';
+  if (line.startsWith('-')) return 'diff-remove';
+  if (line.startsWith('@')) return 'diff-hunk';
+  return 'diff-context';
 }
 
 export function PermissionModal({ request, onAnswer }: PermissionModalProps) {
@@ -42,7 +47,14 @@ export function PermissionModal({ request, onAnswer }: PermissionModalProps) {
           )}
           {request.diff && (
             <div className="diff-preview">
-              <pre>{request.diff}</pre>
+              <pre>
+                {request.diff.split('\n').map((line, i) => (
+                  <span key={i} className={getDiffLineClass(line)}>
+                    {line}
+                    {'\n'}
+                  </span>
+                ))}
+              </pre>
             </div>
           )}
         </div>

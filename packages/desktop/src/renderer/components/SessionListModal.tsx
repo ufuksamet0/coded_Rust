@@ -1,27 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
+import type { SessionListItem } from '../api';
 
 interface SessionListModalProps {
-  workspace: string;
+  sessions: SessionListItem[];
+  loading: boolean;
+  onResume: (id: string) => void;
   onClose: () => void;
 }
 
-export function SessionListModal({ workspace, onClose }: SessionListModalProps) {
-  const [sessions, setSessions] = useState<Array<{ id: string; title: string; updatedAt: string; model: string }>>([]);
-  const [loading, setLoading] = useState(true);
+export function SessionListModal({ sessions, loading, onResume, onClose }: SessionListModalProps) {
+  const [resuming, setResuming] = useState<string | null>(null);
 
-  useEffect(() => {
-    loadSessions();
-  }, [workspace]);
-
-  const loadSessions = async () => {
-    try {
-      // In a real app, this would call the main process to load sessions
-      setSessions([]);
-    } catch (error) {
-      console.error('Failed to load sessions:', error);
-    } finally {
-      setLoading(false);
-    }
+  const handleResume = (id: string) => {
+    setResuming(id);
+    onResume(id);
   };
 
   return (
@@ -29,7 +21,7 @@ export function SessionListModal({ workspace, onClose }: SessionListModalProps) 
       <div className="modal session-list-modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <h3>Sessions</h3>
-          <button className="close-button" onClick={onClose}>
+          <button className="close-button" onClick={onClose} aria-label="Close">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -48,10 +40,16 @@ export function SessionListModal({ workspace, onClose }: SessionListModalProps) 
                   <div className="session-info">
                     <span className="session-title">{session.title}</span>
                     <span className="session-meta">
-                      {new Date(session.updatedAt).toLocaleString()} · {session.model}
+                      {new Date(session.updatedAt).toLocaleString()} · {session.mode} · {session.model}
                     </span>
                   </div>
-                  <button className="btn btn-sm btn-primary">Resume</button>
+                  <button
+                    className="btn btn-sm btn-primary"
+                    disabled={resuming === session.id}
+                    onClick={() => handleResume(session.id)}
+                  >
+                    {resuming === session.id ? 'Resuming...' : 'Resume'}
+                  </button>
                 </li>
               ))}
             </ul>

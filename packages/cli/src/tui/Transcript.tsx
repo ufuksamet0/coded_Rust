@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, Text } from 'ink';
-import type { ToolResult } from '@coded/core';
 import type { TranscriptItem } from './types.js';
 import { Markdown } from './Markdown.js';
 import { DiffView } from './DiffView.js';
@@ -63,12 +62,16 @@ export function TranscriptEntry({ item }: { item: TranscriptItem }): React.JSX.E
 function ToolEntry({ item }: { item: Extract<TranscriptItem, { type: 'tool' }> }): React.JSX.Element {
   const icon = item.status === 'error' ? '✗' : '✓';
   const iconColor = item.status === 'error' ? theme.error : theme.success;
-  const showOutput =
-    item.output &&
-    item.name === 'run_command' &&
-    item.output.trim().length > 0 &&
-    !item.diff;
-  const showError = item.status === 'error' && item.output;
+  const showDiff = Boolean(item.diff);
+  const output = item.output?.trim() ? item.output : undefined;
+  // run_command output keeps its $ header stripped; read tools show numbered lines.
+  const errorOutput = item.status === 'error' ? output : undefined;
+  const displayOutput =
+    !showDiff && !errorOutput && output
+      ? item.name === 'run_command'
+        ? stripCommandHeader(output)
+        : output
+      : undefined;
 
   return (
     <Box marginTop={1} flexDirection="column">
@@ -85,14 +88,14 @@ function ToolEntry({ item }: { item: Extract<TranscriptItem, { type: 'tool' }> }
           <DiffView diff={item.diff} maxLines={12} />
         </Box>
       ) : null}
-      {showError ? (
+      {errorOutput ? (
         <Box marginTop={1} paddingLeft={2}>
-          <Text color={theme.error}>{trimOutput(item.output!, 8)}</Text>
+          <Text color={theme.error}>{trimOutput(errorOutput, 8)}</Text>
         </Box>
       ) : null}
-      {showOutput && !showError ? (
+      {displayOutput ? (
         <Box marginTop={1} paddingLeft={2}>
-          <Text color={theme.muted}>{trimOutput(stripCommandHeader(item.output!), 8)}</Text>
+          <Text color={theme.muted}>{trimOutput(displayOutput, 8)}</Text>
         </Box>
       ) : null}
     </Box>
@@ -161,8 +164,4 @@ export function Banner({
       <Text color={theme.faint}>Describe a change, ask about the code, or type / for commands.</Text>
     </Box>
   );
-}
-
-export function toolResultOutput(result: ToolResult): string | undefined {
-  return result.content;
 }
