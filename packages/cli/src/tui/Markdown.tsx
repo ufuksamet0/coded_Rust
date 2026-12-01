@@ -281,7 +281,11 @@ function TableBlock({ headers, rows }: { headers: string[]; rows: string[][] }):
     for (const row of rows) max = Math.max(max, (row[index] ?? '').length);
     return Math.min(max, 40);
   });
-  const rule = `─${widths.map((width) => '─'.repeat(width)).join('─┬─')}─`;
+  const seg = (left: string, join: string, right: string): string =>
+    `${left}${widths.map((width) => '─'.repeat(width + 2)).join(join)}${right}`;
+  const top = seg('┌', '┬', '┐');
+  const mid = seg('├', '┼', '┤');
+  const bottom = seg('└', '┴', '┘');
   const formatRow = (cells: string[]): string =>
     `│ ${cells
       .map((cell, index) => (cell ?? '').slice(0, widths[index]).padEnd(widths[index]!))
@@ -289,13 +293,13 @@ function TableBlock({ headers, rows }: { headers: string[]; rows: string[][] }):
 
   return (
     <Box flexDirection="column" marginY={1}>
-      <Text color={theme.faint}>{rule}</Text>
+      <Text color={theme.line}>{top}</Text>
       <Text>
         <Text color={theme.accentSoft} bold>
           {formatRow(headers)}
         </Text>
       </Text>
-      <Text color={theme.faint}>{rule}</Text>
+      <Text color={theme.line}>{mid}</Text>
       {rows.slice(0, 20).map((row, index) => (
         <Text key={index} color={theme.text}>
           {formatRow(Array.from({ length: columns }, (_, i) => row[i] ?? ''))}
@@ -303,10 +307,10 @@ function TableBlock({ headers, rows }: { headers: string[]; rows: string[][] }):
       ))}
       {rows.length > 20 ? (
         <Text color={theme.faint}>
-          … {rows.length - 20} more row{rows.length - 20 === 1 ? '' : 's'}
+          … {rows.length - 20} satır daha
         </Text>
       ) : null}
-      <Text color={theme.faint}>{rule}</Text>
+      <Text color={theme.line}>{bottom}</Text>
     </Box>
   );
 }

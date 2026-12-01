@@ -2,6 +2,9 @@
  * Shared design tokens for every Coded frontend (terminal TUI and desktop).
  * Hex values are the single source of truth — see
  * packages/cli/src/tui/theme.ts and packages/desktop/src/renderer/styles.css.
+ *
+ * The palette follows the "violet studio" look: near-black navy surfaces,
+ * violet accents and mint-green status dots.
  */
 export interface ThemeTokens {
   accent: string;
@@ -17,29 +20,29 @@ export interface ThemeTokens {
 }
 
 export const darkThemeTokens: ThemeTokens = {
-  accent: '#8b7cff',
-  accentSoft: '#b8afff',
-  success: '#5ee6a8',
-  warning: '#ffcc66',
-  error: '#ff6b81',
-  text: '#e6edf3',
-  muted: '#7d8590',
-  faint: '#4d5560',
-  border: '#30363d',
-  codeBg: '#161b22',
+  accent: '#a78bfa',
+  accentSoft: '#c4b5fd',
+  success: '#34d399',
+  warning: '#fbbf24',
+  error: '#fb7185',
+  text: '#ece9f7',
+  muted: '#a79fc4',
+  faint: '#6f6788',
+  border: '#3a2f63',
+  codeBg: '#141322',
 };
 
 export const lightThemeTokens: ThemeTokens = {
-  accent: '#5b4bd6',
-  accentSoft: '#4538b8',
-  success: '#1a7f37',
-  warning: '#9a6700',
-  error: '#d1242f',
-  text: '#1f2328',
-  muted: '#59636e',
-  faint: '#959da5',
-  border: '#d0d7de',
-  codeBg: '#f6f8fa',
+  accent: '#7c3aed',
+  accentSoft: '#6d28d9',
+  success: '#059669',
+  warning: '#b45309',
+  error: '#e11d48',
+  text: '#1e1b2e',
+  muted: '#5b5470',
+  faint: '#8b849e',
+  border: '#ddd6fe',
+  codeBg: '#f5f3ff',
 };
 
 export type ThemeName = 'dark' | 'light';

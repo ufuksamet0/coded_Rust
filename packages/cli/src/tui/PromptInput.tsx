@@ -306,7 +306,7 @@ export function PromptInput({
   }
 
   const display = buildDisplay(value, cursor);
-  const borderColor = disabled ? theme.border : theme.accent;
+  const borderColor = disabled ? theme.border : value.length > 0 ? theme.accent : theme.border;
 
   return (
     <Box flexDirection="column">
@@ -354,7 +354,10 @@ export function PromptInput({
               </Text>
               {line.cursor === null ? (
                 <Text color={value.length === 0 ? theme.faint : theme.text}>
-                  {line.text || (value.length === 0 && isFirstLine ? 'Ask anything, or type / for commands' : ' ')}
+                  {line.text ||
+                    (value.length === 0 && isFirstLine
+                      ? 'Ne geliştirmek istiyorsun? (örn: "test ekle", "bu hatayı düzelt")'
+                      : ' ')}
                 </Text>
               ) : (
                 <Text color={theme.text}>
@@ -367,6 +370,10 @@ export function PromptInput({
           );
         })}
         {display.below > 0 ? <Text color={theme.faint}>↓ {display.below} more lines</Text> : null}
+        <Box justifyContent="space-between" marginTop={0}>
+          <Text color={theme.faint}>/ komutlar · @ dosya · ctrl+j satır</Text>
+          <Text color={value.length > 0 && !disabled ? theme.accent : theme.faint}>➤</Text>
+        </Box>
       </Box>
     </Box>
   );

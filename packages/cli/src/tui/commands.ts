@@ -7,20 +7,20 @@ export interface SlashCommand {
 }
 
 export const SLASH_COMMANDS: SlashCommand[] = [
-  { name: 'help', description: 'Show commands and keyboard shortcuts' },
-  { name: 'mode', args: '[build|plan]', description: 'Switch agent mode' },
-  { name: 'model', args: '[provider/model]', description: 'Switch model' },
-  { name: 'theme', args: '[dark|light]', description: 'Switch color theme' },
-  { name: 'verbose', description: 'Expand or collapse tool output details' },
-  { name: 'keys', description: 'Add or replace an API key' },
-  { name: 'clear', description: 'Clear the conversation and screen' },
-  { name: 'compact', description: 'Drop old context to free tokens' },
-  { name: 'fork', description: 'Fork this conversation into a new session' },
-  { name: 'init', description: 'Generate an AGENTS.md for this project' },
-  { name: 'sessions', description: 'Browse saved sessions' },
-  { name: 'resume', args: '[id]', description: 'Resume a saved session' },
-  { name: 'usage', description: 'Show token usage for this session' },
-  { name: 'exit', description: 'Quit Coded' },
+  { name: 'help', description: 'Komutları ve kısayolları göster' },
+  { name: 'mode', args: '[build|plan]', description: 'Ajan modunu değiştir' },
+  { name: 'model', args: '[provider/model]', description: 'Modeli değiştir' },
+  { name: 'theme', args: '[dark|light]', description: 'Renk temasını değiştir' },
+  { name: 'verbose', description: 'Araç çıktısı ayrıntılarını aç / kapat' },
+  { name: 'keys', description: 'API anahtarı ekle veya değiştir' },
+  { name: 'clear', description: 'Sohbeti ve ekranı temizle' },
+  { name: 'compact', description: 'Token boşaltmak için eski bağlamı düşür' },
+  { name: 'fork', description: 'Sohbeti yeni bir oturuma ayır' },
+  { name: 'init', description: 'Bu proje için AGENTS.md üret' },
+  { name: 'sessions', description: 'Kayıtlı oturumlara göz at' },
+  { name: 'resume', args: '[id]', description: 'Kayıtlı bir oturuma devam et' },
+  { name: 'usage', description: 'Bu oturumun token kullanımını göster' },
+  { name: 'exit', description: 'Coded\'dan çık' },
 ];
 
 const fuse = new Fuse(SLASH_COMMANDS, {

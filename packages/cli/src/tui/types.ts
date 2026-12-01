@@ -10,12 +10,14 @@ export interface UserItem {
   id: string;
   type: 'user';
   text: string;
+  at?: number;
 }
 
 export interface AssistantItem {
   id: string;
   type: 'assistant';
   text: string;
+  at?: number;
 }
 
 export interface ToolItem {
@@ -29,6 +31,7 @@ export interface ToolItem {
   diff?: string;
   stats?: string;
   durationMs?: number;
+  at?: number;
 }
 
 export interface NoticeItem {

@@ -19,6 +19,9 @@ export function StatusBar({
   contextBudget,
   lastTool,
   compact,
+  projectName,
+  stackLabel,
+  columns,
 }: {
   mode: ModeDefinition;
   model: string;
@@ -37,49 +40,53 @@ export function StatusBar({
   lastTool?: { summary: string; durationMs: number };
   /** Narrow terminals (<80 cols): hide secondary hints. */
   compact?: boolean;
+  projectName?: string;
+  stackLabel?: string;
+  columns?: number;
 }): React.JSX.Element {
   const total = inputTokens + outputTokens;
-  const modeColor = mode.id === 'plan' ? theme.warning : theme.success;
+  const width = columns ?? 120;
+  const showStack = width >= 116;
+  const showLastTool = width >= 150;
+  const showHints = width >= 104;
 
   if (busy) {
     const label =
       status === 'permission'
-        ? 'Waiting for approval'
+        ? 'Onay bekliyor'
         : status === 'tool'
-          ? (running?.summary ?? 'Running a tool')
+          ? shortenPath((running?.summary ?? 'Araç çalışıyor'), 26)
           : status === 'streaming'
-            ? 'Writing'
-            : 'Thinking';
+            ? 'Yazıyor'
+            : 'Düşünüyor';
     return (
-      <Box marginTop={1} justifyContent="space-between" flexWrap="wrap">
+      <Box justifyContent="space-between" paddingX={1} height={1}>
         <Box>
-          <Text color={theme.accent}>{spinner} </Text>
-          <Text color={theme.text}>{label}</Text>
-          <Text color={theme.faint}> · {formatDuration(elapsedMs)}</Text>
+          <Text backgroundColor={theme.accent} color={theme.panel} bold>
+            {' '}
+            {spinner} {label}{' '}
+          </Text>
+          <Text color={theme.faint}> {formatDuration(elapsedMs)}</Text>
           {tokPerSec !== undefined && tokPerSec > 0 ? (
-            <Text color={theme.faint}> · {tokPerSec.toFixed(0)} tok/s</Text>
+            <Text color={theme.accent}> · {tokPerSec.toFixed(0)} tok/s</Text>
           ) : null}
+          {total > 0 ? <Text color={theme.faint}> · {formatTokens(total)} token</Text> : null}
         </Box>
-        <Text color={theme.faint}>ctrl+c stop · ctrl+p pause</Text>
+        <Text color={theme.faint}>ctrl+c durdur · ctrl+p duraklat</Text>
       </Box>
     );
   }
 
   if (compact) {
     return (
-      <Box marginTop={1} justifyContent="space-between">
+      <Box justifyContent="space-between" paddingX={1} height={1}>
         <Box>
-          <Text color={modeColor}>●</Text>
-          <Text color={theme.text} bold>
+          <Text backgroundColor={theme.success} color={theme.panel} bold>
             {' '}
-            {mode.name}
+            Hazır{' '}
           </Text>
-          {total > 0 ? (
-            <>
-              <Text color={theme.faint}> · </Text>
-              <Text color={theme.muted}>{formatTokens(total)}</Text>
-            </>
-          ) : null}
+          <Text color={theme.text}> {mode.name}</Text>
+          {total > 0 ? <Text color={theme.faint}> · {formatTokens(total)}</Text> : null}
         </Box>
         <Text color={theme.faint}>/help</Text>
       </Box>
@@ -87,45 +94,59 @@ export function StatusBar({
   }
 
   return (
-    <Box marginTop={1} justifyContent="space-between" flexWrap="wrap">
+    <Box justifyContent="space-between" paddingX={1} height={1} overflow="hidden">
       <Box>
-        <Text color={modeColor}>●</Text>
-        <Text color={theme.text} bold>
+        <Text backgroundColor={theme.success} color={theme.panel} bold>
           {' '}
+          ● Hazır{' '}
+        </Text>
+        {projectName ? (
+          <>
+            <Text color={theme.faint}> │ </Text>
+            <Text color={theme.text} wrap="truncate">
+              {shortenPath(projectName, 18)}
+            </Text>
+          </>
+        ) : null}
+        <Text color={theme.faint}> │ </Text>
+        <Text color={mode.id === 'plan' ? theme.warning : theme.accent} bold>
           {mode.name}
         </Text>
-        <Text color={theme.faint}> · </Text>
-        <Text color={theme.muted}>{shortenPath(model, 32)}</Text>
-        {total > 0 ? (
+        {showStack && stackLabel ? (
           <>
-            <Text color={theme.faint}> · </Text>
-            <Text color={theme.muted}>{formatTokens(total)} tokens</Text>
+            <Text color={theme.faint}> │ </Text>
+            <Text color={theme.muted} wrap="truncate">
+              {stackLabel}
+            </Text>
           </>
         ) : null}
         {contextBudget ? (
           <>
-            <Text color={theme.faint}> · </Text>
-            <Text color={theme.muted}>ctx {contextBar(total, contextBudget)}</Text>
+            <Text color={theme.faint}> │ </Text>
+            <Text color={theme.muted}>
+              ctx {formatTokens(total)}/{formatTokens(contextBudget)}
+            </Text>
+            <Text color={theme.accent}> {contextBar(total, contextBudget, 6)}</Text>
           </>
         ) : null}
-        {lastTool ? (
+        {showLastTool && lastTool ? (
           <>
-            <Text color={theme.faint}> · </Text>
-            <Text color={theme.muted}>
-              {lastTool.summary} {formatDuration(lastTool.durationMs)}
+            <Text color={theme.faint}> │ </Text>
+            <Text color={theme.muted} wrap="truncate">
+              {shortenPath(lastTool.summary, 22)} {formatDuration(lastTool.durationMs)}
             </Text>
           </>
         ) : null}
       </Box>
-      <Text color={theme.faint}>enter send · shift+tab mode · /help</Text>
+      <Text color={theme.faint} wrap="truncate">
+        {showHints ? '/ komutlar · @ dosya · shift+tab mod' : '/help'}
+      </Text>
     </Box>
   );
 }
 
-function contextBar(used: number, budget: number): string {
-  const width = 8;
+function contextBar(used: number, budget: number, width: number): string {
   const ratio = Math.max(0, Math.min(1, budget > 0 ? used / budget : 0));
   const filled = Math.round(ratio * width);
-  const percent = Math.round(ratio * 100);
-  return `${formatTokens(used)}/${formatTokens(budget)} ${'▓'.repeat(filled)}${'░'.repeat(width - filled)} ${percent}%`;
+  return `${'▰'.repeat(filled)}${'▱'.repeat(Math.max(0, width - filled))}`;
 }

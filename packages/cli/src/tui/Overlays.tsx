@@ -3,7 +3,7 @@ import { Box, Text, useInput } from 'ink';
 import type { CodedConfig, ModeDefinition, ModelInfo, SessionMeta } from '@coded/core';
 import { configuredProviders } from '@coded/core';
 import { theme } from './theme.js';
-import { formatTokens, relativeTime, shortenPath } from './format.js';
+import { formatTokens, modeDescription, relativeTime, shortenPath } from './format.js';
 import { saveDefaultModel, saveProvider } from '../setup.js';
 
 export function OverlayFrame({
@@ -110,11 +110,11 @@ export function ModelPicker({
 
   return (
     <OverlayFrame
-      title="Model"
+      title="Modeller"
       subtitle={current}
-      footer="↑↓ select · enter choose · esc close · /model provider/model for a custom id"
+      footer="↑↓ seç · enter onayla · esc kapat · özel kimlik için /model sağlayıcı/model"
     >
-      {start > 0 ? <Text color={theme.faint}>↑ more</Text> : null}
+      {start > 0 ? <Text color={theme.faint}>↑ daha fazla</Text> : null}
       {slice.map((model, offset) => {
         const absolute = start + offset;
         const selected = absolute === index;
@@ -128,7 +128,7 @@ export function ModelPicker({
                 {model.label}
               </Text>
               {model.recommended ? <Text color={theme.warning}> ★</Text> : null}
-              {!ready ? <Text color={theme.error}> needs key</Text> : null}
+              {!ready ? <Text color={theme.error}> anahtar yok</Text> : null}
             </Box>
             <Box paddingLeft={2}>
               <Text color={theme.faint}>
@@ -139,7 +139,7 @@ export function ModelPicker({
           </Box>
         );
       })}
-      {start + visible < models.length ? <Text color={theme.faint}>↓ more</Text> : null}
+      {start + visible < models.length ? <Text color={theme.faint}>↓ daha fazla</Text> : null}
     </OverlayFrame>
   );
 }
@@ -167,7 +167,7 @@ export function ModePicker({
   }, []);
 
   return (
-    <OverlayFrame title="Mode" subtitle={current} footer="↑↓ select · enter switch · esc close">
+    <OverlayFrame title="Modlar" subtitle={current} footer="↑↓ seç · enter geç · esc kapat">
       {modes.map((mode, offset) => {
         const selected = offset === index;
         const active = mode.id === current;
@@ -178,11 +178,11 @@ export function ModePicker({
               <Text color={selected ? theme.accentSoft : theme.text} bold={selected || active}>
                 {mode.name}
               </Text>
-              {active ? <Text color={theme.success}> ● active</Text> : null}
-              <Text color={theme.faint}> · writes {mode.permissions.write}</Text>
+              {active ? <Text color={theme.success}> ● etkin</Text> : null}
+              <Text color={theme.faint}> · yazma: {mode.permissions.write}</Text>
             </Box>
             <Box paddingLeft={2}>
-              <Text color={theme.faint}>{mode.description}</Text>
+              <Text color={theme.faint}>{modeDescription(mode)}</Text>
             </Box>
           </Box>
         );
@@ -197,39 +197,44 @@ export function HelpOverlay({ onClose }: { onClose: () => void }): React.JSX.Ele
   });
 
   return (
-    <OverlayFrame title="Help" footer="esc close">
-      <Text color={theme.accentSoft} bold>
-        Commands
-      </Text>
-      <Box flexDirection="column">
-        <HelpRow command="/help" text="Show this help" />
-        <HelpRow command="/mode [build|plan]" text="Switch agent mode" />
-        <HelpRow command="/model [provider/model]" text="Switch model" />
-        <HelpRow command="/theme [dark|light]" text="Switch color theme" />
-        <HelpRow command="/verbose" text="Expand or collapse tool output" />
-        <HelpRow command="/keys" text="Add or replace an API key" />
-        <HelpRow command="/clear" text="Clear the conversation and screen" />
-        <HelpRow command="/compact" text="Drop old context" />
-        <HelpRow command="/fork" text="Fork this conversation into a new session" />
-        <HelpRow command="/init" text="Generate AGENTS.md for this project" />
-        <HelpRow command="/sessions" text="Browse saved sessions" />
-        <HelpRow command="/usage" text="Show token usage" />
-        <HelpRow command="/exit" text="Quit" />
+    <OverlayFrame title="Yardım" footer="esc kapat · PgUp/PgDn sohbet">
+      <Box flexDirection="row">
+        <Box flexDirection="column" marginRight={2}>
+          <Text color={theme.accentSoft} bold>
+            Komutlar
+          </Text>
+          <HelpRow command="/help" text="Yardım" />
+          <HelpRow command="/mode" text="Build / Plan" />
+          <HelpRow command="/model" text="Model değiştir" />
+          <HelpRow command="/theme" text="Renk teması" />
+          <HelpRow command="/verbose" text="Araç detayı" />
+          <HelpRow command="/keys" text="API anahtarı" />
+          <HelpRow command="/clear" text="Sohbeti temizle" />
+          <HelpRow command="/compact" text="Bağlamı düşür" />
+          <HelpRow command="/fork" text="Oturumu ayır" />
+          <HelpRow command="/init" text="AGENTS.md üret" />
+          <HelpRow command="/sessions" text="Oturumlar" />
+          <HelpRow command="/usage" text="Token kullanımı" />
+          <HelpRow command="/exit" text="Çık" />
+        </Box>
+        <Box flexDirection="column">
+          <Text color={theme.accentSoft} bold>
+            Tuşlar
+          </Text>
+          <HelpRow command="Enter" text="Mesajı gönder" />
+          <HelpRow command="Ctrl+J" text="Yeni satır" />
+          <HelpRow command="Shift+Tab" text="Mod değiştir" />
+          <HelpRow command="Ctrl+P" text="Duraklat" />
+          <HelpRow command="Ctrl+C" text="Durdur / çık" />
+          <HelpRow command="↑ / ↓" text="Girdi geçmişi" />
+          <HelpRow command="PgUp/PgDn" text="Sohbette kaydır" />
+          <HelpRow command="Alt+D" text="Araç detayı" />
+          <HelpRow command="Ctrl+L" text="Ekranı temizle" />
+          <HelpRow command="@" text="Dosya mention" />
+          <HelpRow command="y / a / n" text="İzin / oturum / ret" />
+          <HelpRow command="d / e" text="Diff / editör" />
+        </Box>
       </Box>
-      <Box marginTop={1}>
-        <Text color={theme.accentSoft} bold>
-          Keys
-        </Text>
-      </Box>
-      <HelpRow command="Enter" text="Send the message" />
-      <HelpRow command="Ctrl+J / Alt+Enter" text="Insert a new line" />
-      <HelpRow command="Shift+Tab" text="Toggle Build / Plan mode" />
-      <HelpRow command="Ctrl+P" text="Pause after the current tool finishes" />
-      <HelpRow command="Ctrl+C" text="Stop the agent, clear the input, or exit" />
-      <HelpRow command="Ctrl+W / Ctrl+U" text="Delete a word / line before the cursor" />
-      <HelpRow command="↑ / ↓" text="Input history" />
-      <HelpRow command="Ctrl+L" text="Clear the screen" />
-      <HelpRow command="@" text="Mention a file (autocomplete)" />
     </OverlayFrame>
   );
 }
@@ -237,10 +242,14 @@ export function HelpOverlay({ onClose }: { onClose: () => void }): React.JSX.Ele
 function HelpRow({ command, text }: { command: string; text: string }): React.JSX.Element {
   return (
     <Box>
-      <Box width={24}>
-        <Text color={theme.cyan}>{command}</Text>
+      <Box width={13}>
+        <Text color={theme.cyan} wrap="truncate-end">
+          {command}
+        </Text>
       </Box>
-      <Text color={theme.muted}>{text}</Text>
+      <Text color={theme.muted} wrap="truncate-end">
+        {text}
+      </Text>
     </Box>
   );
 }
@@ -265,14 +274,14 @@ export function SessionPicker({
 
   return (
     <OverlayFrame
-      title="Sessions"
-      subtitle={`${sessions.length} saved`}
-      footer="↑↓ select · enter resume · esc close"
+      title="Oturumlar"
+      subtitle={`${sessions.length} kayıtlı`}
+      footer="↑↓ seç · enter devam et · esc kapat"
     >
       {sessions.length === 0 ? (
-        <Text color={theme.muted}>No saved sessions for this workspace yet.</Text>
+        <Text color={theme.muted}>Bu çalışma alanında henüz kayıtlı oturum yok.</Text>
       ) : null}
-      {start > 0 ? <Text color={theme.faint}>↑ more</Text> : null}
+      {start > 0 ? <Text color={theme.faint}>↑ daha fazla</Text> : null}
       {slice.map((session, offset) => {
         const absolute = start + offset;
         const selected = absolute === index;
@@ -292,7 +301,7 @@ export function SessionPicker({
           </Box>
         );
       })}
-      {start + visible < sessions.length ? <Text color={theme.faint}>↓ more</Text> : null}
+      {start + visible < sessions.length ? <Text color={theme.faint}>↓ daha fazla</Text> : null}
     </OverlayFrame>
   );
 }
@@ -310,7 +319,7 @@ const PROVIDERS: ProviderOption[] = [
   {
     id: 'anthropic',
     name: 'Anthropic',
-    description: 'Claude Opus, Sonnet and Haiku',
+    description: 'Claude Opus, Sonnet ve Haiku',
     env: 'ANTHROPIC_API_KEY',
     defaultModel: 'anthropic/claude-sonnet-4-5',
     type: 'anthropic',
@@ -318,7 +327,7 @@ const PROVIDERS: ProviderOption[] = [
   {
     id: 'openai',
     name: 'OpenAI',
-    description: 'GPT-5, GPT-4.1 and o-series',
+    description: 'GPT-5, GPT-4.1 ve o-serisi',
     env: 'OPENAI_API_KEY',
     defaultModel: 'openai/gpt-4.1',
     type: 'openai',
@@ -326,7 +335,7 @@ const PROVIDERS: ProviderOption[] = [
   {
     id: 'google',
     name: 'Google',
-    description: 'Gemini 2.5 Pro and Flash',
+    description: 'Gemini 2.5 Pro ve Flash',
     env: 'GEMINI_API_KEY',
     defaultModel: 'google/gemini-2.5-pro',
     type: 'google',
@@ -334,15 +343,15 @@ const PROVIDERS: ProviderOption[] = [
   {
     id: 'meta',
     name: 'Meta',
-    description: 'Muse Spark, Ember and Wonder',
+    description: 'Muse Spark, Ember ve Wonder',
     env: 'META_API_KEY',
     defaultModel: 'meta/muse-spark-1.2-contributor',
     type: 'openai',
   },
   {
     id: 'local',
-    name: 'Local / Ollama',
-    description: 'Any OpenAI-compatible server on your machine',
+    name: 'Yerel / Ollama',
+    description: 'Makinenizdeki OpenAI uyumlu herhangi bir sunucu',
     env: 'OLLAMA_HOST',
     defaultModel: 'local/qwen2.5-coder:7b',
     type: 'openai',
@@ -461,12 +470,13 @@ export function SetupOverlay({
   if (step === 'provider') {
     return (
       <OverlayFrame
-        title="Connect a model"
-        subtitle="Coded is model-agnostic"
-        footer="↑↓ select · enter continue · esc quit"
+        title="Model bağla"
+        subtitle="Coded modelden bağımsızdır"
+        footer="↑↓ seç · enter devam · esc çık"
       >
         <Text color={theme.muted}>
-          Pick a provider. Keys are saved locally to ~/.coded/config.json with 0600 permissions.
+          Bir sağlayıcı seç. Anahtarlar ~/.coded/config.json dosyasına 0600 izniyle yerel olarak
+          kaydedilir.
         </Text>
         <Box flexDirection="column" marginTop={1}>
           {PROVIDERS.map((option, index) => {
@@ -479,7 +489,7 @@ export function SetupOverlay({
                   <Text color={selected ? theme.accentSoft : theme.text} bold={selected}>
                     {option.name}
                   </Text>
-                  {ready ? <Text color={theme.success}> ✓ configured</Text> : null}
+                  {ready ? <Text color={theme.success}> ✓ hazır</Text> : null}
                 </Box>
                 <Box paddingLeft={2}>
                   <Text color={theme.faint}>
@@ -496,18 +506,18 @@ export function SetupOverlay({
 
   const title =
     step === 'key'
-      ? `${provider.name} API key`
+      ? `${provider.name} API anahtarı`
       : step === 'baseURL'
-        ? 'Local model server'
-        : 'Local model';
+        ? 'Yerel model sunucusu'
+        : 'Yerel model';
 
   return (
-    <OverlayFrame title={title} footer="enter save · esc back">
+    <OverlayFrame title={title} footer="enter kaydet · esc geri">
       {step === 'key' ? (
         <Box flexDirection="column">
           <Text color={theme.muted}>
-            Paste your {provider.name} API key. It is stored locally and never sent anywhere except{' '}
-            {provider.name}.
+            {provider.name} API anahtarını yapıştır. Yalnızca yerelde saklanır, {provider.name}{' '}
+            dışında hiçbir yere gönderilmez.
           </Text>
           <Box marginTop={1}>
             <Text color={theme.accent}>❯ </Text>
@@ -518,14 +528,14 @@ export function SetupOverlay({
           </Box>
           <Box marginTop={1}>
             <Text color={theme.faint}>
-              Tip: set {provider.env} instead and keep the key out of the config file.
+              İpucu: anahtarı yapılandırma dosyasında tutmamak için {provider.env} kullan.
             </Text>
           </Box>
         </Box>
       ) : step === 'baseURL' ? (
         <Box flexDirection="column">
           <Text color={theme.muted}>
-            The OpenAI-compatible endpoint of your local server. Ollama defaults to
+            Yerel sunucunun OpenAI uyumlu adresi. Ollama varsayılanı
             127.0.0.1:11434.
           </Text>
           <Box marginTop={1}>
@@ -541,14 +551,14 @@ export function SetupOverlay({
         </Box>
       ) : (
         <Box flexDirection="column">
-          <Text color={theme.muted}>The model id your server exposes.</Text>
+          <Text color={theme.muted}>Sunucunun sunduğu model kimliği.</Text>
           <Box marginTop={1}>
             <Text color={theme.accent}>❯ </Text>
             <Text color={theme.text}>{text}</Text>
             <Text inverse> </Text>
           </Box>
           <Box marginTop={1}>
-            <Text color={theme.faint}>Example: qwen2.5-coder:7b · llama3.3:70b</Text>
+            <Text color={theme.faint}>Örnek: qwen2.5-coder:7b · llama3.3:70b</Text>
           </Box>
         </Box>
       )}

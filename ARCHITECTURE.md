@@ -105,16 +105,19 @@ Supports `env:VAR` and `$VAR` references for secrets.
 Built with **Ink 8** + **React 19**:
 
 ```
-App.tsx          # Main state machine, event loop
-├── Transcript.tsx    # Rendered conversation (Static + dynamic)
+App.tsx          # Dashboard layout, state machine, event loop, scroll window
+├── Header.tsx        # Brand, section tabs, active model and mode
+├── Sidebar.tsx       # Live right rail: tools, technologies, project, context, resources
+├── layout.ts         # Height estimates + windowing for the fixed-height transcript
+├── Transcript.tsx    # Message cards, tool rows, timestamps, banner
 ├── PromptInput.tsx   # Custom editor (history, fuzzy completions, multiline)
 ├── PermissionPrompt.tsx  # Approval modal with diff preview, $EDITOR review
 ├── Overlays.tsx      # Help, ModelPicker, ModePicker, SessionPicker, Setup
-├── StatusBar.tsx     # Mode, model, tokens, context bar, tok/s, last tool
+├── StatusBar.tsx     # Ready pill, project, mode, stack, context bar, tok/s, last tool
 ├── DiffView.tsx      # Unified diff with line numbers and word highlighting
 ├── Markdown.tsx      # GFM tables, task lists, highlighted code fences
 ├── commands.ts       # Slash command registry + fuzzy matching (fuse.js)
-├── format.ts         # Token formatting, cost estimate, sparkline
+├── format.ts         # Token formatting, cost estimate, sparkline, Turkish summaries
 └── theme.ts          # Thin wrapper over the shared palette
 ```
 
@@ -125,12 +128,19 @@ so colours are defined once; the desktop maps them onto CSS custom properties in
 
 ### Key Design Decisions
 
-- **`<Static>` for history**: Completed transcript items use Ink's `<Static>` for native scrollback
-- **Dynamic area**: Streaming output, running tools, permission prompts, input
+- **Fixed dashboard, not scrollback**: the root box is pinned to the terminal height with
+  `overflow="hidden"`, so the header, transcript, composer and status bar never jump.
+  `layout.ts` estimates each item's rows and windows the tail of the conversation;
+  `PgUp` / `PgDn` move through history.
+- **Live right rail**: `Sidebar.tsx` reads the workspace (`package.json`, git branch),
+  the active mode's tool policy, and `os` CPU/RAM counters – no demo data. It only
+  appears when the terminal is at least 104 columns and 26 rows wide.
+- **Adaptive panels**: the rail budgets its height and drops the least useful panel
+  (technologies first) instead of clipping a border on short terminals.
 - **Custom input**: No `ink-text-input` – custom hook handles history, completions, multiline
 - **Headless mode**: `--print` / `-p` flag for non-interactive usage with JSON output option
-- **Detail toggle**: `<Static>` cannot re-render, so `Alt+D` / `/verbose` repaints the
-  transcript (clear + remount key) with tool output clipped at 4 lines or 200
+- **Detail toggle**: plain state in the dashboard, so `Alt+D` / `/verbose` re-renders
+  tool output (4 lines, or 200 when expanded) without repainting the screen
 
 ### Entry Points
 

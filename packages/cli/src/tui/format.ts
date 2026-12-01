@@ -5,17 +5,17 @@ export function summarizeCall(call: ToolCall): string {
   const path = typeof input.path === 'string' ? input.path : '';
   switch (call.name) {
     case 'read_file':
-      return `Read ${path}`;
+      return `Oku ${path}`;
     case 'write_file':
-      return `Write ${path}`;
+      return `Yaz ${path}`;
     case 'edit_file':
-      return `Edit ${path}`;
+      return `Düzenle ${path}`;
     case 'list_dir':
-      return `List ${path || '.'}`;
+      return `Listele ${path || '.'}`;
     case 'glob':
-      return `Find ${String(input.pattern ?? '')}`;
+      return `Bul ${String(input.pattern ?? '')}`;
     case 'grep':
-      return `Search /${String(input.pattern ?? '')}/`;
+      return `Ara /${String(input.pattern ?? '')}/`;
     case 'run_command': {
       const command = String(input.command ?? '');
       return `$ ${command.length > 70 ? `${command.slice(0, 67)}…` : command}`;
@@ -25,13 +25,65 @@ export function summarizeCall(call: ToolCall): string {
   }
 }
 
+const WARNING_LABELS: Record<string, string> = {
+  'deletes files recursively': 'dosyaları özyinelemeli siler',
+  'runs with elevated privileges': 'yükseltilmiş yetkilerle çalışır',
+  'formats a filesystem': 'bir dosya sistemini biçimlendirir',
+  'writes raw disk data': 'ham disk verisi yazar',
+  'rewrites or publishes git history': 'git geçmişini değiştirir veya yayınlar',
+  'publishes a package': 'bir paket yayınlar',
+  'drops database objects': 'veritabanı nesnelerini siler',
+  'contains a fork bomb': 'fork bomb içerir',
+  'writes directly to a disk device': 'doğrudan disk aygıtına yazar',
+  'restarts the machine': 'makineyi yeniden başlatır',
+};
+
+/** Core summaries are English; the terminal UI speaks Turkish. */
+export function localizeSummary(summary: string): string {
+  const prefixes: Array<[string, string]> = [
+    ['Run: ', 'Çalıştır: '],
+    ['Read ', 'Oku '],
+    ['Write ', 'Yaz '],
+    ['Edit ', 'Düzenle '],
+    ['List ', 'Listele '],
+    ['Find files matching ', 'Dosya bul '],
+    ['Find ', 'Bul '],
+    ['Search for ', 'Ara '],
+  ];
+  for (const [from, to] of prefixes) {
+    if (summary.startsWith(from)) return `${to}${summary.slice(from.length)}`;
+  }
+  return summary;
+}
+
+export function localizeReason(reason: string): string {
+  if (reason.startsWith('in ')) return `dizin: ${reason.slice(3)}`;
+  return reason;
+}
+
+export function localizeWarning(warning: string): string {
+  const match = /^This command (.+)\. Review it carefully\.$/.exec(warning);
+  if (!match) return warning;
+  const label = WARNING_LABELS[match[1]!] ?? match[1]!;
+  return `Bu komut ${label}. Dikkatle incele.`;
+}
+
+const MODE_DESCRIPTIONS: Record<string, string> = {
+  build: 'Okur, yazar ve komut çalıştırır',
+  plan: 'Salt okunur analiz; komutlardan önce sorar',
+};
+
+export function modeDescription(mode: { id: string; description: string }): string {
+  return MODE_DESCRIPTIONS[mode.id] ?? mode.description;
+}
+
 export function toolStats(result: ToolResult): string | undefined {
   const meta = result.metadata ?? {};
   if (typeof meta.added === 'number' || typeof meta.removed === 'number') {
     return `+${meta.added ?? 0} −${meta.removed ?? 0}`;
   }
-  if (typeof meta.exitCode === 'number') return `exit ${meta.exitCode}`;
-  if (typeof meta.count === 'number') return `${meta.count} ${meta.count === 1 ? 'match' : 'matches'}`;
+  if (typeof meta.exitCode === 'number') return `çıkış ${meta.exitCode}`;
+  if (typeof meta.count === 'number') return `${meta.count} ${meta.count === 1 ? 'eşleşme' : 'eşleşme'}`;
   return undefined;
 }
 
@@ -107,9 +159,9 @@ export function relativeTime(iso: string): string {
   const then = new Date(iso).getTime();
   if (Number.isNaN(then)) return '';
   const seconds = Math.max(0, Math.round((Date.now() - then) / 1000));
-  if (seconds < 60) return 'just now';
-  if (seconds < 3600) return `${Math.floor(seconds / 60)}m ago`;
-  if (seconds < 86_400) return `${Math.floor(seconds / 3600)}h ago`;
-  if (seconds < 604_800) return `${Math.floor(seconds / 86_400)}d ago`;
-  return new Date(iso).toLocaleDateString();
+  if (seconds < 60) return 'az önce';
+  if (seconds < 3600) return `${Math.floor(seconds / 60)} dk önce`;
+  if (seconds < 86_400) return `${Math.floor(seconds / 3600)} sa önce`;
+  if (seconds < 604_800) return `${Math.floor(seconds / 86_400)} gün önce`;
+  return new Date(iso).toLocaleDateString('tr-TR');
 }

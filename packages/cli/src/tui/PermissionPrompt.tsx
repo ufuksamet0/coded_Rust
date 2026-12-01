@@ -6,6 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { Box, Text, useInput, useStdin } from 'ink';
 import type { PermissionAnswer, PermissionRequest } from '@coded/core';
 import { DiffView, diffRowCount } from './DiffView.js';
+import { localizeReason, localizeSummary, localizeWarning } from './format.js';
 import { theme } from './theme.js';
 
 const WINDOW = 12;
@@ -135,35 +136,36 @@ export function PermissionPrompt({
     >
       <Box>
         <Text color={dangerous ? theme.error : theme.warning} bold>
-          {dangerous ? 'Dangerous action' : 'Permission required'}
+          {dangerous ? 'Tehlikeli işlem' : 'Onay gerekli'}
         </Text>
         <Text color={theme.faint}> · {request.tool}</Text>
       </Box>
       <Box marginTop={1}>
-        <Text color={theme.text}>{request.summary}</Text>
+        <Text color={theme.text}>{localizeSummary(request.summary)}</Text>
       </Box>
       {filePath ? <Text color={theme.muted}>{filePath}</Text> : null}
-      {request.reason ? <Text color={theme.muted}>{request.reason}</Text> : null}
+      {request.reason ? <Text color={theme.muted}>{localizeReason(request.reason)}</Text> : null}
       {request.warning ? (
         <Box marginTop={1}>
-          <Text color={theme.error}>⚠ {request.warning}</Text>
+          <Text color={theme.error}>⚠ {localizeWarning(request.warning)}</Text>
         </Box>
       ) : null}
       {request.diff ? (
         <Box marginTop={1} flexDirection="column">
           <DiffView diff={request.diff} maxLines={expanded ? 200 : WINDOW} offset={expanded ? 0 : offset} />
           {rows > WINDOW && !expanded ? (
-            <Text color={theme.faint}>↑/↓ scroll · d expand ({rows} lines)</Text>
+            <Text color={theme.faint}>↑/↓ kaydır · d genişlet ({rows} satır)</Text>
           ) : null}
-          {expanded ? <Text color={theme.faint}>d collapse</Text> : null}
+          {expanded ? <Text color={theme.faint}>d daralt</Text> : null}
         </Box>
       ) : null}
       {dangerous ? (
         <Box marginTop={1} flexDirection="column">
           <Text color={theme.text}>
-            Type <Text bold>evet</Text> + Enter to allow, <Text bold>n</Text> or Esc to deny.
+            İzin vermek için <Text bold>evet</Text> yaz + Enter, reddetmek için{' '}
+            <Text bold>n</Text> veya Esc.
           </Text>
-          <Text color={theme.faint}>Ctrl+E opens this in $EDITOR for review.</Text>
+          <Text color={theme.faint}>Ctrl+E bunu incelemek üzere $EDITOR'de açar.</Text>
           <Box>
             <Text color={theme.accent}>❯ </Text>
             <Text color={theme.text}>{typed}</Text>
@@ -176,16 +178,16 @@ export function PermissionPrompt({
             <Text color={theme.success} bold>
               y
             </Text>
-            <Text color={theme.muted}> allow once · </Text>
+            <Text color={theme.muted}> izin ver · </Text>
             <Text color={theme.accent} bold>
               a
             </Text>
-            <Text color={theme.muted}> always this session · </Text>
+            <Text color={theme.muted}> oturum boyunca · </Text>
             <Text color={theme.error} bold>
               n
             </Text>
-            <Text color={theme.muted}> deny · </Text>
-            <Text color={theme.muted}>d diff · e editor</Text>
+            <Text color={theme.muted}> reddet · </Text>
+            <Text color={theme.muted}>d diff · e editör</Text>
           </Text>
         </Box>
       )}

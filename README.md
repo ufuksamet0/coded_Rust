@@ -4,7 +4,7 @@ An open-source, model-agnostic AI coding assistant for the terminal and desktop.
 
 ## Features
 
-- **Terminal-first TUI** – Polished interactive interface built with Ink 8 + React 19
+- **Terminal-first TUI** – A full-screen dashboard built with Ink 8 + React 19: header tabs, a live right rail (tools, technologies, project, context, resources), card-style messages and a status bar
 - **Cross-platform desktop app** – Electron + React with native feel on macOS, Windows, Linux
 - **One palette, two UIs** – Shared colour tokens (`@coded/core/theme`) drive the terminal and the desktop app
 - **Model-agnostic** – Plug in your own API keys for OpenAI, Anthropic, Google, Meta, or local models (Ollama, LM Studio, etc.)
@@ -102,6 +102,20 @@ coded/
 | `coded models` | List available models |
 | `coded doctor` | Check configuration |
 
+### TUI Layout
+
+The terminal UI is a fixed dashboard rather than a scrolling log:
+
+- **Header** – brand, section tabs, active model and mode
+- **Transcript** – user and assistant cards with timestamps, tool rows with diffs and output
+- **Right rail** – enabled tools for the current mode, project technologies, git branch,
+  context usage and live CPU / RAM, sampled every two seconds
+- **Composer** – rounded input with `/` command and `@` file completion
+- **Status bar** – ready state, project, mode, stack and context bar (segments hide on narrow terminals)
+
+The rail appears at 104 columns and 26 rows or wider; below that the transcript takes the full width.
+Heartbeat text (hints, stack, last tool) is dropped before anything is allowed to wrap.
+
 ## TUI Keybindings
 
 | Key | Action |
@@ -113,6 +127,8 @@ coded/
 | `@` | File mentions with a live mini preview |
 | `Shift+Tab` | Switch mode |
 | `Alt+D` | Expand / collapse tool output |
+| `PgUp` / `PgDn` | Scroll the transcript |
+| `Alt+2` / `Alt+3` / `Alt+4` | Models / sessions / help |
 | `Ctrl+P` | Pause after the current tool finishes |
 | `Ctrl+C` | Stop / clear / exit |
 | `Ctrl+L` | Clear screen |

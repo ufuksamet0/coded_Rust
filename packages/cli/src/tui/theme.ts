@@ -1,25 +1,44 @@
 import { darkThemeTokens, lightThemeTokens, type ThemeTokens } from '@coded/core';
 
-type ExtraKeys = 'code' | 'blue' | 'purple' | 'green' | 'red' | 'yellow' | 'cyan';
+type ExtraKeys =
+  | 'code'
+  | 'blue'
+  | 'purple'
+  | 'green'
+  | 'red'
+  | 'yellow'
+  | 'cyan'
+  | 'panel'
+  | 'panelAlt'
+  | 'line'
+  | 'accentDim';
 
 const darkExtras: Record<ExtraKeys, string> = {
-  code: '#c9d1f0',
-  blue: '#79c0ff',
-  purple: '#d2a8ff',
-  green: '#7ee787',
-  red: '#ff7b72',
-  yellow: '#e3b341',
-  cyan: '#56d4dd',
+  code: '#cfc9e8',
+  blue: '#8ab4ff',
+  purple: '#d8b4fe',
+  green: '#6ee7b7',
+  red: '#fda4af',
+  yellow: '#fcd34d',
+  cyan: '#67e8f9',
+  panel: '#12111f',
+  panelAlt: '#171528',
+  line: '#2a2347',
+  accentDim: '#2b2150',
 };
 
 const lightExtras: Record<ExtraKeys, string> = {
-  code: '#24292f',
-  blue: '#0969da',
-  purple: '#8250df',
-  green: '#116329',
-  red: '#cf222e',
-  yellow: '#7a5c00',
-  cyan: '#0a7ea4',
+  code: '#2a2440',
+  blue: '#1d4ed8',
+  purple: '#7c3aed',
+  green: '#047857',
+  red: '#be123c',
+  yellow: '#a16207',
+  cyan: '#0e7490',
+  panel: '#f7f5ff',
+  panelAlt: '#efecff',
+  line: '#e4defb',
+  accentDim: '#ede9fe',
 };
 
 export type Theme = ThemeTokens & Record<ExtraKeys, string>;

@@ -19,18 +19,39 @@ export function TranscriptEntry({
       return <Banner workspace={item.workspace} model={item.model} version={item.version} />;
     case 'user':
       return (
-        <Box marginTop={1}>
-          <Text color={theme.accent} bold>
-            ❯{' '}
-          </Text>
-          <Text color={theme.text} bold>
-            {item.text}
-          </Text>
+        <Box flexDirection="column" marginTop={1}>
+          <Box>
+            <Text color={theme.accent} bold>
+              ▣{' '}
+            </Text>
+            <Text color={theme.text} bold>
+              Sen
+            </Text>
+            <Text color={theme.faint}> {formatClock(item.at)}</Text>
+          </Box>
+          <Box
+            borderStyle="round"
+            borderColor={theme.border}
+            paddingX={1}
+            marginTop={0}
+            flexDirection="column"
+          >
+            <Text color={theme.text}>{item.text}</Text>
+          </Box>
         </Box>
       );
     case 'assistant':
       return (
         <Box marginTop={1} flexDirection="column">
+          <Box>
+            <Text color={theme.accent} bold>
+              ◈{' '}
+            </Text>
+            <Text color={theme.text} bold>
+              Coded
+            </Text>
+            <Text color={theme.faint}> {formatClock(item.at)}</Text>
+          </Box>
           <Markdown text={item.text} />
         </Box>
       );
@@ -55,7 +76,7 @@ export function TranscriptEntry({
           paddingX={1}
         >
           <Text color={theme.error} bold>
-            Error
+            Hata
           </Text>
           <Text color={theme.text}>{item.text}</Text>
           {item.hint ? <Text color={theme.muted}>{item.hint}</Text> : null}
@@ -98,25 +119,26 @@ function ToolEntry({
         {item.durationMs !== undefined ? (
           <Text color={theme.faint}> · {formatDuration(item.durationMs)}</Text>
         ) : null}
+        <Text color={theme.faint}> {formatClock(item.at)}</Text>
       </Box>
       {item.diff ? (
-        <Box marginTop={1} paddingLeft={2}>
-          <DiffView diff={item.diff} maxLines={verbose ? 200 : 12} />
+        <Box marginTop={0} paddingLeft={2}>
+          <DiffView diff={item.diff} maxLines={verbose ? 200 : 10} />
         </Box>
       ) : null}
       {errorBlock ? (
-        <Box marginTop={1} paddingLeft={2} flexDirection="column">
+        <Box marginTop={0} paddingLeft={2} flexDirection="column">
           <Text color={theme.error}>{errorBlock.text}</Text>
           {errorBlock.hidden > 0 ? (
-            <Text color={theme.faint}>… {errorBlock.hidden} more lines · alt+d</Text>
+            <Text color={theme.faint}>… {errorBlock.hidden} satır daha · alt+d</Text>
           ) : null}
         </Box>
       ) : null}
       {outputBlock ? (
-        <Box marginTop={1} paddingLeft={2} flexDirection="column">
+        <Box marginTop={0} paddingLeft={2} flexDirection="column">
           <Text color={theme.muted}>{outputBlock.text}</Text>
           {outputBlock.hidden > 0 ? (
-            <Text color={theme.faint}>… {outputBlock.hidden} more lines · alt+d</Text>
+            <Text color={theme.faint}>… {outputBlock.hidden} satır daha · alt+d</Text>
           ) : null}
         </Box>
       ) : null}
@@ -150,7 +172,7 @@ export function Banner({
 }): React.JSX.Element {
   const branch = getGitBranch(workspace);
   return (
-    <Box flexDirection="column" marginTop={1} marginBottom={1}>
+    <Box flexDirection="column" marginBottom={1}>
       <Box>
         <Text color={theme.accent} bold>
           ◆ coded
@@ -165,29 +187,38 @@ export function Banner({
           </>
         ) : null}
       </Box>
-      <Box>
-        <Text color={theme.faint}>Describe a change, ask about the code, or type / for commands · </Text>
-        <Text color={theme.muted}>{shortenPath(model, 40)}</Text>
-      </Box>
+      <Text color={theme.faint}>
+        Ne geliştirmek istiyorsun? · <Text color={theme.muted}>/</Text> komutlar ·{' '}
+        <Text color={theme.muted}>@</Text> dosya · <Text color={theme.muted}>shift+tab</Text> mod
+      </Text>
+      <Text color={theme.faint}>
+        Model: <Text color={theme.muted}>{shortenPath(model, 44)}</Text>
+      </Text>
     </Box>
   );
 }
 
+export function formatClock(at?: number): string {
+  const date = at ? new Date(at) : new Date();
+  return `${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;
+}
+
 let cachedBranch: { workspace: string; branch: string | undefined } | undefined;
 
-function getGitBranch(workspace: string): string | undefined {
+export function getGitBranch(workspace: string): string | undefined {
   if (cachedBranch?.workspace === workspace) return cachedBranch.branch;
   let branch: string | undefined;
   try {
     // Synchronous one-shot; runs once per workspace.
-    branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], {
-      cwd: workspace,
-      encoding: 'utf8',
-      timeout: 2000,
-      stdio: ['ignore', 'pipe', 'ignore'],
-    })
-      .trim()
-      .slice(0, 40) || undefined;
+    branch =
+      execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], {
+        cwd: workspace,
+        encoding: 'utf8',
+        timeout: 2000,
+        stdio: ['ignore', 'pipe', 'ignore'],
+      })
+        .trim()
+        .slice(0, 40) || undefined;
     if (branch === 'HEAD') branch = undefined;
   } catch {
     branch = undefined;

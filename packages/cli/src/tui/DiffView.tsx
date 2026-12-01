@@ -33,7 +33,7 @@ export function DiffView({
 
   return (
     <Box flexDirection="column">
-      {offset > 0 ? <Text color={theme.faint}>↑ {offset} more lines</Text> : null}
+      {offset > 0 ? <Text color={theme.faint}>↑ {offset} satır daha</Text> : null}
       {visible.map((entry, index) => {
         const { row } = entry;
         if (row.type === '@') {
@@ -60,7 +60,7 @@ export function DiffView({
       })}
       {hidden > 0 ? (
         <Text color={theme.faint}>
-          [+] {hidden} more line{hidden === 1 ? '' : 's'}
+          [+] {hidden} satır daha
         </Text>
       ) : null}
     </Box>

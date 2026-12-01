@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { execFileSync } from 'node:child_process';
-import { Box, Static, Text, useApp, useInput, useStdout } from 'ink';
+import { Box, Text, useApp, useInput, useStdout } from 'ink';
 import fg from 'fast-glob';
 import {
   Agent,
@@ -24,11 +24,14 @@ import {
   type ToolCall,
   type ToolResult,
 } from '@coded/core';
-import { Banner, TranscriptEntry } from './Transcript.js';
+import { TranscriptEntry } from './Transcript.js';
 import { Markdown } from './Markdown.js';
 import { PromptInput } from './PromptInput.js';
 import { PermissionPrompt } from './PermissionPrompt.js';
 import { StatusBar } from './StatusBar.js';
+import { Header } from './Header.js';
+import { Sidebar, useDashboardData } from './Sidebar.js';
+import { windowItems } from './layout.js';
 import {
   HelpOverlay,
   ModePicker,
@@ -38,7 +41,7 @@ import {
   type SetupResult,
 } from './Overlays.js';
 import { theme, applyTheme, spinnerFrames } from './theme.js';
-import { formatTokens, estimateCost, sparkline, summarizeCall, toolStats, uid } from './format.js';
+import { formatTokens, estimateCost, modeDescription, sparkline, summarizeCall, toolStats, uid } from './format.js';
 import { markUsed } from './commands.js';
 import { saveTheme } from '../setup.js';
 import type {
@@ -101,16 +104,29 @@ export function App(props: AppProps): React.JSX.Element {
     inputTokens: props.resume?.usage?.inputTokens ?? 0,
     outputTokens: props.resume?.usage?.outputTokens ?? 0,
   });
-  const [staticKey, setStaticKey] = useState(0);
   const [clearSignal, setClearSignal] = useState(0);
   const [busy, setBusy] = useState(false);
   const [tokPerSec, setTokPerSec] = useState(0);
   const [lastTool, setLastTool] = useState<{ summary: string; durationMs: number } | undefined>(undefined);
   const [verboseTools, setVerboseTools] = useState(false);
+  const [scrollBack, setScrollBack] = useState(0);
+  const [dims, setDims] = useState(() => readDims(stdout));
 
   useEffect(() => {
     applyTheme(config.ui.theme);
   }, [config.ui.theme]);
+
+  useEffect(() => {
+    const onResize = () => {
+      setDims(readDims(stdout));
+      // A resize invalidates any manual scroll offset.
+      setScrollBack(0);
+    };
+    stdout.on('resize', onResize);
+    return () => {
+      stdout.off('resize', onResize);
+    };
+  }, [stdout]);
 
   const agentRef = useRef<Agent | null>(null);
   const abortRef = useRef<AbortController | null>(null);
@@ -128,7 +144,9 @@ export function App(props: AppProps): React.JSX.Element {
   const tick = useTick(busy);
   const spinner = spinnerFrames[Math.floor(tick / 80) % spinnerFrames.length]!;
   const elapsed = busy ? tick - turnStartedRef.current : 0;
-  const narrow = (process.stdout.columns ?? 100) < 80;
+  const narrow = dims.columns < 80;
+  const showSidebar = dims.columns >= 104 && dims.rows >= 26;
+  const { info, resources } = useDashboardData(props.workspace);
 
   const addItem = useCallback((item: TranscriptItem) => {
     setItems((current) => [...current, item]);
@@ -249,7 +267,7 @@ export function App(props: AppProps): React.JSX.Element {
         .split('\n')
         .filter(Boolean)
         .slice(0, 4);
-      if (status.length > 0) addNotice(`Git status:\n${status.map((line) => `· ${line}`).join('\n')}`);
+      if (status.length > 0) addNotice(`Git durumu:\n${status.map((line) => `· ${line}`).join('\n')}`);
     } catch {
       // Not a git repo — stay quiet.
     }
@@ -259,7 +277,7 @@ export function App(props: AppProps): React.JSX.Element {
         const recent = sessions.slice(0, 3);
         if (recent.length > 0) {
           const lines = recent.map((session) => `· ${session.title} (/resume ${session.id.slice(0, 8)}…)`);
-          addNotice(`Recent sessions:\n${lines.join('\n')}`);
+          addNotice(`Son oturumlar:\n${lines.join('\n')}`);
         }
       } catch {
         // Best effort.
@@ -305,7 +323,8 @@ export function App(props: AppProps): React.JSX.Element {
       turnStartedRef.current = Date.now();
       turnStartUsageRef.current = { ...tokens, at: Date.now() };
       turnOutputCharsRef.current = 0;
-      addItem({ id: uid('u'), type: 'user', text });
+      addItem({ id: uid('u'), type: 'user', text, at: Date.now() });
+      setScrollBack(0);
       setHistory((current) => [...current, text]);
       setInputValue('');
       setStatus('thinking');
@@ -338,7 +357,7 @@ export function App(props: AppProps): React.JSX.Element {
               setStreaming(null);
               const content = event.message?.role === 'assistant' ? event.message.content : '';
               if (content.trim()) {
-                addItem({ id: uid('a'), type: 'assistant', text: content });
+                addItem({ id: uid('a'), type: 'assistant', text: content, at: Date.now() });
               }
               if (event.message?.role === 'assistant' && event.message.toolCalls?.length) {
                 setStatus('tool');
@@ -373,7 +392,7 @@ export function App(props: AppProps): React.JSX.Element {
               if (pauseAfterToolRef.current) {
                 pauseAfterToolRef.current = false;
                 abortRef.current?.abort();
-                addNotice('Paused after this tool. Type to continue.', 'warning');
+                addNotice('Bu araçtan sonra duraklatıldı. Devam etmek için yaz.', 'warning');
               }
               setStatus('thinking');
               break;
@@ -418,12 +437,12 @@ export function App(props: AppProps): React.JSX.Element {
   const abort = useCallback(() => {
     if (resolverRef.current) answerPermission('deny');
     abortRef.current?.abort();
-    addNotice('Stopped.');
+    addNotice('Durduruldu.');
   }, [addNotice, answerPermission]);
 
   const clearAll = useCallback(() => {
     if (busyRef.current) {
-      addNotice('Stop the current turn before clearing.', 'warning');
+      addNotice('Temizlemeden önce geçerli turu durdur.', 'warning');
       return;
     }
     agentRef.current?.reset();
@@ -431,39 +450,38 @@ export function App(props: AppProps): React.JSX.Element {
     messagesRef.current = [];
     sessionIdRef.current = undefined;
     setItems([bannerItem(props.workspace, modelRef, props.version)]);
-    setStaticKey((current) => current + 1);
+    setScrollBack(0);
     setTokens({ inputTokens: 0, outputTokens: 0 });
     setHistory([]);
     setInputValue('');
     stdout.write('\u001b[2J\u001b[3J\u001b[H');
   }, [addNotice, modelRef, props.version, props.workspace, stdout]);
 
-  // <Static> output is written once and never re-rendered, so toggling the
-  // detail level has to repaint the transcript from scratch.
+  // Tool detail level is plain state in the dashboard, so no repaint is needed.
   const toggleVerbose = useCallback(() => {
     const next = !verboseRef.current;
     verboseRef.current = next;
     setVerboseTools(next);
-    stdout.write('\u001b[2J\u001b[3J\u001b[H');
-    setStaticKey((current) => current + 1);
-    addNotice(next ? 'Tool details expanded (Alt+D to collapse).' : 'Tool details collapsed (Alt+D to expand).');
-  }, [addNotice, stdout]);
+    addNotice(
+      next ? 'Araç detayları açıldı (Alt+D ile kapat).' : 'Araç detayları kapandı (Alt+D ile aç).',
+    );
+  }, [addNotice]);
 
   const switchMode = useCallback(
     (id: string) => {
       if (busyRef.current) {
-        addNotice('Stop the current turn before switching modes.', 'warning');
+        addNotice('Mod değiştirmeden önce geçerli turu durdur.', 'warning');
         return;
       }
       const next = listModes(config).find((candidate) => candidate.id === id);
       if (!next) {
-        addNotice(`Unknown mode "${id}". Available: ${listModes(config).map((m) => m.id).join(', ')}`, 'warning');
+        addNotice(`Bilinmeyen mod "${id}". Mevcut: ${listModes(config).map((m) => m.id).join(', ')}`, 'warning');
         return;
       }
       setMode(next);
       agentRef.current?.updateMode(next);
       setOverlay(null);
-      addNotice(`Mode: ${next.name} — ${next.description}`, 'success');
+      addNotice(`Mod: ${next.name} — ${modeDescription(next)}`, 'success');
     },
     [addNotice, config],
   );
@@ -475,7 +493,7 @@ export function App(props: AppProps): React.JSX.Element {
   const switchModel = useCallback(
     (ref: string) => {
       if (busyRef.current) {
-        addNotice('Stop the current turn before switching models.', 'warning');
+        addNotice('Model değiştirmeden önce geçerli turu durdur.', 'warning');
         return;
       }
       try {
@@ -486,7 +504,7 @@ export function App(props: AppProps): React.JSX.Element {
         addNotice(`Model: ${ref}`, 'success');
       } catch (error) {
         if (error instanceof CodedError && error.code === 'auth') {
-          addNotice('That provider needs an API key.', 'warning');
+          addNotice('Bu sağlayıcı bir API anahtarı gerektiriyor.', 'warning');
           setOverlay({ kind: 'setup', provider: parseModelRef(ref).provider });
           return;
         }
@@ -517,9 +535,12 @@ export function App(props: AppProps): React.JSX.Element {
           bannerItem(props.workspace, data.meta.model, props.version),
           ...convertMessages(data.messages),
         ]);
-        setStaticKey((current) => current + 1);
-        setTokens({ inputTokens: 0, outputTokens: 0 });
-        addNotice(`Resumed "${data.meta.title}"`, 'success');
+        setScrollBack(0);
+        setTokens({
+          inputTokens: data.usage?.inputTokens ?? 0,
+          outputTokens: data.usage?.outputTokens ?? 0,
+        });
+        addNotice(`"${data.meta.title}" oturumuna devam ediliyor`, 'success');
       } catch (error) {
         addNotice(errorMessage(error), 'warning');
       }
@@ -536,7 +557,7 @@ export function App(props: AppProps): React.JSX.Element {
       setMode(nextMode);
       agentRef.current = null;
       setOverlay(null);
-      addNotice(`Connected ${result.providerId} · ${result.modelRef}`, 'success');
+      addNotice(`Bağlandı: ${result.providerId} · ${result.modelRef}`, 'success');
     },
     [addNotice, config, mode.id, props.workspace],
   );
@@ -544,12 +565,12 @@ export function App(props: AppProps): React.JSX.Element {
   const compact = useCallback(() => {
     const agent = agentRef.current;
     if (!agent || agent.messages.length === 0) {
-      addNotice('Nothing to compact yet.');
+      addNotice('Henüz sıkıştırılacak bir şey yok.');
       return;
     }
     const kept = agent.retainRecent(8);
     messagesRef.current = [...agent.messages];
-    addNotice(`Compacted context to ${kept} messages.`, 'success');
+    addNotice(`Bağlam ${kept} mesaja sıkıştırıldı.`, 'success');
   }, [addNotice]);
 
   const runCommand = useCallback(
@@ -571,9 +592,9 @@ export function App(props: AppProps): React.JSX.Element {
             saveTheme(next);
             const updated = loadConfigFromDisk(props.workspace, config);
             setConfig(updated);
-            addNotice(`Theme: ${next}`, 'success');
+            addNotice(`Tema: ${next}`, 'success');
           } else {
-            addNotice('Usage: /theme dark|light', 'warning');
+            addNotice('Kullanım: /theme dark|light', 'warning');
           }
           break;
         }
@@ -583,7 +604,7 @@ export function App(props: AppProps): React.JSX.Element {
         case 'fork': {
           const messages = agentRef.current?.messages ?? messagesRef.current;
           if (!messages || messages.length === 0) {
-            addNotice('Nothing to fork yet.', 'warning');
+            addNotice('Henüz ayrılacak bir sohbet yok.', 'warning');
             break;
           }
           const current = agentRef.current;
@@ -599,7 +620,7 @@ export function App(props: AppProps): React.JSX.Element {
               sessionIdRef.current = meta.id;
               if (current) messagesRef.current = [...current.messages];
               else messagesRef.current = [...messages];
-              addNotice(`Forked into "${meta.title}"`, 'success');
+              addNotice(`"${meta.title}" oturumuna ayrıldı`, 'success');
             } catch (error) {
               addError(error);
             }
@@ -634,7 +655,7 @@ export function App(props: AppProps): React.JSX.Element {
         case 'usage': {
           const total = tokens.inputTokens + tokens.outputTokens;
           if (total === 0 && usageHistoryRef.current.length === 0) {
-            addNotice('No tokens used yet.');
+            addNotice('Henüz token kullanılmadı.');
             break;
           }
           const cost = estimateCost(modelRef, tokens.inputTokens, tokens.outputTokens);
@@ -662,7 +683,7 @@ export function App(props: AppProps): React.JSX.Element {
         case '':
           break;
         default:
-          addNotice(`Unknown command /${name}. Type /help.`, 'warning');
+          addNotice(`Bilinmeyen komut /${name}. /help yaz.`, 'warning');
       }
     },
     [addNotice, clearAll, compact, exit, loadSession, openSessions, send, switchMode, switchModel, tokens],
@@ -704,9 +725,9 @@ export function App(props: AppProps): React.JSX.Element {
       if (key.ctrl && input === 'p') {
         if (busyRef.current) {
           pauseAfterToolRef.current = true;
-          addNotice('Will pause after the current tool finishes.', 'warning');
+          addNotice('Geçerli araç bittikten sonra duraklatılacak.', 'warning');
         } else {
-          addNotice('Nothing running to pause.', 'warning');
+          addNotice('Duraklatılacak çalışan bir işlem yok.', 'warning');
         }
         return;
       }
@@ -722,6 +743,26 @@ export function App(props: AppProps): React.JSX.Element {
         toggleVerbose();
         return;
       }
+      if (key.pageUp) {
+        setScrollBack((current) => current + 3);
+        return;
+      }
+      if (key.pageDown) {
+        setScrollBack((current) => Math.max(0, current - 3));
+        return;
+      }
+      if (key.meta && input === '2') {
+        setOverlay({ kind: 'models' });
+        return;
+      }
+      if (key.meta && input === '3') {
+        setOverlay({ kind: 'sessions' });
+        return;
+      }
+      if (key.meta && input === '4') {
+        setOverlay({ kind: 'help' });
+        return;
+      }
       if (key.tab && key.shift) {
         toggleMode();
       }
@@ -732,94 +773,178 @@ export function App(props: AppProps): React.JSX.Element {
   const models = useMemo(() => listModels(config.providers), [config.providers]);
   const modes = useMemo(() => listModes(config), [config]);
 
+  const sidebarVisible = showSidebar && !permission && overlay === null;
+  const composerLines = Math.min(6, Math.max(1, inputValue.split('\n').length));
+  const mentionActive =
+    /(^|\s)@[^\s@]*$/.test(inputValue) ||
+    (inputValue.startsWith('/') && !inputValue.slice(1).includes(' '));
+  const composerHeight = 4 + (composerLines - 1) + (mentionActive ? 18 : 0);
+  const chromeRows = 3 + 1;
+  const reserved = permission || overlay ? 0 : composerHeight;
+  const mainHeight = Math.max(10, dims.rows - chromeRows - reserved);
+  const paneWidth = dims.columns - (sidebarVisible ? 37 : 0);
+  const innerWidth = Math.max(24, paneWidth - 2);
+  const transcriptWindow = windowItems(items, innerWidth, Math.max(4, mainHeight - 1), scrollBack);
+
   return (
-    <>
-      <Static key={staticKey} items={items}>
-        {(item) => <TranscriptEntry key={item.id} item={item} verbose={verboseTools} />}
-      </Static>
+    <Box flexDirection="column" height={dims.rows} overflow="hidden">
+      <Header
+        version={props.version}
+        model={modelRef}
+        mode={mode}
+        busy={busy}
+        compact={narrow}
+        columns={dims.columns}
+      />
 
-      <Box flexDirection="column">
-        {streaming && streaming.text.length > 0 ? (
-          <Box marginTop={1} flexDirection="column">
-            <Markdown text={`${streaming.text}▍`} />
-          </Box>
-        ) : null}
-
-        {running.map((tool) => (
-          <Box key={tool.callId} marginTop={1}>
-            <Text color={theme.accent}>{spinner} </Text>
-            <Text color={theme.text}>{tool.summary}</Text>
-            <Text color={theme.faint}> · {formatElapsed(tick - tool.startedAt)}</Text>
-          </Box>
-        ))}
-
-        {permission ? (
-          <PermissionPrompt request={permission} onAnswer={answerPermission} />
-        ) : overlay?.kind === 'help' ? (
-          <HelpOverlay onClose={() => setOverlay(null)} />
-        ) : overlay?.kind === 'models' ? (
-          <ModelPicker
-            models={models}
-            current={modelRef}
-            config={config}
-            onSelect={switchModel}
-            onNeedKey={(provider) => setOverlay({ kind: 'setup', provider })}
-            onClose={() => setOverlay(null)}
-          />
-        ) : overlay?.kind === 'modes' ? (
-          <ModePicker
-            modes={modes}
-            current={mode.id}
-            onSelect={switchMode}
-            onClose={() => setOverlay(null)}
-          />
-        ) : overlay?.kind === 'sessions' ? (
-          <SessionPicker
-            sessions={sessions}
-            onSelect={(id) => void loadSession(id)}
-            onClose={() => setOverlay(null)}
-          />
-        ) : overlay?.kind === 'setup' ? (
-          <SetupOverlay
-            config={config}
-            initialProvider={overlay.provider}
-            onComplete={handleSetupComplete}
-            onCancel={() => setOverlay(null)}
-          />
-        ) : (
-          <Box marginTop={1}>
-            <PromptInput
-              value={inputValue}
-              onChange={setInputValue}
-              onSubmit={submit}
-              disabled={busy}
-              files={files}
-              history={history}
-              clearSignal={clearSignal}
-              workspace={props.workspace}
+      <Box flexDirection="row" height={mainHeight}>
+        <Box
+          flexDirection="column"
+          flexGrow={1}
+          paddingX={1}
+          overflow="hidden"
+        >
+          {permission ? (
+            <PermissionPrompt request={permission} onAnswer={answerPermission} />
+          ) : overlay?.kind === 'help' ? (
+            <HelpOverlay onClose={() => setOverlay(null)} />
+          ) : overlay?.kind === 'models' ? (
+            <ModelPicker
+              models={models}
+              current={modelRef}
+              config={config}
+              onSelect={switchModel}
+              onNeedKey={(provider) => setOverlay({ kind: 'setup', provider })}
+              onClose={() => setOverlay(null)}
             />
-          </Box>
-        )}
+          ) : overlay?.kind === 'modes' ? (
+            <ModePicker
+              modes={modes}
+              current={mode.id}
+              onSelect={switchMode}
+              onClose={() => setOverlay(null)}
+            />
+          ) : overlay?.kind === 'sessions' ? (
+            <SessionPicker
+              sessions={sessions}
+              onSelect={(id) => void loadSession(id)}
+              onClose={() => setOverlay(null)}
+            />
+          ) : overlay?.kind === 'setup' ? (
+            <SetupOverlay
+              config={config}
+              initialProvider={overlay.provider}
+              onComplete={handleSetupComplete}
+              onCancel={() => setOverlay(null)}
+            />
+          ) : (
+            <>
+              {transcriptWindow.hiddenAbove > 0 ? (
+                <Text color={theme.faint}>
+                  ↑ {transcriptWindow.hiddenAbove} önceki mesaj · PgUp
+                </Text>
+              ) : null}
+              {transcriptWindow.visible.map((item) => (
+                <TranscriptEntry key={item.id} item={item} verbose={verboseTools} />
+              ))}
 
-        {!overlay ? (
-          <StatusBar
+              {streaming && streaming.text.length > 0 ? (
+                <Box marginTop={1} flexDirection="column">
+                  <Box>
+                    <Text color={theme.accent} bold>
+                      ◈{' '}
+                    </Text>
+                    <Text color={theme.text} bold>
+                      Coded
+                    </Text>
+                    <Text color={theme.accent}> {spinner}</Text>
+                  </Box>
+                  <Markdown text={`${streaming.text}▍`} />
+                </Box>
+              ) : null}
+
+              {running.map((tool) => {
+                const progress = Math.floor((tick / 120) % 20);
+                return (
+                  <Box
+                    key={tool.callId}
+                    marginTop={1}
+                    borderStyle="round"
+                    borderColor={theme.accentDim}
+                    paddingX={1}
+                    flexDirection="column"
+                  >
+                    <Box justifyContent="space-between">
+                      <Box>
+                        <Text color={theme.accent}>{spinner} </Text>
+                        <Text color={theme.text}>{tool.summary}</Text>
+                      </Box>
+                      <Text color={theme.faint}>{formatElapsed(tick - tool.startedAt)}</Text>
+                    </Box>
+                    <Text>
+                      <Text color={theme.accent}>{'▰'.repeat(progress)}</Text>
+                      <Text color={theme.line}>{'▱'.repeat(20 - progress)}</Text>
+                    </Text>
+                  </Box>
+                );
+              })}
+
+              {transcriptWindow.scrolled ? (
+                <Text color={theme.faint}>PgDn en sona ↓</Text>
+              ) : null}
+            </>
+          )}
+        </Box>
+
+        {sidebarVisible ? (
+          <Sidebar
+            info={info}
+            resources={resources}
             mode={mode}
             model={modelRef}
             inputTokens={tokens.inputTokens}
             outputTokens={tokens.outputTokens}
-            busy={busy}
-            status={status}
-            running={running[running.length - 1]}
-            elapsedMs={elapsed}
-            spinner={spinner}
-            tokPerSec={busy ? tokPerSec : undefined}
             contextBudget={config.limits.contextTokens}
-            lastTool={busy ? undefined : lastTool}
-            compact={narrow}
+            height={mainHeight}
           />
         ) : null}
       </Box>
-    </>
+
+      {permission || overlay ? null : (
+        <PromptInput
+          value={inputValue}
+          onChange={setInputValue}
+          onSubmit={submit}
+          disabled={busy}
+          files={files}
+          history={history}
+          clearSignal={clearSignal}
+          workspace={props.workspace}
+        />
+      )}
+
+      <StatusBar
+        mode={mode}
+        model={modelRef}
+        inputTokens={tokens.inputTokens}
+        outputTokens={tokens.outputTokens}
+        busy={busy}
+        status={status}
+        running={running[running.length - 1]}
+        elapsedMs={elapsed}
+        spinner={spinner}
+        tokPerSec={busy ? tokPerSec : undefined}
+        contextBudget={config.limits.contextTokens}
+        lastTool={busy ? undefined : lastTool}
+        compact={narrow}
+        columns={dims.columns}
+        projectName={info.name}
+        stackLabel={info.technologies
+          .slice(0, 2)
+          .map((tech) => tech.name)
+          .join(' · ')}
+      />
+    </Box>
   );
 }
 
@@ -874,7 +999,13 @@ function toolItemFromResult(result: ToolResult, call: ToolCall | undefined): Tra
     diff: typeof metadata.diff === 'string' ? metadata.diff : undefined,
     stats: toolStats(result),
     durationMs: typeof metadata.durationMs === 'number' ? metadata.durationMs : undefined,
+    at: Date.now(),
   };
+}
+
+function readDims(stdout: unknown): { columns: number; rows: number } {
+  const stream = stdout as { columns?: number; rows?: number };
+  return { columns: stream.columns ?? 100, rows: stream.rows ?? 30 };
 }
 
 function useTick(active: boolean): number {
