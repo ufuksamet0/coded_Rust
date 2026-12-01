@@ -46,6 +46,10 @@
     "./desktop/desktop-agent.js": {
       "types": "./dist/desktop/desktop-agent.d.ts",
       "import": "./dist/desktop/desktop-agent.js"
+    },
+    "./theme.js": {
+      "types": "./dist/theme.d.ts",
+      "import": "./dist/theme.js"
     }
   },
   "files": ["dist"],

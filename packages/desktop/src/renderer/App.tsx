@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { api, type DesktopAgentEvent, type SessionListItem } from './api';
 import { Transcript } from './components/Transcript';
 import { InputArea } from './components/InputArea';
@@ -7,6 +7,7 @@ import { Sidebar } from './components/Sidebar';
 import { PermissionModal } from './components/PermissionModal';
 import { SettingsModal } from './components/SettingsModal';
 import { WelcomeScreen } from './components/WelcomeScreen';
+import { applyDocumentTheme } from './theme-sync';
 import { SessionListModal } from './components/SessionListModal';
 import { ModelPickerModal } from './components/ModelPickerModal';
 import { ModePickerModal } from './components/ModePickerModal';
@@ -22,6 +23,8 @@ export interface TranscriptItem {
   status?: 'done' | 'error';
   output?: string;
   diff?: string;
+  stats?: string;
+  durationMs?: number;
   tone?: 'info' | 'success' | 'warning';
   hint?: string;
   workspace?: string;
@@ -71,6 +74,10 @@ export function App() {
   const [status, setStatus] = useState<'idle' | 'thinking' | 'streaming' | 'tool' | 'permission'>('idle');
   const [busy, setBusy] = useState(false);
   const [tokens, setTokens] = useState({ inputTokens: 0, outputTokens: 0 });
+  const [tokPerSec, setTokPerSec] = useState(0);
+  const [lastTool, setLastTool] = useState<{ summary: string; durationMs: number } | undefined>(undefined);
+  const turnStartedAtRef = useRef(Date.now());
+  const streamedCharsRef = useRef(0);
   const [overlay, setOverlay] = useState<OverlayType>(null);
   const [permissionRequest, setPermissionRequest] = useState<PermissionRequestState | null>(null);
   const [agentId, setAgentId] = useState<number | null>(null);
@@ -94,9 +101,7 @@ export function App() {
 
   const applyConfig = useCallback((loadedConfig: CodedConfig) => {
     setConfig(loadedConfig);
-    if (loadedConfig.ui.theme === 'light' || loadedConfig.ui.theme === 'dark') {
-      document.body.dataset.theme = loadedConfig.ui.theme;
-    }
+    applyDocumentTheme(loadedConfig.ui.theme);
   }, []);
 
   const loadConfigAndInit = useCallback(
@@ -148,15 +153,25 @@ export function App() {
         case 'turn_start':
           setStatus('thinking');
           setBusy(true);
+          setTokPerSec(0);
+          turnStartedAtRef.current = Date.now();
+          streamedCharsRef.current = 0;
           break;
         case 'assistant_start':
           setStreaming({ id: `stream-${Date.now()}`, text: '' });
           setStatus('streaming');
           break;
         case 'text':
+          streamedCharsRef.current += (event.delta ?? '').length;
           setStreaming((current) =>
             current ? { id: current.id, text: current.text + (event.delta ?? '') } : null,
           );
+          {
+            const seconds = (Date.now() - turnStartedAtRef.current) / 1000;
+            // ~4 characters per token is the same estimate the TUI uses.
+            const estimate = seconds > 0.4 ? streamedCharsRef.current / 4 / seconds : 0;
+            if (estimate > 0) setTokPerSec(Math.round(estimate));
+          }
           break;
         case 'assistant_end':
           setStreaming(null);
@@ -179,15 +194,23 @@ export function App() {
           if (event.id) {
             const callId = event.id;
             setRunningTools((current) => current.filter((t) => t.callId !== callId));
+            const summary = summarizeCall(event.name ?? '', event.input);
+            const durationMs =
+              typeof event.metadata?.durationMs === 'number'
+                ? (event.metadata.durationMs as number)
+                : undefined;
+            if (durationMs !== undefined) setLastTool({ summary, durationMs });
             addItem({
               id: `tool-${Date.now()}`,
               type: 'tool',
               callId,
               name: event.name ?? '',
-              summary: summarizeCall(event.name ?? '', undefined),
+              summary,
               status: event.isError ? 'error' : 'done',
               output: event.content,
               diff: typeof event.metadata?.diff === 'string' ? (event.metadata.diff as string) : undefined,
+              stats: toolStats(event.metadata),
+              durationMs,
             });
             setStatus('thinking');
           }
@@ -339,6 +362,9 @@ export function App() {
           tokens={tokens}
           status={status}
           busy={busy}
+          contextTokens={config?.limits.contextTokens ?? 128000}
+          tokPerSec={tokPerSec}
+          lastTool={lastTool}
         />
         <InputArea
           value={inputValue}
@@ -446,4 +472,14 @@ function summarizeCall(name: string, input?: Record<string, unknown>): string {
     default:
       return name;
   }
+}
+
+function toolStats(metadata?: Record<string, unknown>): string | undefined {
+  if (!metadata) return undefined;
+  if (typeof metadata.added === 'number' || typeof metadata.removed === 'number') {
+    return `+${(metadata.added as number) ?? 0} −${(metadata.removed as number) ?? 0}`;
+  }
+  if (typeof metadata.exitCode === 'number') return `exit ${metadata.exitCode}`;
+  if (typeof metadata.count === 'number') return `${metadata.count} matches`;
+  return undefined;
 }

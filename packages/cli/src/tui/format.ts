@@ -41,6 +41,35 @@ export function formatTokens(count: number): string {
   return `${(count / 1_000_000).toFixed(1)}M`;
 }
 
+/** Rough USD cost per 1M tokens [input, output]. Estimates, not quotes. */
+const COST_PER_MTOK: Array<{ match: RegExp; cost: [number, number] }> = [
+  { match: /claude-opus|opus-4/i, cost: [15, 75] },
+  { match: /claude-sonnet|sonnet-4/i, cost: [3, 15] },
+  { match: /claude-haiku|haiku/i, cost: [0.25, 1.25] },
+  { match: /claude/i, cost: [3, 15] },
+  { match: /gpt-5/i, cost: [1.25, 10] },
+  { match: /gpt-4\.1/i, cost: [2, 8] },
+  { match: /gpt-4o/i, cost: [2.5, 10] },
+  { match: /o4-mini|o3|o1/i, cost: [1.1, 4.4] },
+  { match: /gemini-2\.5-pro/i, cost: [1.25, 10] },
+  { match: /gemini/i, cost: [0.3, 2.5] },
+  { match: /^(local|ollama)\//i, cost: [0, 0] },
+];
+
+export function estimateCost(modelRef: string, inputTokens: number, outputTokens: number): number {
+  const entry = COST_PER_MTOK.find(({ match }) => match.test(modelRef)) ?? { cost: [0, 0] as [number, number] };
+  return (inputTokens / 1_000_000) * entry.cost[0] + (outputTokens / 1_000_000) * entry.cost[1];
+}
+
+const SPARKS = ['▁', '▂', '▃', '▄', '▅', '▆', '▇', '█'];
+
+/** Tiny ASCII sparkline for per-turn output tokens. */
+export function sparkline(values: number[]): string {
+  if (values.length === 0) return '';
+  const max = Math.max(...values, 1);
+  return values.map((value) => SPARKS[Math.min(SPARKS.length - 1, Math.round((value / max) * (SPARKS.length - 1)))]).join('');
+}
+
 export function formatDuration(ms: number): string {
   if (ms < 1000) return `${Math.max(1, Math.round(ms))}ms`;
   if (ms < 60_000) return `${(ms / 1000).toFixed(1)}s`;
@@ -66,6 +95,12 @@ export function trimOutput(output: string, maxLines: number): string {
 
 export function uid(prefix = 'i'): string {
   return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
+}
+
+export function shortenWorkspace(workspace: string, max = 48): string {
+  const home = process.env.HOME;
+  const display = home && workspace.startsWith(home) ? `~${workspace.slice(home.length)}` : workspace;
+  return shortenPath(display, max);
 }
 
 export function relativeTime(iso: string): string {

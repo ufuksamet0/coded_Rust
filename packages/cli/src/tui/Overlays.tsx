@@ -205,9 +205,12 @@ export function HelpOverlay({ onClose }: { onClose: () => void }): React.JSX.Ele
         <HelpRow command="/help" text="Show this help" />
         <HelpRow command="/mode [build|plan]" text="Switch agent mode" />
         <HelpRow command="/model [provider/model]" text="Switch model" />
+        <HelpRow command="/theme [dark|light]" text="Switch color theme" />
+        <HelpRow command="/verbose" text="Expand or collapse tool output" />
         <HelpRow command="/keys" text="Add or replace an API key" />
         <HelpRow command="/clear" text="Clear the conversation and screen" />
         <HelpRow command="/compact" text="Drop old context" />
+        <HelpRow command="/fork" text="Fork this conversation into a new session" />
         <HelpRow command="/init" text="Generate AGENTS.md for this project" />
         <HelpRow command="/sessions" text="Browse saved sessions" />
         <HelpRow command="/usage" text="Show token usage" />
@@ -221,6 +224,7 @@ export function HelpOverlay({ onClose }: { onClose: () => void }): React.JSX.Ele
       <HelpRow command="Enter" text="Send the message" />
       <HelpRow command="Ctrl+J / Alt+Enter" text="Insert a new line" />
       <HelpRow command="Shift+Tab" text="Toggle Build / Plan mode" />
+      <HelpRow command="Ctrl+P" text="Pause after the current tool finishes" />
       <HelpRow command="Ctrl+C" text="Stop the agent, clear the input, or exit" />
       <HelpRow command="Ctrl+W / Ctrl+U" text="Delete a word / line before the cursor" />
       <HelpRow command="↑ / ↓" text="Input history" />

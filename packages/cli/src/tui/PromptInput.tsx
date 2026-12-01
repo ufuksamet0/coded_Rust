@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import fs from 'node:fs';
+import path from 'node:path';
 import { Box, Text, useInput } from 'ink';
 import { filterCommands } from './commands.js';
 import { theme } from './theme.js';
@@ -18,6 +20,8 @@ interface PromptInputProps {
   files: string[];
   history: string[];
   clearSignal: number;
+  /** Workspace root, used for @-mention file previews. */
+  workspace?: string;
 }
 
 export function PromptInput({
@@ -28,6 +32,7 @@ export function PromptInput({
   files,
   history,
   clearSignal,
+  workspace,
 }: PromptInputProps): React.JSX.Element {
   const [cursor, setCursor] = useState(0);
   const [selected, setSelected] = useState(0);
@@ -78,6 +83,29 @@ export function PromptInput({
   useEffect(() => {
     setSelected(0);
   }, [queryKey]);
+
+  // Mini preview of the highlighted @-mention candidate (first 10 lines).
+  // Falls back to an exact path when the candidate list is not showing.
+  const mentionPreview = useMemo(() => {
+    if (!mention || !workspace) return null;
+    const query = mention[2] ?? '';
+    const highlighted = completions[selected];
+    const candidate =
+      highlighted?.kind === 'file'
+        ? highlighted.name
+        : query
+          ? (files.find((file) => file === query) ?? files.find((file) => file.endsWith(`/${query}`)))
+          : undefined;
+    if (!candidate) return null;
+    try {
+      const absolute = path.resolve(workspace, candidate);
+      const content = fs.readFileSync(absolute, 'utf8');
+      const all = content.split('\n');
+      return { file: candidate, lines: all.slice(0, 10), truncated: all.length > 10 };
+    } catch {
+      return null;
+    }
+  }, [mention?.[2], completions, selected, files, workspace]);
 
   const lineInfo = getLineInfo(value, cursor);
 
@@ -282,6 +310,17 @@ export function PromptInput({
 
   return (
     <Box flexDirection="column">
+      {mentionPreview ? (
+        <Box flexDirection="column" marginBottom={1} paddingX={1} borderStyle="round" borderColor={theme.border}>
+          <Text color={theme.faint}>@{mentionPreview.file}</Text>
+          {mentionPreview.lines.map((line, index) => (
+            <Text key={index} color={theme.muted} wrap="truncate">
+              {line}
+            </Text>
+          ))}
+          {mentionPreview.truncated ? <Text color={theme.faint}>…</Text> : null}
+        </Box>
+      ) : null}
       {completions.length > 0 && !disabled ? (
         <Box flexDirection="column" marginBottom={0}>
           {completions.slice(0, 6).map((completion, index) => (

@@ -7,7 +7,9 @@
   "bin": {
     "coded": "./dist/index.js"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
     "dev": "tsx src/index.ts",
@@ -16,7 +18,9 @@
   },
   "dependencies": {
     "@coded/core": "workspace:*",
+    "cli-highlight": "^2.1.11",
     "fast-glob": "^3.3.2",
+    "fuse.js": "^7.5.0",
     "ink": "^8.0.0",
     "react": "^19.3.1"
   },

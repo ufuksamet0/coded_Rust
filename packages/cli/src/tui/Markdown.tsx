@@ -1,13 +1,15 @@
 import React, { useMemo, type ReactNode } from 'react';
 import { Box, Text } from 'ink';
+import { highlight } from 'cli-highlight';
 import { theme } from './theme.js';
 
 type Block =
   | { kind: 'code'; lang: string; lines: string[] }
   | { kind: 'heading'; level: number; text: string }
-  | { kind: 'bullet'; marker: string; depth: number; text: string }
+  | { kind: 'bullet'; marker: string; depth: number; text: string; task?: 'todo' | 'done' }
   | { kind: 'quote'; text: string }
   | { kind: 'rule' }
+  | { kind: 'table'; headers: string[]; rows: string[][] }
   | { kind: 'para'; lines: string[] }
   | { kind: 'blank' };
 
@@ -17,8 +19,31 @@ function isSpecial(line: string): boolean {
     /^#{1,6}\s/.test(line) ||
     /^\s*([-*+]|\d+[.)])\s+/.test(line) ||
     /^>\s?/.test(line) ||
-    /^\s*([-*_])\1{2,}\s*$/.test(line)
+    /^\s*([-*_])\1{2,}\s*$/.test(line) ||
+    isTableRow(line)
   );
+}
+
+function isTableRow(line: string): boolean {
+  const trimmed = line.trim();
+  return trimmed.startsWith('|') && trimmed.endsWith('|') && trimmed.includes('|', 1);
+}
+
+function isTableDelimiter(line: string): boolean {
+  const trimmed = line.trim();
+  if (!isTableRow(trimmed)) return false;
+  return trimmed
+    .split('|')
+    .slice(1, -1)
+    .every((cell) => /^:?-+:?$/.test(cell.trim()));
+}
+
+function splitTableRow(line: string): string[] {
+  return line
+    .trim()
+    .split('|')
+    .slice(1, -1)
+    .map((cell) => cell.trim());
 }
 
 export function Markdown({ text }: { text: string }): React.JSX.Element {
@@ -72,13 +97,29 @@ function parseBlocks(input: string): Block[] {
 
     const bullet = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/.exec(line);
     if (bullet) {
+      const body = bullet[3]!;
+      const task = /^\[ \]\s+/.test(body) ? 'todo' : /^\[[xX]\]\s+/.test(body) ? 'done' : undefined;
+      const text = task ? body.replace(/^\[[ xX]\]\s+/, '') : body;
       blocks.push({
         kind: 'bullet',
         marker: bullet[2]!,
         depth: Math.floor(bullet[1]!.length / 2),
-        text: bullet[3]!,
+        text,
+        ...(task ? { task } : {}),
       });
       i += 1;
+      continue;
+    }
+
+    if (isTableRow(line) && i + 1 < lines.length && isTableDelimiter(lines[i + 1]!)) {
+      const headers = splitTableRow(line);
+      i += 2;
+      const rows: string[][] = [];
+      while (i < lines.length && isTableRow(lines[i]!)) {
+        rows.push(splitTableRow(lines[i]!));
+        i += 1;
+      }
+      blocks.push({ kind: 'table', headers, rows });
       continue;
     }
 
@@ -126,13 +167,16 @@ function renderBlock(block: Block, index: number): ReactNode {
         </Box>
       );
     }
-    case 'bullet':
+    case 'bullet': {
+      const marker =
+        block.task === 'done' ? '☑' : block.task === 'todo' ? '☐' : block.marker === '-' || block.marker === '*' || block.marker === '+' ? '•' : block.marker;
       return (
         <Box key={index} paddingLeft={block.depth * 2}>
-          <Text color={theme.accent}>{block.marker === '-' || block.marker === '*' || block.marker === '+' ? '•' : block.marker} </Text>
-          <Text color={theme.text}>{renderInline(block.text, `${index}`)}</Text>
+          <Text color={block.task ? theme.success : theme.accent}>{marker} </Text>
+          <Text color={block.task === 'done' ? theme.muted : theme.text}>{renderInline(block.text, `${index}`)}</Text>
         </Box>
       );
+    }
     case 'quote':
       return (
         <Box key={index} borderStyle="single" borderTop={false} borderBottom={false} borderRight={false} borderLeftColor={theme.faint} paddingLeft={1}>
@@ -141,7 +185,10 @@ function renderBlock(block: Block, index: number): ReactNode {
           </Text>
         </Box>
       );
-    case 'code':
+    case 'table':
+      return <TableBlock key={index} headers={block.headers} rows={block.rows} />;
+    case 'code': {
+      const highlighted = highlightCode(block.lines.join('\n'), block.lang);
       return (
         <Box
           key={index}
@@ -159,13 +206,14 @@ function renderBlock(block: Block, index: number): ReactNode {
               {block.lang}
             </Text>
           ) : null}
-          {block.lines.map((line, lineIndex) => (
-            <Text key={lineIndex} color={theme.code} wrap="truncate">
-              {highlightLine(line)}
+          {highlighted.split('\n').map((line, lineIndex) => (
+            <Text key={lineIndex} wrap="truncate">
+              {line}
             </Text>
           ))}
         </Box>
       );
+    }
     case 'para':
       return (
         <Text key={index} color={theme.text}>
@@ -226,34 +274,50 @@ export function renderInline(text: string, keyPrefix = 'in'): ReactNode[] {
   return nodes;
 }
 
-function highlightLine(line: string): ReactNode {
-  const trimmed = line.trimStart();
-  if (
-    trimmed.startsWith('//') ||
-    trimmed.startsWith('#') ||
-    trimmed.startsWith('--') ||
-    trimmed.startsWith('/*') ||
-    trimmed.startsWith('*') ||
-    trimmed.startsWith('<!--')
-  ) {
-    return <Text color={theme.muted} italic>{line}</Text>;
-  }
+function TableBlock({ headers, rows }: { headers: string[]; rows: string[][] }): ReactNode {
+  const columns = headers.length;
+  const widths = headers.map((header, index) => {
+    let max = header.length;
+    for (const row of rows) max = Math.max(max, (row[index] ?? '').length);
+    return Math.min(max, 40);
+  });
+  const rule = `─${widths.map((width) => '─'.repeat(width)).join('─┬─')}─`;
+  const formatRow = (cells: string[]): string =>
+    `│ ${cells
+      .map((cell, index) => (cell ?? '').slice(0, widths[index]).padEnd(widths[index]!))
+      .join(' │ ')} │`;
 
-  const nodes: ReactNode[] = [];
-  const pattern = /(["'`])(?:\\.|(?!\1)[^\\])*\1/g;
-  let last = 0;
-  let match: RegExpExecArray | null;
-  let index = 0;
-  while ((match = pattern.exec(line)) !== null) {
-    if (match.index > last) nodes.push(line.slice(last, match.index));
-    nodes.push(
-      <Text key={`s${index}`} color={theme.yellow}>
-        {match[0]}
-      </Text>,
-    );
-    index += 1;
-    last = match.index + match[0].length;
+  return (
+    <Box flexDirection="column" marginY={1}>
+      <Text color={theme.faint}>{rule}</Text>
+      <Text>
+        <Text color={theme.accentSoft} bold>
+          {formatRow(headers)}
+        </Text>
+      </Text>
+      <Text color={theme.faint}>{rule}</Text>
+      {rows.slice(0, 20).map((row, index) => (
+        <Text key={index} color={theme.text}>
+          {formatRow(Array.from({ length: columns }, (_, i) => row[i] ?? ''))}
+        </Text>
+      ))}
+      {rows.length > 20 ? (
+        <Text color={theme.faint}>
+          … {rows.length - 20} more row{rows.length - 20 === 1 ? '' : 's'}
+        </Text>
+      ) : null}
+      <Text color={theme.faint}>{rule}</Text>
+    </Box>
+  );
+}
+
+/** Syntax-highlight a code fence; falls back to plain text on any failure. */
+function highlightCode(source: string, lang: string): string {
+  if (!source.trim()) return source;
+  if (process.env.NO_COLOR) return source;
+  try {
+    return highlight(source, { language: lang || 'plaintext', ignoreIllegals: true });
+  } catch {
+    return source;
   }
-  if (last < line.length) nodes.push(line.slice(last));
-  return nodes.length > 0 ? nodes : line;
 }

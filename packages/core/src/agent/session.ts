@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import type { ChatMessage, SessionData, SessionMeta } from '../types.js';
+import type { ChatMessage, SessionData, SessionMeta, Usage } from '../types.js';
 import { projectKey, sessionsDir } from '../utils/paths.js';
 import { CodedError } from '../errors.js';
 
@@ -37,19 +37,27 @@ export class SessionStore {
     return sessions.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   }
 
-  async save(messages: ChatMessage[], meta: Omit<SessionMeta, 'updatedAt' | 'id' | 'createdAt' | 'workspace'> & Partial<SessionMeta>): Promise<SessionMeta> {
+  async save(
+    messages: ChatMessage[],
+    meta: Omit<SessionMeta, 'updatedAt' | 'id' | 'createdAt' | 'workspace'> &
+      Partial<SessionMeta> & { usage?: Usage },
+  ): Promise<SessionMeta> {
     const now = new Date().toISOString();
-    const existing = meta.id ? await this.readMeta(meta.id) : undefined;
+    const existing = meta.id ? await this.readData(meta.id) : undefined;
     const full: SessionMeta = {
       id: meta.id ?? createId(),
-      title: meta.title || existing?.title || 'Untitled session',
-      createdAt: existing?.createdAt ?? meta.createdAt ?? now,
+      title: meta.title || existing?.meta.title || 'Untitled session',
+      createdAt: existing?.meta.createdAt ?? meta.createdAt ?? now,
       updatedAt: now,
       workspace: this.workspace,
       model: meta.model,
       mode: meta.mode,
+      ...(meta.parentId ?? existing?.meta.parentId
+        ? { parentId: meta.parentId ?? existing?.meta.parentId }
+        : {}),
     };
-    const data: SessionData = { meta: full, messages };
+    const usage = meta.usage ?? existing?.usage;
+    const data: SessionData = { meta: full, messages, ...(usage ? { usage } : {}) };
     await fs.mkdir(this.directory, { recursive: true });
     const target = path.join(this.directory, `${full.id}.json`);
     const temporary = `${target}.tmp`;
@@ -83,9 +91,12 @@ export class SessionStore {
   }
 
   private async readMeta(id: string): Promise<SessionMeta | undefined> {
+    return (await this.readData(id))?.meta;
+  }
+
+  private async readData(id: string): Promise<SessionData | undefined> {
     try {
-      const data = await this.load(id);
-      return data.meta;
+      return await this.load(id);
     } catch {
       return undefined;
     }

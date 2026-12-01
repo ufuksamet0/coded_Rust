@@ -252,8 +252,11 @@ async function main(): Promise<number> {
 
   if (options.command === 'doctor') return commandDoctor(workspace, config, modelRef);
 
-  // Headless when a prompt is supplied, output is piped, or JSON is requested.
+  // Headless when explicitly requested (-p/--print/--json), when output is
+  // piped, or when there is no terminal. A bare positional prompt in an
+  // interactive terminal starts the TUI with that first message instead.
   const piped = !process.stdin.isTTY;
+  const interactive = Boolean(process.stdout.isTTY && process.stdin.isTTY);
   let prompt = options.prompt;
   if (piped) {
     const input = await readStdin();
@@ -262,11 +265,14 @@ async function main(): Promise<number> {
     }
   }
 
+  const pipedInput = piped && Boolean(prompt && prompt !== options.prompt);
   if (prompt || options.json) {
-    return runHeadless({ ...options, prompt }, { workspace, config, modelRef, modeId: requestedMode });
+    if (options.json || options.explicitPrint || pipedInput || !interactive) {
+      return runHeadless({ ...options, prompt }, { workspace, config, modelRef, modeId: requestedMode });
+    }
   }
 
-  if (!process.stdout.isTTY) {
+  if (!interactive) {
     process.stderr.write(
       `${red('error:')} Not a terminal. Use -p "<prompt>" for non-interactive output.\n`,
     );
@@ -290,7 +296,7 @@ async function main(): Promise<number> {
       version: VERSION,
       yolo: options.yolo,
       resume,
-      initialPrompt: options.prompt,
+      initialPrompt: prompt ?? undefined,
       needsSetup,
     }),
     { exitOnCtrlC: false },

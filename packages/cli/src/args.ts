@@ -3,6 +3,8 @@ export type CliCommand = 'init' | 'doctor' | 'models' | 'help';
 export interface CliOptions {
   command?: CliCommand;
   prompt?: string;
+  /** True when the prompt came from an explicit -p/--print flag. */
+  explicitPrint: boolean;
   json: boolean;
   mode?: string;
   model?: string;
@@ -17,6 +19,7 @@ export interface CliOptions {
 
 export function parseArgs(argv: string[]): CliOptions {
   const options: CliOptions = {
+    explicitPrint: false,
     json: false,
     yolo: false,
     yes: false,
@@ -55,8 +58,10 @@ export function parseArgs(argv: string[]): CliOptions {
       options.continueSession = true;
     } else if (arg === '--print' || arg === '-p') {
       options.prompt = next();
+      options.explicitPrint = true;
     } else if (arg.startsWith('--print=')) {
       options.prompt = arg.slice(8);
+      options.explicitPrint = true;
     } else if (arg === '--mode') {
       options.mode = next();
     } else if (arg.startsWith('--mode=')) {
@@ -121,7 +126,8 @@ Options
 Keys
   Enter          Send                  Shift+Tab   Switch mode
   Ctrl+J         New line              Ctrl+C      Stop / clear / exit
-  ↑ / ↓          History               Ctrl+W      Delete word
+  Ctrl+P         Pause after tool      Alt+D       Expand tool output
   /              Commands              @           Mention a file
   Ctrl+L         Clear screen          Esc         Close overlay
+  d (approval)   Expand diff           Ctrl+W      Delete word
 `;

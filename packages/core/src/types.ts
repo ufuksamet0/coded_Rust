@@ -152,9 +152,13 @@ export interface SessionMeta {
   workspace: string;
   model: string;
   mode: string;
+  /** When this session was forked from another one. */
+  parentId?: string;
 }
 
 export interface SessionData {
   meta: SessionMeta;
   messages: ChatMessage[];
+  /** Cumulative token usage for the session, restored on resume. */
+  usage?: Usage;
 }

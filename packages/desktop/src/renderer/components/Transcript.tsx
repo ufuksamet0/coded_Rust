@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Markdown } from './Markdown';
 
 interface TranscriptItem {
@@ -10,6 +11,8 @@ interface TranscriptItem {
   status?: 'done' | 'error';
   output?: string;
   diff?: string;
+  stats?: string;
+  durationMs?: number;
   tone?: 'info' | 'success' | 'warning';
   hint?: string;
   workspace?: string;
@@ -90,27 +93,7 @@ function TranscriptEntry({ item }: { item: TranscriptItem }) {
         </div>
       );
     case 'tool':
-      return (
-        <div className={`tool-result ${item.status}`}>
-          <div className="tool-header">
-            <span className="tool-name">{item.name}</span>
-            <span className="tool-summary">{item.summary}</span>
-            <span className={`tool-status ${item.status}`}>
-              {item.status === 'error' ? '✗' : '✓'}
-            </span>
-          </div>
-          {item.diff && (
-            <div className="tool-diff">
-              <DiffView diff={item.diff} />
-            </div>
-          )}
-          {item.output && !item.diff && (
-            <div className="tool-output">
-              <pre>{item.output}</pre>
-            </div>
-          )}
-        </div>
-      );
+      return <ToolItem item={item} />;
     case 'notice':
       return (
         <div className={`notice ${item.tone || 'info'}`}>
@@ -130,16 +113,119 @@ function TranscriptEntry({ item }: { item: TranscriptItem }) {
   }
 }
 
+function ToolItem({ item }: { item: TranscriptItem }) {
+  const [expanded, setExpanded] = useState(false);
+  const output = item.output && !item.diff ? item.output : undefined;
+  const lineCount = output ? output.replace(/\r/g, '').split('\n').length : 0;
+  const hidden = lineCount > (expanded ? 300 : 8);
+
+  return (
+    <div className={`tool-result ${item.status}`}>
+      <div className="tool-header">
+        <span className="tool-name">{item.name}</span>
+        <span className="tool-summary">{item.summary}</span>
+        {item.stats && <span className="tool-stats">{item.stats}</span>}
+        {item.durationMs !== undefined && (
+          <span className="tool-time">{formatElapsed(item.durationMs)}</span>
+        )}
+        <span className={`tool-status ${item.status}`}>
+          {item.status === 'error' ? '✗' : '✓'}
+        </span>
+      </div>
+      {item.diff && (
+        <div className="tool-diff">
+          <DiffView diff={item.diff} />
+        </div>
+      )}
+      {output && (
+        <div className="tool-output">
+          <pre>{clipOutput(output, expanded ? 300 : 8)}</pre>
+          {(hidden || expanded) && (
+            <button className="tool-toggle" onClick={() => setExpanded((current) => !current)}>
+              {expanded ? 'Collapse output' : `Show ${lineCount - 8} more lines`}
+            </button>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function DiffView({ diff }: { diff: string }) {
+  const rows = diff.replace(/\r/g, '').split('\n').slice(0, 60);
+  const total = diff.replace(/\r/g, '').split('\n').length;
+  const paired = pairChanges(rows);
   return (
     <pre className="diff">
-      {diff.split('\n').map((line, i) => (
-        <span key={i} className={getDiffLineClass(line)}>
-          {line}
+      {paired.map((row, i) => (
+        <span key={i} className={getDiffLineClass(row.text)}>
+          {row.changed ? (
+            <>
+              {row.before}
+              <span className="diff-word">{row.changed}</span>
+              {row.after}
+              {'\n'}
+            </>
+          ) : (
+            <>
+              {row.text}
+              {'\n'}
+            </>
+          )}
         </span>
       ))}
+      {total > 60 && <span className="diff-context">… {total - 60} more lines</span>}
     </pre>
   );
+}
+
+interface PairedRow {
+  text: string;
+  before?: string;
+  changed?: string;
+  after?: string;
+}
+
+function pairChanges(rows: string[]): PairedRow[] {
+  const out: PairedRow[] = [];
+  let i = 0;
+  while (i < rows.length) {
+    const line = rows[i]!;
+    if (line.startsWith('-') && i + 1 < rows.length && rows[i + 1]!.startsWith('+')) {
+      const removed = line.slice(1);
+      const added = rows[i + 1]!.slice(1);
+      out.push({ text: line, ...splitChanged(removed, added) });
+      out.push({ text: rows[i + 1]!, ...splitChanged(added, removed) });
+      i += 2;
+    } else {
+      out.push({ text: line });
+      i += 1;
+    }
+  }
+  return out;
+}
+
+function splitChanged(text: string, other: string): { before: string; changed: string; after: string } | {} {
+  let prefix = 0;
+  const maxPrefix = Math.min(text.length, other.length);
+  while (prefix < maxPrefix && text[prefix] === other[prefix]) prefix += 1;
+  let suffix = 0;
+  while (
+    suffix < text.length - prefix &&
+    suffix < other.length - prefix &&
+    text[text.length - 1 - suffix] === other[other.length - 1 - suffix]
+  ) {
+    suffix += 1;
+  }
+  const changed = text.slice(prefix, text.length - suffix);
+  if (!changed || changed.length === text.length) return {};
+  return { before: text.slice(0, prefix), changed, after: text.slice(text.length - suffix) };
+}
+
+function clipOutput(output: string, limit: number): string {
+  const lines = output.replace(/\r/g, '').split('\n');
+  if (lines.length <= limit) return lines.join('\n');
+  return lines.slice(0, limit).join('\n');
 }
 
 function getDiffLineClass(line: string): string {

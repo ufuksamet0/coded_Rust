@@ -6,14 +6,17 @@ An open-source, model-agnostic AI coding assistant for the terminal and desktop.
 
 - **Terminal-first TUI** – Polished interactive interface built with Ink 8 + React 19
 - **Cross-platform desktop app** – Electron + React with native feel on macOS, Windows, Linux
-- **Model-agnostic** – Plug in your own API keys for OpenAI, Anthropic, Google, or local models (Ollama, LM Studio, etc.)
+- **One palette, two UIs** – Shared colour tokens (`@coded/core/theme`) drive the terminal and the desktop app
+- **Model-agnostic** – Plug in your own API keys for OpenAI, Anthropic, Google, Meta, or local models (Ollama, LM Studio, etc.)
 - **Two modes**:
   - **Build** – Full agent: reads, writes, and runs commands
   - **Plan** – Read-only analysis; asks before commands
 - **File operations** – Read, write, edit, list, glob, grep
 - **Command execution** – Run shell commands with approval
-- **Session persistence** – Resume conversations across restarts
-- **Permission system** – Allow once, always allow, or deny tool actions
+- **Session persistence** – Resume conversations across restarts, fork a branch with `/fork`
+- **Permission system** – Allow once, always allow, or deny tool actions; review a pending change in `$EDITOR`
+- **Live footer** – token rate, context usage bar, last tool duration; `/usage` adds totals, cost and a sparkline
+- **Fuzzy command palette** – `/` completes typo-tolerantly and ranks recent commands first
 - **Secure API key storage** – Electron safeStorage on desktop, 0600 file permissions on CLI
 
 ## Quick Start
@@ -51,6 +54,7 @@ pnpm --filter @coded/desktop dev
    - `OPENAI_API_KEY`
    - `ANTHROPIC_API_KEY`
    - `GEMINI_API_KEY`
+   - `META_API_KEY` (Meta Muse models)
    - `OLLAMA_HOST` (for local models, default: `http://127.0.0.1:11434/v1`)
 
 ### Usage
@@ -103,14 +107,18 @@ coded/
 | Key | Action |
 |-----|--------|
 | `Enter` | Send message |
-| `Shift+Enter` | New line |
+| `Ctrl+J` | New line |
 | `↑/↓` | History navigation |
-| `/` | Slash commands |
-| `@` | File mentions |
+| `/` | Fuzzy command palette (typo-tolerant, recents first) |
+| `@` | File mentions with a live mini preview |
 | `Shift+Tab` | Switch mode |
+| `Alt+D` | Expand / collapse tool output |
+| `Ctrl+P` | Pause after the current tool finishes |
 | `Ctrl+C` | Stop / clear / exit |
 | `Ctrl+L` | Clear screen |
 | `Esc` | Close overlay |
+
+Inside an approval prompt: `y` allow once, `a` always this session, `n` deny, `d` expand the diff, `e` open the pending change in `$EDITOR`. Dangerous commands require typing `evet` (or `yes`) before they run; `Ctrl+E` opens the editor in that mode.
 
 ### Slash Commands
 
@@ -125,7 +133,10 @@ coded/
 | `/init` | Write AGENTS.md |
 | `/sessions` | List sessions |
 | `/resume [id]` | Resume session |
-| `/usage` | Show token usage |
+| `/fork` | Branch the current session into a new one |
+| `/usage` | Token totals, estimated cost, per-turn sparkline |
+| `/verbose` | Expand or collapse tool output |
+| `/theme [dark\|light]` | Switch color theme (persisted) |
 | `/exit` | Exit |
 
 ## Configuration

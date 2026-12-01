@@ -12,6 +12,7 @@ export type DesktopAgentEvent =
       content?: string;
       isError?: boolean;
       metadata?: Record<string, unknown>;
+      input?: Record<string, unknown>;
     }
   | { type: 'turn_end'; usage?: { inputTokens?: number; outputTokens?: number } }
   | { type: 'error'; error?: string; code?: string }

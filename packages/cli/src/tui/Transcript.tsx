@@ -1,12 +1,19 @@
 import React from 'react';
+import { execFileSync } from 'node:child_process';
 import { Box, Text } from 'ink';
 import type { TranscriptItem } from './types.js';
 import { Markdown } from './Markdown.js';
 import { DiffView } from './DiffView.js';
 import { theme } from './theme.js';
-import { formatDuration, trimOutput } from './format.js';
+import { formatDuration, shortenPath, shortenWorkspace } from './format.js';
 
-export function TranscriptEntry({ item }: { item: TranscriptItem }): React.JSX.Element | null {
+export function TranscriptEntry({
+  item,
+  verbose = false,
+}: {
+  item: TranscriptItem;
+  verbose?: boolean;
+}): React.JSX.Element | null {
   switch (item.type) {
     case 'banner':
       return <Banner workspace={item.workspace} model={item.model} version={item.version} />;
@@ -28,7 +35,7 @@ export function TranscriptEntry({ item }: { item: TranscriptItem }): React.JSX.E
         </Box>
       );
     case 'tool':
-      return <ToolEntry item={item} />;
+      return <ToolEntry item={item} verbose={verbose} />;
     case 'notice': {
       const color =
         item.tone === 'success' ? theme.success : item.tone === 'warning' ? theme.warning : theme.muted;
@@ -59,7 +66,13 @@ export function TranscriptEntry({ item }: { item: TranscriptItem }): React.JSX.E
   }
 }
 
-function ToolEntry({ item }: { item: Extract<TranscriptItem, { type: 'tool' }> }): React.JSX.Element {
+function ToolEntry({
+  item,
+  verbose,
+}: {
+  item: Extract<TranscriptItem, { type: 'tool' }>;
+  verbose: boolean;
+}): React.JSX.Element {
   const icon = item.status === 'error' ? '✗' : '✓';
   const iconColor = item.status === 'error' ? theme.error : theme.success;
   const showDiff = Boolean(item.diff);
@@ -72,6 +85,9 @@ function ToolEntry({ item }: { item: Extract<TranscriptItem, { type: 'tool' }> }
         ? stripCommandHeader(output)
         : output
       : undefined;
+  const detailLines = verbose ? 200 : 4;
+  const errorBlock = errorOutput ? clipLines(errorOutput, detailLines) : undefined;
+  const outputBlock = displayOutput ? clipLines(displayOutput, detailLines) : undefined;
 
   return (
     <Box marginTop={1} flexDirection="column">
@@ -85,21 +101,34 @@ function ToolEntry({ item }: { item: Extract<TranscriptItem, { type: 'tool' }> }
       </Box>
       {item.diff ? (
         <Box marginTop={1} paddingLeft={2}>
-          <DiffView diff={item.diff} maxLines={12} />
+          <DiffView diff={item.diff} maxLines={verbose ? 200 : 12} />
         </Box>
       ) : null}
-      {errorOutput ? (
-        <Box marginTop={1} paddingLeft={2}>
-          <Text color={theme.error}>{trimOutput(errorOutput, 8)}</Text>
+      {errorBlock ? (
+        <Box marginTop={1} paddingLeft={2} flexDirection="column">
+          <Text color={theme.error}>{errorBlock.text}</Text>
+          {errorBlock.hidden > 0 ? (
+            <Text color={theme.faint}>… {errorBlock.hidden} more lines · alt+d</Text>
+          ) : null}
         </Box>
       ) : null}
-      {displayOutput ? (
-        <Box marginTop={1} paddingLeft={2}>
-          <Text color={theme.muted}>{trimOutput(displayOutput, 8)}</Text>
+      {outputBlock ? (
+        <Box marginTop={1} paddingLeft={2} flexDirection="column">
+          <Text color={theme.muted}>{outputBlock.text}</Text>
+          {outputBlock.hidden > 0 ? (
+            <Text color={theme.faint}>… {outputBlock.hidden} more lines · alt+d</Text>
+          ) : null}
         </Box>
       ) : null}
     </Box>
   );
+}
+
+/** Take the first `limit` lines and report how many were left out. */
+function clipLines(text: string, limit: number): { text: string; hidden: number } {
+  const lines = text.replace(/\r/g, '').split('\n');
+  if (lines.length <= limit) return { text: lines.join('\n'), hidden: 0 };
+  return { text: lines.slice(0, limit).join('\n'), hidden: lines.length - limit };
 }
 
 function stripCommandHeader(output: string): string {
@@ -119,49 +148,50 @@ export function Banner({
   model: string;
   version: string;
 }): React.JSX.Element {
-  const columns = process.stdout.columns ?? 100;
-  const logo = [
-    ' ██████╗ ██████╗ ██████╗ ███████╗██████╗ ',
-    '██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔══██╗',
-    '██║     ██║   ██║██║  ██║█████╗  ██║  ██║',
-    '██║     ██║   ██║██║  ██║██╔══╝  ██║  ██║',
-    '╚██████╗╚██████╔╝██████╔╝███████╗██████╔╝',
-    ' ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚═════╝ ',
-  ];
-
-  if (columns < 62) {
-    return (
-      <Box flexDirection="column" marginTop={1} marginBottom={1}>
-        <Text>
-          <Text color={theme.accent} bold>
-            coded
-          </Text>
-          <Text color={theme.faint}> v{version}</Text>
-        </Text>
-        <Text color={theme.muted}>
-          {workspace} · {model}
-        </Text>
-      </Box>
-    );
-  }
-
+  const branch = getGitBranch(workspace);
   return (
     <Box flexDirection="column" marginTop={1} marginBottom={1}>
-      {logo.map((line, index) => (
-        <Text key={index} color={index < 3 ? theme.accent : theme.accentSoft}>
-          {line}
+      <Box>
+        <Text color={theme.accent} bold>
+          ◆ coded
         </Text>
-      ))}
-      <Box marginTop={1}>
-        <Text color={theme.muted}>
-          <Text color={theme.accentSoft}>v{version}</Text>
-          <Text color={theme.faint}> · </Text>
-          {workspace}
-          <Text color={theme.faint}> · </Text>
-          {model}
-        </Text>
+        <Text color={theme.faint}> v{version}</Text>
+        <Text color={theme.faint}> · </Text>
+        <Text color={theme.muted}>{shortenWorkspace(workspace)}</Text>
+        {branch ? (
+          <>
+            <Text color={theme.faint}> · </Text>
+            <Text color={theme.cyan}>⑂ {branch}</Text>
+          </>
+        ) : null}
       </Box>
-      <Text color={theme.faint}>Describe a change, ask about the code, or type / for commands.</Text>
+      <Box>
+        <Text color={theme.faint}>Describe a change, ask about the code, or type / for commands · </Text>
+        <Text color={theme.muted}>{shortenPath(model, 40)}</Text>
+      </Box>
     </Box>
   );
+}
+
+let cachedBranch: { workspace: string; branch: string | undefined } | undefined;
+
+function getGitBranch(workspace: string): string | undefined {
+  if (cachedBranch?.workspace === workspace) return cachedBranch.branch;
+  let branch: string | undefined;
+  try {
+    // Synchronous one-shot; runs once per workspace.
+    branch = execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], {
+      cwd: workspace,
+      encoding: 'utf8',
+      timeout: 2000,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    })
+      .trim()
+      .slice(0, 40) || undefined;
+    if (branch === 'HEAD') branch = undefined;
+  } catch {
+    branch = undefined;
+  }
+  cachedBranch = { workspace, branch };
+  return branch;
 }

@@ -107,15 +107,21 @@ Built with **Ink 8** + **React 19**:
 ```
 App.tsx          # Main state machine, event loop
 ├── Transcript.tsx    # Rendered conversation (Static + dynamic)
-├── PromptInput.tsx   # Custom editor (history, completions, multiline)
-├── PermissionPrompt.tsx  # Approval modal with diff preview
+├── PromptInput.tsx   # Custom editor (history, fuzzy completions, multiline)
+├── PermissionPrompt.tsx  # Approval modal with diff preview, $EDITOR review
 ├── Overlays.tsx      # Help, ModelPicker, ModePicker, SessionPicker, Setup
-├── StatusBar.tsx     # Mode, model, tokens, status, shortcuts
-├── DiffView.tsx      # Unified diff rendering
-├── Markdown.tsx      # Minimal markdown (code, bold, italic)
-├── format.ts         # Token formatting, call summaries
-└── theme.ts          # Color palette
+├── StatusBar.tsx     # Mode, model, tokens, context bar, tok/s, last tool
+├── DiffView.tsx      # Unified diff with line numbers and word highlighting
+├── Markdown.tsx      # GFM tables, task lists, highlighted code fences
+├── commands.ts       # Slash command registry + fuzzy matching (fuse.js)
+├── format.ts         # Token formatting, cost estimate, sparkline
+└── theme.ts          # Thin wrapper over the shared palette
 ```
+
+The palette itself lives in `packages/core/src/theme.ts` (`darkThemeTokens`,
+`lightThemeTokens`). Both the TUI and the desktop renderer consume those tokens,
+so colours are defined once; the desktop maps them onto CSS custom properties in
+`renderer/theme-sync.ts`.
 
 ### Key Design Decisions
 
@@ -123,6 +129,8 @@ App.tsx          # Main state machine, event loop
 - **Dynamic area**: Streaming output, running tools, permission prompts, input
 - **Custom input**: No `ink-text-input` – custom hook handles history, completions, multiline
 - **Headless mode**: `--print` / `-p` flag for non-interactive usage with JSON output option
+- **Detail toggle**: `<Static>` cannot re-render, so `Alt+D` / `/verbose` repaints the
+  transcript (clear + remount key) with tool output clipped at 4 lines or 200
 
 ### Entry Points
 
@@ -143,6 +151,7 @@ src/
     ├── index.tsx   # Entry point
     ├── App.tsx     # Main app component
     ├── api.ts      # Typed IPC wrapper
+    ├── theme-sync.ts # Maps shared core tokens onto CSS custom properties
     └── components/ # UI components (Transcript, InputArea, Sidebar, Modals)
 ```
 

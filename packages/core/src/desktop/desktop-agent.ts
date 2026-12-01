@@ -176,6 +176,7 @@ class DesktopAgent {
           content: event.result?.content,
           isError: event.result?.isError,
           metadata: event.result?.metadata,
+          input: event.call?.input,
         };
       case 'turn-end':
         return {

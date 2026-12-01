@@ -16,4 +16,5 @@ export * from './tools/shell.js';
 export * from './utils/paths.js';
 export * from './utils/text.js';
 export * from './utils/diff.js';
+export * from './theme.js';
 export * from './desktop/desktop-agent.js';

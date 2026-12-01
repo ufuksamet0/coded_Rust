@@ -257,13 +257,16 @@ export class Agent {
     }
 
     try {
+      const startedAt = Date.now();
       const result = await tool.run(input, { workspace: this.options.workspace, signal });
+      const durationMs = Date.now() - startedAt;
       return {
         toolCallId: call.id,
         name: call.name,
         content: truncateMiddle(result.content, this.options.config.limits.maxOutputChars),
         isError: result.isError,
-        metadata: result.metadata,
+        // Every tool reports its duration so the UIs can show it consistently.
+        metadata: { ...result.metadata, durationMs: result.metadata?.durationMs ?? durationMs },
       };
     } catch (error) {
       if (isAbortError(error) || signal?.aborted) {

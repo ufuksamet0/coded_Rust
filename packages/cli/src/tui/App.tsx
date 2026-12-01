@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { execFileSync } from 'node:child_process';
 import { Box, Static, Text, useApp, useInput, useStdout } from 'ink';
 import fg from 'fast-glob';
 import {
@@ -37,7 +38,9 @@ import {
   type SetupResult,
 } from './Overlays.js';
 import { theme, applyTheme, spinnerFrames } from './theme.js';
-import { formatTokens, summarizeCall, toolStats, uid } from './format.js';
+import { formatTokens, estimateCost, sparkline, summarizeCall, toolStats, uid } from './format.js';
+import { markUsed } from './commands.js';
+import { saveTheme } from '../setup.js';
 import type {
   RunningTool,
   StreamingMessage,
@@ -94,10 +97,16 @@ export function App(props: AppProps): React.JSX.Element {
   const [overlay, setOverlay] = useState<OverlayState>(props.needsSetup ? { kind: 'setup' } : null);
   const [sessions, setSessions] = useState<SessionMeta[]>([]);
   const [files, setFiles] = useState<string[]>([]);
-  const [tokens, setTokens] = useState({ inputTokens: 0, outputTokens: 0 });
+  const [tokens, setTokens] = useState({
+    inputTokens: props.resume?.usage?.inputTokens ?? 0,
+    outputTokens: props.resume?.usage?.outputTokens ?? 0,
+  });
   const [staticKey, setStaticKey] = useState(0);
   const [clearSignal, setClearSignal] = useState(0);
   const [busy, setBusy] = useState(false);
+  const [tokPerSec, setTokPerSec] = useState(0);
+  const [lastTool, setLastTool] = useState<{ summary: string; durationMs: number } | undefined>(undefined);
+  const [verboseTools, setVerboseTools] = useState(false);
 
   useEffect(() => {
     applyTheme(config.ui.theme);
@@ -111,9 +120,15 @@ export function App(props: AppProps): React.JSX.Element {
   const busyRef = useRef(false);
   const turnStartedRef = useRef(Date.now());
   const initialSentRef = useRef(false);
+  const pauseAfterToolRef = useRef(false);
+  const verboseRef = useRef(false);
+  const turnStartUsageRef = useRef({ inputTokens: 0, outputTokens: 0, at: Date.now() });
+  const turnOutputCharsRef = useRef(0);
+  const usageHistoryRef = useRef<Array<{ inputTokens: number; outputTokens: number }>>([]);
   const tick = useTick(busy);
   const spinner = spinnerFrames[Math.floor(tick / 80) % spinnerFrames.length]!;
   const elapsed = busy ? tick - turnStartedRef.current : 0;
+  const narrow = (process.stdout.columns ?? 100) < 80;
 
   const addItem = useCallback((item: TranscriptItem) => {
     setItems((current) => [...current, item]);
@@ -220,6 +235,40 @@ export function App(props: AppProps): React.JSX.Element {
     };
   }, []);
 
+  // Welcome panel: recent sessions + git status, shown once on a fresh start.
+  useEffect(() => {
+    if (props.resume || props.initialPrompt) return;
+    try {
+      const status = execFileSync('git', ['status', '--short', '--branch'], {
+        cwd: props.workspace,
+        encoding: 'utf8',
+        timeout: 2000,
+        stdio: ['ignore', 'pipe', 'ignore'],
+      })
+        .trim()
+        .split('\n')
+        .filter(Boolean)
+        .slice(0, 4);
+      if (status.length > 0) addNotice(`Git status:\n${status.map((line) => `· ${line}`).join('\n')}`);
+    } catch {
+      // Not a git repo — stay quiet.
+    }
+    void (async () => {
+      try {
+        const sessions = await new SessionStore(props.workspace).list();
+        const recent = sessions.slice(0, 3);
+        if (recent.length > 0) {
+          const lines = recent.map((session) => `· ${session.title} (/resume ${session.id.slice(0, 8)}…)`);
+          addNotice(`Recent sessions:\n${lines.join('\n')}`);
+        }
+      } catch {
+        // Best effort.
+      }
+    })();
+    // Only on mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const persist = useCallback(
     async (agent: Agent) => {
       try {
@@ -234,6 +283,7 @@ export function App(props: AppProps): React.JSX.Element {
           title,
           model: modelRef,
           mode: mode.id,
+          usage: agent.usage,
         });
         sessionIdRef.current = meta.id;
       } catch {
@@ -251,7 +301,10 @@ export function App(props: AppProps): React.JSX.Element {
 
       busyRef.current = true;
       setBusy(true);
+      setTokPerSec(0);
       turnStartedRef.current = Date.now();
+      turnStartUsageRef.current = { ...tokens, at: Date.now() };
+      turnOutputCharsRef.current = 0;
       addItem({ id: uid('u'), type: 'user', text });
       setHistory((current) => [...current, text]);
       setInputValue('');
@@ -272,9 +325,13 @@ export function App(props: AppProps): React.JSX.Element {
             }
             case 'text': {
               const delta = event.delta ?? '';
+              turnOutputCharsRef.current += delta.length;
               setStreaming((current) =>
                 current ? { id: current.id, text: current.text + delta } : { id: streamId || uid('a'), text: delta },
               );
+              // Live throughput estimate from output growth.
+              const elapsedSec = Math.max(0.2, (Date.now() - turnStartUsageRef.current.at) / 1000);
+              setTokPerSec(Math.round(turnOutputCharsRef.current / 4 / elapsedSec));
               break;
             }
             case 'assistant-end': {
@@ -309,11 +366,28 @@ export function App(props: AppProps): React.JSX.Element {
               if (!result) break;
               setRunning((current) => current.filter((entry) => entry.callId !== result.toolCallId));
               addItem(toolItemFromResult(result, call));
+              const meta = result.metadata ?? {};
+              if (typeof meta.durationMs === 'number' && call) {
+                setLastTool({ summary: summarizeCall(call), durationMs: meta.durationMs });
+              }
+              if (pauseAfterToolRef.current) {
+                pauseAfterToolRef.current = false;
+                abortRef.current?.abort();
+                addNotice('Paused after this tool. Type to continue.', 'warning');
+              }
               setStatus('thinking');
               break;
             }
             case 'turn-end': {
-              if (event.usage) setTokens(normalizeUsage(event.usage));
+              if (event.usage) {
+                const normalized = normalizeUsage(event.usage);
+                const start = turnStartUsageRef.current;
+                usageHistoryRef.current.push({
+                  inputTokens: Math.max(0, normalized.inputTokens - start.inputTokens),
+                  outputTokens: Math.max(0, normalized.outputTokens - start.outputTokens),
+                });
+                setTokens(normalized);
+              }
               break;
             }
             case 'error': {
@@ -347,12 +421,6 @@ export function App(props: AppProps): React.JSX.Element {
     addNotice('Stopped.');
   }, [addNotice, answerPermission]);
 
-  useEffect(() => {
-    if (!props.initialPrompt || initialSentRef.current || overlay) return;
-    initialSentRef.current = true;
-    void send(props.initialPrompt);
-  }, [props.initialPrompt, overlay, send]);
-
   const clearAll = useCallback(() => {
     if (busyRef.current) {
       addNotice('Stop the current turn before clearing.', 'warning');
@@ -369,6 +437,17 @@ export function App(props: AppProps): React.JSX.Element {
     setInputValue('');
     stdout.write('\u001b[2J\u001b[3J\u001b[H');
   }, [addNotice, modelRef, props.version, props.workspace, stdout]);
+
+  // <Static> output is written once and never re-rendered, so toggling the
+  // detail level has to repaint the transcript from scratch.
+  const toggleVerbose = useCallback(() => {
+    const next = !verboseRef.current;
+    verboseRef.current = next;
+    setVerboseTools(next);
+    stdout.write('\u001b[2J\u001b[3J\u001b[H');
+    setStaticKey((current) => current + 1);
+    addNotice(next ? 'Tool details expanded (Alt+D to collapse).' : 'Tool details collapsed (Alt+D to expand).');
+  }, [addNotice, stdout]);
 
   const switchMode = useCallback(
     (id: string) => {
@@ -477,6 +556,7 @@ export function App(props: AppProps): React.JSX.Element {
     (raw: string) => {
       const [name, ...rest] = raw.slice(1).trim().split(/\s+/);
       const arg = rest.join(' ').trim();
+      if (name) markUsed(name);
       switch (name) {
         case 'help':
           setOverlay({ kind: 'help' });
@@ -485,6 +565,47 @@ export function App(props: AppProps): React.JSX.Element {
           if (arg) switchMode(arg);
           else setOverlay({ kind: 'modes' });
           break;
+        case 'theme': {
+          const next = arg.toLowerCase();
+          if (next === 'dark' || next === 'light') {
+            saveTheme(next);
+            const updated = loadConfigFromDisk(props.workspace, config);
+            setConfig(updated);
+            addNotice(`Theme: ${next}`, 'success');
+          } else {
+            addNotice('Usage: /theme dark|light', 'warning');
+          }
+          break;
+        }
+        case 'verbose':
+          toggleVerbose();
+          break;
+        case 'fork': {
+          const messages = agentRef.current?.messages ?? messagesRef.current;
+          if (!messages || messages.length === 0) {
+            addNotice('Nothing to fork yet.', 'warning');
+            break;
+          }
+          const current = agentRef.current;
+          void (async () => {
+            try {
+              const store = new SessionStore(props.workspace);
+              const meta = await store.save(messages, {
+                title: `Fork of ${sessionIdRef.current ?? 'session'}`.slice(0, 64),
+                model: modelRef,
+                mode: mode.id,
+                parentId: sessionIdRef.current,
+              });
+              sessionIdRef.current = meta.id;
+              if (current) messagesRef.current = [...current.messages];
+              else messagesRef.current = [...messages];
+              addNotice(`Forked into "${meta.title}"`, 'success');
+            } catch (error) {
+              addError(error);
+            }
+          })();
+          break;
+        }
         case 'model':
           if (arg) switchModel(arg);
           else setOverlay({ kind: 'models' });
@@ -512,11 +633,25 @@ export function App(props: AppProps): React.JSX.Element {
           break;
         case 'usage': {
           const total = tokens.inputTokens + tokens.outputTokens;
-          addNotice(
-            total > 0
-              ? `${formatTokens(tokens.inputTokens)} input · ${formatTokens(tokens.outputTokens)} output · ${formatTokens(total)} total`
-              : 'No tokens used yet.',
-          );
+          if (total === 0 && usageHistoryRef.current.length === 0) {
+            addNotice('No tokens used yet.');
+            break;
+          }
+          const cost = estimateCost(modelRef, tokens.inputTokens, tokens.outputTokens);
+          const local = /^(local|ollama)\//i.test(modelRef);
+          const costLine =
+            cost > 0
+              ? `~$${cost < 0.01 ? cost.toFixed(4) : cost.toFixed(2)} estimated cost (${modelRef})`
+              : local
+                ? 'Local model — no API cost'
+                : 'Cost estimate unavailable for this model';
+          const perTurn = usageHistoryRef.current.map((turn) => turn.outputTokens);
+          const lines = [
+            `${formatTokens(tokens.inputTokens)} input · ${formatTokens(tokens.outputTokens)} output · ${formatTokens(total)} total`,
+            costLine,
+            perTurn.length > 1 ? `per-turn output ${sparkline(perTurn)}` : null,
+          ].filter(Boolean);
+          addNotice(lines.join('\n'));
           break;
         }
         case 'exit':
@@ -545,6 +680,13 @@ export function App(props: AppProps): React.JSX.Element {
     [runCommand, send],
   );
 
+  useEffect(() => {
+    if (!props.initialPrompt || initialSentRef.current || overlay) return;
+    initialSentRef.current = true;
+    // Route through submit() so slash commands (/usage, /theme, /mode, …) work too.
+    submit(props.initialPrompt);
+  }, [props.initialPrompt, overlay, submit]);
+
   useInput(
     (input, key) => {
       if (permission || overlay) return;
@@ -559,12 +701,25 @@ export function App(props: AppProps): React.JSX.Element {
         }
         return;
       }
+      if (key.ctrl && input === 'p') {
+        if (busyRef.current) {
+          pauseAfterToolRef.current = true;
+          addNotice('Will pause after the current tool finishes.', 'warning');
+        } else {
+          addNotice('Nothing running to pause.', 'warning');
+        }
+        return;
+      }
       if (key.ctrl && input === 'l') {
         clearAll();
         return;
       }
       if (key.ctrl && input === 'd') {
         if (!busyRef.current && inputValue.length === 0) exit();
+        return;
+      }
+      if (key.meta && input.toLowerCase() === 'd') {
+        toggleVerbose();
         return;
       }
       if (key.tab && key.shift) {
@@ -580,7 +735,7 @@ export function App(props: AppProps): React.JSX.Element {
   return (
     <>
       <Static key={staticKey} items={items}>
-        {(item) => <TranscriptEntry key={item.id} item={item} />}
+        {(item) => <TranscriptEntry key={item.id} item={item} verbose={verboseTools} />}
       </Static>
 
       <Box flexDirection="column">
@@ -641,6 +796,7 @@ export function App(props: AppProps): React.JSX.Element {
               files={files}
               history={history}
               clearSignal={clearSignal}
+              workspace={props.workspace}
             />
           </Box>
         )}
@@ -656,6 +812,10 @@ export function App(props: AppProps): React.JSX.Element {
             running={running[running.length - 1]}
             elapsedMs={elapsed}
             spinner={spinner}
+            tokPerSec={busy ? tokPerSec : undefined}
+            contextBudget={config.limits.contextTokens}
+            lastTool={busy ? undefined : lastTool}
+            compact={narrow}
           />
         ) : null}
       </Box>
