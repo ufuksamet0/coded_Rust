@@ -74,7 +74,12 @@ export class OpenAiProvider implements Provider {
       }));
       body.tool_choice = 'auto';
     }
-    if (this.baseURL.includes('api.openai.com')) {
+    // OpenAI and OpenRouter report usage in the final SSE chunk when asked.
+    if (
+      this.id === 'openrouter' ||
+      this.baseURL.includes('api.openai.com') ||
+      this.baseURL.includes('openrouter.ai')
+    ) {
       body.stream_options = { include_usage: true };
     }
 

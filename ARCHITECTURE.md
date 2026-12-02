@@ -38,11 +38,15 @@ interface Provider {
 }
 ```
 
-- **OpenAIProvider**: OpenAI-compatible (`/chat/completions` with SSE)
+- **OpenAIProvider**: OpenAI-compatible (`/chat/completions` with SSE) — also backs
+  OpenRouter, Meta, Groq, Ollama, LM Studio and vLLM
 - **AnthropicProvider**: Anthropic (`/v1/messages` with SSE)
 - **GoogleProvider**: Google Gemini (`streamGenerateContent?alt=sse`)
 
 The `ProviderRegistry` resolves model references (e.g., `anthropic/claude-sonnet-4-5`) to provider instances.
+Model refs split on the first slash only, so OpenRouter's vendor-prefixed ids
+(`openrouter/anthropic/claude-sonnet-4.5`) resolve to provider `openrouter` and
+model `anthropic/claude-sonnet-4.5`.
 
 ### Tools (`tools/`)
 

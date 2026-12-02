@@ -286,6 +286,7 @@ async function main(): Promise<number> {
   } catch (error) {
     if (error instanceof CodedError && (error.code === 'auth' || error.code === 'config')) needsSetup = true;
   }
+  const setupProvider = parseModelRef(modelRef).provider;
 
   const app = render(
     React.createElement(App, {
@@ -298,6 +299,7 @@ async function main(): Promise<number> {
       resume,
       initialPrompt: prompt ?? undefined,
       needsSetup,
+      setupProvider,
     }),
     { exitOnCtrlC: false },
   );

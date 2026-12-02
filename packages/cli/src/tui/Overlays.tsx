@@ -349,6 +349,14 @@ const PROVIDERS: ProviderOption[] = [
     type: 'openai',
   },
   {
+    id: 'openrouter',
+    name: 'OpenRouter',
+    description: 'Tek anahtarla Claude, GPT, Gemini, DeepSeek ve daha fazlası',
+    env: 'OPENROUTER_API_KEY',
+    defaultModel: 'openrouter/anthropic/claude-sonnet-4.5',
+    type: 'openai',
+  },
+  {
     id: 'local',
     name: 'Yerel / Ollama',
     description: 'Makinenizdeki OpenAI uyumlu herhangi bir sunucu',

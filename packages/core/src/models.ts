@@ -46,6 +46,17 @@ export const MODEL_CATALOG: ModelInfo[] = [
   { id: 'muse-ember-1.0', provider: 'meta', label: 'Muse Ember 1.0', contextWindow: 128_000 },
   { id: 'muse-wonder-1.0', provider: 'meta', label: 'Muse Wonder 1.0', contextWindow: 128_000 },
 
+  // OpenRouter (one key, many vendors — ids keep the vendor prefix)
+  { id: 'anthropic/claude-sonnet-4.5', provider: 'openrouter', label: 'Claude Sonnet 4.5', contextWindow: 200_000, maxOutput: 32_000, recommended: true },
+  { id: 'anthropic/claude-opus-4.1', provider: 'openrouter', label: 'Claude Opus 4.1', contextWindow: 200_000, maxOutput: 32_000 },
+  { id: 'openai/gpt-5', provider: 'openrouter', label: 'GPT-5', contextWindow: 400_000, maxOutput: 32_000, recommended: true },
+  { id: 'openai/gpt-4.1', provider: 'openrouter', label: 'GPT-4.1', contextWindow: 1_000_000, maxOutput: 32_000 },
+  { id: 'google/gemini-2.5-pro', provider: 'openrouter', label: 'Gemini 2.5 Pro', contextWindow: 1_000_000, maxOutput: 32_000 },
+  { id: 'deepseek/deepseek-chat-v3.1', provider: 'openrouter', label: 'DeepSeek V3.1', contextWindow: 128_000, maxOutput: 16_000 },
+  { id: 'qwen/qwen3-coder', provider: 'openrouter', label: 'Qwen3 Coder', contextWindow: 262_144, maxOutput: 32_000, recommended: true },
+  { id: 'x-ai/grok-code-fast-1', provider: 'openrouter', label: 'Grok Code Fast 1', contextWindow: 256_000, maxOutput: 32_000 },
+  { id: 'moonshotai/kimi-k2', provider: 'openrouter', label: 'Kimi K2', contextWindow: 131_072, maxOutput: 16_000 },
+
   // Local (served through an OpenAI-compatible endpoint such as Ollama)
   { id: 'qwen2.5-coder:32b', provider: 'local', label: 'Qwen2.5 Coder 32B', contextWindow: 32_768, local: true },
   { id: 'qwen2.5-coder:7b', provider: 'local', label: 'Qwen2.5 Coder 7B', contextWindow: 32_768, local: true },

@@ -70,6 +70,8 @@ export interface AppProps {
   resume?: SessionData;
   initialPrompt?: string;
   needsSetup?: boolean;
+  /** Provider to preselect on the setup screen (from -m or the saved model). */
+  setupProvider?: string;
 }
 
 const FILE_IGNORES = [
@@ -97,7 +99,9 @@ export function App(props: AppProps): React.JSX.Element {
   const [inputValue, setInputValue] = useState('');
   const [history, setHistory] = useState<string[]>([]);
   const [permission, setPermission] = useState<PermissionRequest | null>(null);
-  const [overlay, setOverlay] = useState<OverlayState>(props.needsSetup ? { kind: 'setup' } : null);
+  const [overlay, setOverlay] = useState<OverlayState>(
+    props.needsSetup ? { kind: 'setup', provider: props.setupProvider } : null,
+  );
   const [sessions, setSessions] = useState<SessionMeta[]>([]);
   const [files, setFiles] = useState<string[]>([]);
   const [tokens, setTokens] = useState({

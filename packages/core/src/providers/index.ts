@@ -27,8 +27,9 @@ export function createProvider(
         baseURL,
       );
       if (!config.apiKey && isCloud) {
+        const env = providerEnv(id);
         throw new CodedError(
-          `No API key configured for "${id}". Set OPENAI_API_KEY or add providers.${id}.apiKey to ~/.coded/config.json.`,
+          `No API key configured for "${id}". Set ${env} or add providers.${id}.apiKey to ~/.coded/config.json.`,
           'auth',
         );
       }
@@ -36,6 +37,26 @@ export function createProvider(
     }
     default:
       throw new CodedError(`Unsupported provider type "${String(type)}" for "${id}".`, 'config');
+  }
+}
+
+/** The environment variable a user is expected to set for a known provider. */
+function providerEnv(id: string): string {
+  switch (id) {
+    case 'openai':
+      return 'OPENAI_API_KEY';
+    case 'anthropic':
+      return 'ANTHROPIC_API_KEY';
+    case 'google':
+      return 'GEMINI_API_KEY';
+    case 'meta':
+      return 'META_API_KEY';
+    case 'openrouter':
+      return 'OPENROUTER_API_KEY';
+    case 'groq':
+      return 'GROQ_API_KEY';
+    default:
+      return 'OPENAI_API_KEY';
   }
 }
 

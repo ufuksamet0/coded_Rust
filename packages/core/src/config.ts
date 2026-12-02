@@ -105,6 +105,11 @@ export const DEFAULT_PROVIDERS: Record<string, ProviderConfig> = {
     apiKey: 'env:META_API_KEY',
     baseURL: 'https://api.meta.ai/v1',
   },
+  openrouter: {
+    type: 'openai',
+    apiKey: 'env:OPENROUTER_API_KEY',
+    baseURL: 'https://openrouter.ai/api/v1',
+  },
   local: {
     type: 'openai',
     apiKey: 'local',
@@ -304,6 +309,7 @@ export const configFileTemplate = {
     openai: { apiKey: 'env:OPENAI_API_KEY' },
     google: { apiKey: 'env:GEMINI_API_KEY' },
     meta: { apiKey: 'env:META_API_KEY' },
+    openrouter: { apiKey: 'env:OPENROUTER_API_KEY' },
     local: { baseURL: 'http://127.0.0.1:11434/v1' },
   },
 };

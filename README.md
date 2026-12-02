@@ -7,7 +7,7 @@ An open-source, model-agnostic AI coding assistant for the terminal and desktop.
 - **Terminal-first TUI** – A full-screen dashboard built with Ink 8 + React 19: header tabs, a live right rail (tools, technologies, project, context, resources), card-style messages and a status bar
 - **Cross-platform desktop app** – Electron + React with native feel on macOS, Windows, Linux
 - **One palette, two UIs** – Shared colour tokens (`@coded/core/theme`) drive the terminal and the desktop app
-- **Model-agnostic** – Plug in your own API keys for OpenAI, Anthropic, Google, Meta, or local models (Ollama, LM Studio, etc.)
+- **Model-agnostic** – Plug in your own API keys for OpenAI, Anthropic, Google, Meta, OpenRouter, or local models (Ollama, LM Studio, etc.)
 - **Two modes**:
   - **Build** – Full agent: reads, writes, and runs commands
   - **Plan** – Read-only analysis; asks before commands
@@ -55,6 +55,7 @@ pnpm --filter @coded/desktop dev
    - `ANTHROPIC_API_KEY`
    - `GEMINI_API_KEY`
    - `META_API_KEY` (Meta Muse models)
+   - `OPENROUTER_API_KEY` (OpenRouter: Claude, GPT, Gemini, DeepSeek, Qwen and more)
    - `OLLAMA_HOST` (for local models, default: `http://127.0.0.1:11434/v1`)
 
 ### Usage
@@ -175,6 +176,11 @@ Inside an approval prompt: `y` allow once, `a` always this session, `n` deny, `d
       "apiKey": "env:GEMINI_API_KEY",
       "baseURL": "env:GOOGLE_GENERATIVE_AI_BASE_URL"
     },
+    "openrouter": {
+      "type": "openai",
+      "apiKey": "env:OPENROUTER_API_KEY",
+      "baseURL": "https://openrouter.ai/api/v1"
+    },
     "local": {
       "type": "openai",
       "apiKey": "local",
@@ -239,6 +245,21 @@ Project-specific overrides for permissions, modes, and limits. Commit this to sh
 | Ollama | openai | OLLAMA_HOST | http://127.0.0.1:11434/v1 |
 | OpenRouter | openai | OPENROUTER_API_KEY | https://openrouter.ai/api/v1 |
 | Groq | openai | GROQ_API_KEY | https://api.groq.com/openai/v1 |
+
+OpenRouter is a first-class provider: it is already in `DEFAULT_PROVIDERS`, so a
+single key unlocks models from several vendors. Model ids keep the vendor
+prefix and follow `openrouter/vendor/model`:
+
+```bash
+coded -m openrouter/anthropic/claude-sonnet-4.5
+coded -m openrouter/qwen/qwen3-coder
+coded -m openrouter/openai/gpt-5
+```
+
+The model picker lists a curated OpenRouter set (Claude, GPT, Gemini, DeepSeek,
+Qwen, Grok, Kimi); any other id from the OpenRouter catalog works the same way,
+and unknown ids fall back to a 128k context budget unless you set
+`providers.openrouter.contextWindow` or list the model in `providers.openrouter.models`.
 
 ## Architecture
 
