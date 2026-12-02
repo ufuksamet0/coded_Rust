@@ -16,7 +16,7 @@ An open-source, model-agnostic AI coding assistant for the terminal and desktop.
 - **Session persistence** – Resume conversations across restarts, fork a branch with `/fork`
 - **Permission system** – Allow once, always allow, or deny tool actions; review a pending change in `$EDITOR`
 - **Live footer** – token rate, context usage bar, last tool duration; `/usage` adds totals, cost and a sparkline
-- **Fuzzy command palette** – `/` completes typo-tolerantly and ranks recent commands first
+- **Command palette** – `/` opens a searchable panel with categories, Turkish synonyms, typo tolerance, recent-first ranking and a scrolling selection
 - **Secure API key storage** – Electron safeStorage on desktop, 0600 file permissions on CLI
 
 ## Quick Start
@@ -124,7 +124,7 @@ Heartbeat text (hints, stack, last tool) is dropped before anything is allowed t
 | `Enter` | Send message |
 | `Ctrl+J` | New line |
 | `↑/↓` | History navigation |
-| `/` | Fuzzy command palette (typo-tolerant, recents first) |
+| `/` | Command palette: search by name, description or Turkish synonym (`/tema`, `/anahtar`); `↑↓` browse, `Tab` fill, `Enter` run |
 | `@` | File mentions with a live mini preview |
 | `Shift+Tab` | Switch mode |
 | `Alt+D` | Expand / collapse tool output |

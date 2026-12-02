@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { Box, Text, useInput } from 'ink';
 import { filterCommands } from './commands.js';
+import { CommandPalette } from './CommandPalette.js';
 import { theme } from './theme.js';
 
 interface Completion {
@@ -60,9 +61,14 @@ export function PromptInput({
     value.startsWith('/') && !value.slice(1).includes(' ') ? value.slice(1) : null;
   const mention = /(^|\s)@([^\s@]*)$/.exec(beforeCursor);
 
+  const slashMatches = useMemo(
+    () => (slashQuery !== null ? filterCommands(slashQuery) : []),
+    [slashQuery],
+  );
+
   const completions = useMemo<Completion[]>(() => {
     if (slashQuery !== null) {
-      return filterCommands(slashQuery).map((command) => ({
+      return slashMatches.map((command) => ({
         kind: 'slash',
         name: command.name,
         label: `/${command.name}${command.args ? ` ${command.args}` : ''}`,
@@ -77,7 +83,9 @@ export function PromptInput({
         .map((file) => ({ kind: 'file', name: file, label: `@${file}` }));
     }
     return [];
-  }, [slashQuery, mention?.[2], files]);
+  }, [slashQuery, slashMatches, mention?.[2], files]);
+
+  const activeIndex = Math.min(selected, Math.max(0, completions.length - 1));
 
   const queryKey = slashQuery ?? mention?.[2] ?? '';
   useEffect(() => {
@@ -89,7 +97,7 @@ export function PromptInput({
   const mentionPreview = useMemo(() => {
     if (!mention || !workspace) return null;
     const query = mention[2] ?? '';
-    const highlighted = completions[selected];
+    const highlighted = completions[activeIndex];
     const candidate =
       highlighted?.kind === 'file'
         ? highlighted.name
@@ -105,7 +113,7 @@ export function PromptInput({
     } catch {
       return null;
     }
-  }, [mention?.[2], completions, selected, files, workspace]);
+  }, [mention?.[2], completions, activeIndex, files, workspace]);
 
   const lineInfo = getLineInfo(value, cursor);
 
@@ -123,16 +131,16 @@ export function PromptInput({
           return;
         }
         if (key.tab) {
-          applyCompletion(completions[selected]!);
+          applyCompletion(completions[activeIndex]!);
           return;
         }
         if (key.return && !key.shift && !key.meta) {
-          const exactSlash =
-            completions[0]!.kind === 'slash' && `/${completions[0]!.name}` === value;
-          if (exactSlash) {
-            submit();
+          const chosen = completions[activeIndex]!;
+          const shouldRun = chosen.kind === 'slash' && (slashQuery ?? '').trim().length > 0;
+          if (shouldRun) {
+            submit(`/${chosen.name}`);
           } else {
-            applyCompletion(completions[selected]!);
+            applyCompletion(chosen);
           }
           return;
         }
@@ -297,8 +305,8 @@ export function PromptInput({
     setCursor(tokenStart + completion.name.length + 2);
   }
 
-  function submit(): void {
-    const trimmed = value.trim();
+  function submit(raw?: string): void {
+    const trimmed = (raw ?? value).trim();
     if (!trimmed) return;
     onSubmit(trimmed);
     setCursor(0);
@@ -321,14 +329,19 @@ export function PromptInput({
           {mentionPreview.truncated ? <Text color={theme.faint}>…</Text> : null}
         </Box>
       ) : null}
-      {completions.length > 0 && !disabled ? (
+      {slashQuery !== null && !disabled ? (
+        <CommandPalette commands={slashMatches} query={slashQuery} selected={activeIndex} />
+      ) : completions.length > 0 && !disabled ? (
         <Box flexDirection="column" marginBottom={0}>
           {completions.slice(0, 6).map((completion, index) => (
             <Box key={`${completion.kind}-${completion.name}`}>
-              <Text color={index === selected ? theme.accent : theme.faint}>
-                {index === selected ? '❯ ' : '  '}
+              <Text color={index === activeIndex ? theme.accent : theme.faint}>
+                {index === activeIndex ? '❯ ' : '  '}
               </Text>
-              <Text color={index === selected ? theme.accentSoft : theme.muted} bold={index === selected}>
+              <Text
+                color={index === activeIndex ? theme.accentSoft : theme.muted}
+                bold={index === activeIndex}
+              >
                 {completion.label}
               </Text>
               {completion.detail ? <Text color={theme.faint}> {completion.detail}</Text> : null}
@@ -342,7 +355,7 @@ export function PromptInput({
         borderColor={borderColor}
         paddingX={1}
         flexDirection="column"
-        marginTop={completions.length > 0 ? 1 : 0}
+        marginTop={(slashQuery !== null || completions.length > 0) && !disabled ? 1 : 0}
       >
         {display.above > 0 ? <Text color={theme.faint}>↑ {display.above} more lines</Text> : null}
         {display.lines.map((line, index) => {
