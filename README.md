@@ -246,6 +246,12 @@ Project-specific overrides for permissions, modes, and limits. Commit this to sh
 | OpenRouter | openai | OPENROUTER_API_KEY | https://openrouter.ai/api/v1 |
 | Groq | openai | GROQ_API_KEY | https://api.groq.com/openai/v1 |
 
+`type` is forgiving: a provider id is accepted as an alias, so `type: "meta"`,
+`type: "openrouter"` or `type: "ollama"` all load as the OpenAI-compatible
+client. A missing `type` falls back to the provider key, and an unrecognised
+value only fails when that provider is actually used — it no longer rejects the
+whole config file.
+
 OpenRouter is a first-class provider: it is already in `DEFAULT_PROVIDERS`, so a
 single key unlocks models from several vendors. Model ids keep the vendor
 prefix and follow `openrouter/vendor/model`:

@@ -6,9 +6,40 @@ import { configDir, expandHome, normalizeWorkspace } from './utils/paths.js';
 
 export const DEFAULT_MODEL = 'anthropic/claude-sonnet-4-5';
 
+/**
+ * Wire protocols the runtime can actually speak. Provider ids that are not in
+ * this list (OpenRouter, Meta, Groq, Ollama, …) are aliases for one of them and
+ * are mapped in `normalizeProviders`; keeping `type` as a free string means a
+ * single odd value cannot invalidate the whole config file.
+ */
+export const PROVIDER_TYPES = ['openai', 'anthropic', 'google'] as const;
+export type ProviderType = (typeof PROVIDER_TYPES)[number];
+
+/** Provider ids that speak the OpenAI `/chat/completions` protocol. */
+const OPENAI_COMPATIBLE_TYPES = new Set([
+  'openai',
+  'openrouter',
+  'meta',
+  'groq',
+  'ollama',
+  'lmstudio',
+  'vllm',
+  'deepseek',
+  'together',
+  'mistral',
+  'xai',
+  'perplexity',
+  'fireworks',
+  'cerebras',
+]);
+
 export const providerConfigSchema = z.object({
-  /** Wire protocol. Defaults to the provider key when it is a known type. */
-  type: z.enum(['openai', 'anthropic', 'google']).optional(),
+  /**
+   * Wire protocol. Defaults to the provider key when it is a known type.
+   * Accepts provider names as aliases (`meta`, `openrouter`, …) so configs
+   * written by hand load instead of failing validation.
+   */
+  type: z.string().optional(),
   apiKey: z.string().optional(),
   baseURL: z.string().optional(),
   headers: z.record(z.string()).optional(),
@@ -236,15 +267,29 @@ export function normalizeProviders(input: Record<string, ProviderConfig>): Recor
     const config: ProviderConfig = { ...preset, ...raw };
     config.apiKey = resolveSecret(config.apiKey);
     config.baseURL = resolveBaseUrl(config.baseURL, id);
-    if (!config.type) {
-      config.type = id === 'anthropic' || id === 'google' ? id : 'openai';
-    }
+    config.type = normalizeProviderType(config.type, id);
     if (!config.baseURL) {
       config.baseURL = defaultBaseUrl(config.type);
     }
     output[id] = config;
   }
   return output;
+}
+
+/**
+ * Map a configured `type` onto a wire protocol. Provider ids (`meta`,
+ * `openrouter`, `ollama`, …) are treated as aliases for the OpenAI-compatible
+ * client, and a missing value falls back to the provider id.
+ */
+export function normalizeProviderType(
+  type: string | undefined,
+  id: string,
+): string {
+  const value = (type ?? id).trim().toLowerCase();
+  if (value === 'anthropic' || value === 'google') return value;
+  if (OPENAI_COMPATIBLE_TYPES.has(value)) return 'openai';
+  // Unknown values stay as-is so createProvider can name them in its error.
+  return value || 'openai';
 }
 
 export function resolveSecret(value: string | undefined): string | undefined {
