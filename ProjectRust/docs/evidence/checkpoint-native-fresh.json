@@ -1,0 +1,45 @@
+{
+  "fixture": "native-fresh-fixture.json",
+  "source_binary_sha256": "d5bc0a21ac8a2180a08e9717ef221b3e02ef8a7ed6b3843cf527d973d5b1c7bd",
+  "signed_bundle_binary_sha256": "cb6b85d59fe31c66d040a2e30311cd78a50d958ee8cf4317ad496102f2f76130",
+  "build": "default arm64 debug, no capture feature enabled by harness",
+  "observed_passes": [
+    "Welcome startup with existing isolated preferences",
+    "First-open Settings provider fields in accessibility tree",
+    "Light theme changed and survived restart",
+    "Outer bounds stable across native Quit/relaunch",
+    "Unknown preference preserved and file remains 0600",
+    "Native folder picker opened isolated workspace",
+    "Real loopback HTTP SSE showed streaming then exact Unicode response",
+    "Allow Once ran real printf command with exit 0 and duration",
+    "Deny returned permission error with failed tool card",
+    "Ctrl+C interrupted slow SSE and returned Ready with partial response",
+    "Sessions reopened history after complete native process exit/relaunch",
+    "Restart restored approved and denied tool cards, duration, usage, partial response",
+    "Composer Unicode copy/paste control",
+    "Selected assistant Unicode response copied and pasted exactly into explicitly focused composer"
+  ],
+  "clipboard_method": "Triple click selectable response, Cmd+C, establish composer focus using setValue(paste-target), Cmd+A, Cmd+V. AX value matched complete response including emoji. Copied prompt never submitted. AX click on composer alone did not establish effective edit focus in this harness.",
+  "saved_data_verification": "native-fresh-saved.json",
+  "window_roundtrip": "native-fresh-window-roundtrip.json",
+  "open": [
+    "Full original screenshot/frame parity",
+    "Complete keyboard/modal/focus and screen-reader coverage",
+    "Long conversation scrolling, resize and all themes/states",
+    "Maximized/fullscreen/multi-monitor semantics",
+    "Underlying reason for earlier Desktop-path PreferenceStore open stall",
+    "Other target OS runtime/installers, current release and packaging gates"
+  ],
+  "scope": "Controlled current default native UI and isolated data evidence. Loopback test server is not authenticated live-provider proof. No full native gate or migration completion claim.",
+  "cleanup": {
+    "native_process_absent": true,
+    "owned_server_exit_code": 0,
+    "isolated_data_retained": true,
+    "original_preservation": {
+      "files": 93,
+      "changed": [],
+      "missing": [],
+      "added": []
+    }
+  }
+}

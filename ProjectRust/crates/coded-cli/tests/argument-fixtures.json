@@ -1,0 +1,191 @@
+[
+  {
+    "args": [],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false
+    }
+  },
+  {
+    "args": [
+      "help"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "command": "help"
+    }
+  },
+  {
+    "args": [
+      "-p",
+      "hello",
+      "--json",
+      "--yes"
+    ],
+    "options": {
+      "explicitPrint": true,
+      "json": true,
+      "yolo": false,
+      "yes": true,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "prompt": "hello"
+    }
+  },
+  {
+    "args": [
+      "--model=openrouter/vendor/model",
+      "--mode=plan",
+      "--cwd=/tmp",
+      "--resume=id"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "model": "openrouter/vendor/model",
+      "mode": "plan",
+      "cwd": "/tmp",
+      "resume": "id"
+    }
+  },
+  {
+    "args": [
+      "--resume"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "resume": true
+    }
+  },
+  {
+    "args": [
+      "--resume",
+      "abc",
+      "hello",
+      "world"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "resume": "abc",
+      "prompt": "hello world"
+    }
+  },
+  {
+    "args": [
+      "-c",
+      "--yolo"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": true,
+      "yes": false,
+      "continueSession": true,
+      "help": false,
+      "version": false
+    }
+  },
+  {
+    "args": [
+      "--dangerously-skip-permissions"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": true,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false
+    }
+  },
+  {
+    "args": [
+      "--print=",
+      "other"
+    ],
+    "options": {
+      "explicitPrint": true,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "prompt": "other"
+    }
+  },
+  {
+    "args": [
+      "-"
+    ],
+    "options": {
+      "explicitPrint": false,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "prompt": "-"
+    }
+  },
+  {
+    "args": [
+      "--wat"
+    ],
+    "error": "Unknown option: --wat"
+  },
+  {
+    "args": [
+      "-m"
+    ],
+    "error": "Missing value for -m"
+  },
+  {
+    "args": [
+      "-p",
+      "one",
+      "positional"
+    ],
+    "options": {
+      "explicitPrint": true,
+      "json": false,
+      "yolo": false,
+      "yes": false,
+      "continueSession": false,
+      "help": false,
+      "version": false,
+      "prompt": "one"
+    }
+  }
+]

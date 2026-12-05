@@ -1,0 +1,299 @@
+{
+  "tree": [
+    {
+      "path": "README.md",
+      "content": "Preview line 1\nPreview line 2\nPreview line 3\nPreview line 4\nPreview line 5\nPreview line 6\nPreview line 7\nPreview line 8\nPreview line 9\nPreview line 10\nPreview line 11\nPreview line 12"
+    },
+    {
+      "path": "src/main.rs",
+      "content": "fn main() {}\nUnicode İstanbul 😀\n"
+    },
+    {
+      "path": "src/CARGO.LOCK",
+      "content": "upper case extension"
+    },
+    {
+      "path": "Cargo.lock",
+      "content": "ignored"
+    },
+    {
+      "path": "package.lock/inside.txt",
+      "content": "directory pattern"
+    },
+    {
+      "path": "node_modules/x/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": "dist/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": "build/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": "out/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": "coverage/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": ".next/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": ".git/config",
+      "content": "ignored"
+    },
+    {
+      "path": ".env",
+      "content": "ignored"
+    },
+    {
+      "path": "src/.hidden/a.txt",
+      "content": "ignored"
+    },
+    {
+      "path": ".coded/config.json",
+      "content": "ignored"
+    },
+    {
+      "path": "target/debug/included.txt",
+      "content": "Rust target is not an original ignore"
+    },
+    {
+      "path": ".txt",
+      "content": "BMP private-use filename"
+    },
+    {
+      "path": "😀.txt",
+      "content": "Astral filename"
+    },
+    {
+      "path": "İstanbul.txt",
+      "content": "Unicode filename"
+    },
+    {
+      "path": "file name.txt",
+      "content": "Space filename"
+    },
+    {
+      "path": "~literal",
+      "content": "Literal tilde filename"
+    },
+    {
+      "path": "empty.txt",
+      "content": ""
+    },
+    {
+      "path": "invalid.txt",
+      "bytes": [
+        255,
+        10,
+        226,
+        130
+      ]
+    }
+  ],
+  "files": [
+    "README.md",
+    "empty.txt",
+    "file name.txt",
+    "invalid.txt",
+    "package.lock/inside.txt",
+    "src/CARGO.LOCK",
+    "src/main.rs",
+    "target/debug/included.txt",
+    "~literal",
+    "İstanbul.txt",
+    "😀.txt",
+    ".txt"
+  ],
+  "mentions": [
+    {
+      "prefix": "@",
+      "output": {
+        "query": "",
+        "start": 0
+      }
+    },
+    {
+      "prefix": "@src",
+      "output": {
+        "query": "src",
+        "start": 0
+      }
+    },
+    {
+      "prefix": "text @main",
+      "output": {
+        "query": "main",
+        "start": 5
+      }
+    },
+    {
+      "prefix": "email@main",
+      "output": null
+    },
+    {
+      "prefix": "@@main",
+      "output": null
+    },
+    {
+      "prefix": "line\n@README",
+      "output": {
+        "query": "README",
+        "start": 5
+      }
+    },
+    {
+      "prefix": "@src ",
+      "output": null
+    },
+    {
+      "prefix": "text  @main",
+      "output": {
+        "query": "main",
+        "start": 6
+      }
+    },
+    {
+      "prefix": "😀 @file",
+      "output": {
+        "query": "file",
+        "start": 3
+      }
+    },
+    {
+      "prefix": "@a@b",
+      "output": null
+    },
+    {
+      "prefix": "@x",
+      "output": null
+    },
+    {
+      "prefix": "@file",
+      "output": {
+        "query": "file",
+        "start": 0
+      }
+    },
+    {
+      "prefix": "﻿@src",
+      "output": {
+        "query": "src",
+        "start": 1
+      }
+    }
+  ],
+  "matches": [
+    {
+      "query": "",
+      "output": [
+        "README.md",
+        "empty.txt",
+        "file name.txt",
+        "invalid.txt",
+        "package.lock/inside.txt",
+        "src/CARGO.LOCK",
+        "src/main.rs",
+        "target/debug/included.txt"
+      ]
+    },
+    {
+      "query": "MD",
+      "output": [
+        "README.md"
+      ]
+    },
+    {
+      "query": "main",
+      "output": [
+        "src/main.rs"
+      ]
+    },
+    {
+      "query": "CARGO",
+      "output": [
+        "src/CARGO.LOCK"
+      ]
+    },
+    {
+      "query": "😀",
+      "output": [
+        "😀.txt"
+      ]
+    },
+    {
+      "query": "no-match",
+      "output": []
+    },
+    {
+      "query": "src/",
+      "output": [
+        "src/CARGO.LOCK",
+        "src/main.rs"
+      ]
+    },
+    {
+      "query": "lock",
+      "output": [
+        "package.lock/inside.txt",
+        "src/CARGO.LOCK"
+      ]
+    }
+  ],
+  "previews": [
+    {
+      "file": "README.md",
+      "lines": [
+        "Preview line 1",
+        "Preview line 2",
+        "Preview line 3",
+        "Preview line 4",
+        "Preview line 5",
+        "Preview line 6",
+        "Preview line 7",
+        "Preview line 8",
+        "Preview line 9",
+        "Preview line 10"
+      ],
+      "truncated": true
+    },
+    {
+      "file": "src/main.rs",
+      "lines": [
+        "fn main() {}",
+        "Unicode İstanbul 😀",
+        ""
+      ],
+      "truncated": false
+    },
+    {
+      "file": "empty.txt",
+      "lines": [
+        ""
+      ],
+      "truncated": false
+    },
+    {
+      "file": "invalid.txt",
+      "lines": [
+        "�",
+        "�"
+      ],
+      "truncated": false
+    },
+    {
+      "file": "~literal",
+      "lines": [
+        "Literal tilde filename"
+      ],
+      "truncated": false
+    }
+  ]
+}

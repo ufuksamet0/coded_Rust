@@ -1,0 +1,5 @@
+{
+  "scope": "completed owned check-only .rmeta without matching .rlib, after all build/test/check processes terminal",
+  "files": 354,
+  "recovered_bytes": 280108504
+}

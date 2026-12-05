@@ -50,8 +50,9 @@ declare global {
       pickWorkspace: () => Promise<string | null>;
       encrypt: (data: string) => Promise<string>;
       decrypt: (encryptedBase64: string) => Promise<string>;
-      saveProvider: (providerId: string, setup: { apiKey?: string; baseURL?: string }) => Promise<void>;
+      saveProvider: (providerId: string, setup: { apiKey?: string; baseURL?: string; enabled?: boolean }) => Promise<void>;
       saveTheme: (theme: 'dark' | 'light') => Promise<void>;
+      listModels: (workspace: string) => Promise<Array<{ id: string; provider: string; label: string; contextWindow: number; maxOutput?: number; recommended?: boolean; local?: boolean }>>;
       listSessions: (workspace: string) => Promise<SessionListItem[]>;
       loadSession: (workspace: string, id: string) => Promise<any>;
       agent: {

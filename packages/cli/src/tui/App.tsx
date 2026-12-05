@@ -10,11 +10,13 @@ import {
   errorMessage,
   getMode,
   listModels,
+  listModelsAsync,
   listModes,
   loadConfig,
   parseModelRef,
   type ChatMessage,
   type CodedConfig,
+  type ModelInfo,
   type ConfirmFn,
   type ModeDefinition,
   type PermissionAnswer,
@@ -36,6 +38,7 @@ import {
   HelpOverlay,
   ModePicker,
   ModelPicker,
+  ProvidersOverlay,
   SessionPicker,
   SetupOverlay,
   type SetupResult,
@@ -56,6 +59,7 @@ type OverlayState =
   | { kind: 'modes' }
   | { kind: 'sessions' }
   | { kind: 'setup'; provider?: string }
+  | { kind: 'providers' }
   | null;
 
 type Status = 'idle' | 'thinking' | 'streaming' | 'tool' | 'permission';
@@ -154,6 +158,8 @@ export function App(props: AppProps): React.JSX.Element {
 
   const addItem = useCallback((item: TranscriptItem) => {
     setItems((current) => [...current, item]);
+    // Auto-scroll to bottom if user was at the bottom
+    setScrollBack((current) => (current === 0 ? 0 : current));
   }, []);
 
   const addNotice = useCallback(
@@ -566,6 +572,22 @@ export function App(props: AppProps): React.JSX.Element {
     [addNotice, config, mode.id, props.workspace],
   );
 
+  const handleProviderSaved = useCallback(
+    (providerId: string, connected: boolean) => {
+      const nextConfig = loadConfigFromDisk(props.workspace, config);
+      setConfig(nextConfig);
+      agentRef.current = null; // Recreate agent on next use with new provider config
+      setOverlay({ kind: 'providers' }); // Stay in providers overlay
+      addNotice(
+        connected
+          ? `Bağlandı: ${providerId} — modeller şimdi /model listesinde görünür`
+          : `Bağlantı kesildi: ${providerId}`,
+        connected ? 'success' : 'warning',
+      );
+    },
+    [addNotice, config, props.workspace],
+  );
+
   const compact = useCallback(() => {
     const agent = agentRef.current;
     if (!agent || agent.messages.length === 0) {
@@ -635,8 +657,9 @@ export function App(props: AppProps): React.JSX.Element {
           if (arg) switchModel(arg);
           else setOverlay({ kind: 'models' });
           break;
+        case 'providers':
         case 'keys':
-          setOverlay({ kind: 'setup' });
+          setOverlay({ kind: 'providers' });
           break;
         case 'clear':
           clearAll();
@@ -755,6 +778,15 @@ export function App(props: AppProps): React.JSX.Element {
         setScrollBack((current) => Math.max(0, current - 3));
         return;
       }
+      // Ctrl+Up / Ctrl+Down as alternative scroll keys
+      if (key.ctrl && key.upArrow) {
+        setScrollBack((current) => current + 3);
+        return;
+      }
+      if (key.ctrl && key.downArrow) {
+        setScrollBack((current) => Math.max(0, current - 3));
+        return;
+      }
       if (key.meta && input === '2') {
         setOverlay({ kind: 'models' });
         return;
@@ -774,7 +806,27 @@ export function App(props: AppProps): React.JSX.Element {
     { isActive: !permission && !overlay },
   );
 
-  const models = useMemo(() => listModels(config.providers), [config.providers]);
+  const [models, setModels] = useState<ModelInfo[]>([]);
+  const [modelsLoading, setModelsLoading] = useState(true);
+
+  useEffect(() => {
+    let cancelled = false;
+    async function loadModels() {
+      setModelsLoading(true);
+      try {
+        const loaded = await listModelsAsync(config.providers, { connectedOnly: true, fetchOpenRouter: true });
+        if (!cancelled) setModels(loaded);
+      } catch {
+        // Fallback to sync list
+        if (!cancelled) setModels(listModels(config.providers, { connectedOnly: true }));
+      } finally {
+        if (!cancelled) setModelsLoading(false);
+      }
+    }
+    loadModels();
+    return () => { cancelled = true; };
+  }, [config.providers]);
+
   const modes = useMemo(() => listModes(config), [config]);
 
   const sidebarVisible = showSidebar && !permission && overlay === null;
@@ -820,6 +872,7 @@ export function App(props: AppProps): React.JSX.Element {
               onSelect={switchModel}
               onNeedKey={(provider) => setOverlay({ kind: 'setup', provider })}
               onClose={() => setOverlay(null)}
+              loading={modelsLoading}
             />
           ) : overlay?.kind === 'modes' ? (
             <ModePicker
@@ -840,6 +893,12 @@ export function App(props: AppProps): React.JSX.Element {
               initialProvider={overlay.provider}
               onComplete={handleSetupComplete}
               onCancel={() => setOverlay(null)}
+            />
+          ) : overlay?.kind === 'providers' ? (
+            <ProvidersOverlay
+              config={config}
+              onSaved={handleProviderSaved}
+              onClose={() => setOverlay(null)}
             />
           ) : (
             <>

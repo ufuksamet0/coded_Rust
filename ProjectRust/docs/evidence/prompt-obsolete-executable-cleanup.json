@@ -1,0 +1,46 @@
+{
+  "scope": "obsolete generated variants absent all current inventories; root binaries and benchmark workloads preserved; cargo/rustc terminal",
+  "bytes": 178848816,
+  "files": [
+    {
+      "path": "target/debug/deps/coded_desktop-29ea9172977c1cd2",
+      "bytes": 26146880,
+      "sha256": "998efca038228d46d2241f6bd46551cfa2d90b2a22a1f449a3f24ff3f2ba6a78"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-fff5e974144e61c3",
+      "bytes": 26092704,
+      "sha256": "b5f2676486c59a8002e28f52bf38e09f083fa82143621d4cd696bd311f0704da"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-8d9938a965755991",
+      "bytes": 25210288,
+      "sha256": "e507cae7a113a9a27d48ea11ef81b7d4ee8da8669dd765c79f6cffdcd4b0954c"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-bb8a798d1b78a1c4",
+      "bytes": 25161648,
+      "sha256": "da943e05122da6a953438481a87ed7eb92c4658b189a74da423493bf23b1f67a"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-678f8e3b85e2a935",
+      "bytes": 22283968,
+      "sha256": "1972889bb38e2650cecb3fa78a9e6518fb8e76affa3b37333d41e4236533fc06"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-4895e9951fbfb7f6",
+      "bytes": 22240800,
+      "sha256": "6ce314b4eddfb5ddd51fafba4e9b507e009786d0f889e5b5957f760153415d0c"
+    },
+    {
+      "path": "target/debug/deps/coded-32c2c181cc59c612",
+      "bytes": 17679912,
+      "sha256": "de0d4cb2044864cdf90abf2da759105f97a627416d017cafcdca756c9c7e4ab7"
+    },
+    {
+      "path": "target/debug/deps/client-382bdf0990363b63",
+      "bytes": 14032616,
+      "sha256": "c4a865461a8fbdacdb0d2a60668834fd71989bd50766b13a5506b255dc6e3529"
+    }
+  ]
+}

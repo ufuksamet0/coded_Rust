@@ -1,0 +1,26 @@
+{
+  "phase": "before",
+  "binary_sha256": "ed548eb3bbb3691fc189dc6bc0c5c8b39fe0557fa6e7662578743c8c7b4f476a",
+  "runs": [
+    {
+      "run": 1,
+      "maximum_resident_set_size_raw": 101531648,
+      "log": "context-memory-before-1.log"
+    },
+    {
+      "run": 2,
+      "maximum_resident_set_size_raw": 101548032,
+      "log": "context-memory-before-2.log"
+    },
+    {
+      "run": 3,
+      "maximum_resident_set_size_raw": 101515264,
+      "log": "context-memory-before-3.log"
+    }
+  ],
+  "median_maximum_resident_set_size_raw": 101531648,
+  "tool": "/usr/bin/time -l on current macOS host",
+  "profile": "same workspace test profile: opt-level=1, debug=0; fresh process per sample",
+  "workload": "60 user messages of 512 KiB each, one Agent construction and prepare_messages(system), context window 128000; last two oversized messages intentionally retained like source",
+  "scope": "Synthetic isolated core workload only; not original-vs-Rust application performance or release/UI profiling."
+}

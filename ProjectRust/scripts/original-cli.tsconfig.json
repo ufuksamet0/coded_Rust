@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@coded/core": ["../../packages/core/src/index.ts"],
+      "@coded/core/*": ["../../packages/core/src/*"]
+    },
+    "jsx": "react-jsx"
+  }
+}

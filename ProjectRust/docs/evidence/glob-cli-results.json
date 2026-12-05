@@ -1,0 +1,1218 @@
+{
+  "result": "PASS",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "cases": 112,
+  "provider_requests": 224,
+  "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+  "fixture_sha256": "a010824b9cba811ef756b3b21fac654b6e582e52ed12e64ad0f54df46aadcee0",
+  "observations": [
+    {
+      "input": {
+        "pattern": "**/*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 242
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 33
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 237
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/**"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 242
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "./**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 237
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/*.{txt,rs}"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 239
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{a,b}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1..3}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..2}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file[1-2].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file[!1].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file[^1].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "@(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "+(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "?(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 24
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/!(b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 237
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!**/*.rs"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!!*.txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": ".hidden.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": ".*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/.secret.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": ".config/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/.config/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{src,.config}/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/.*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/.*/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "folder.lock/**/*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/*.lock"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "node_modules/**/*"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/package-lock.json"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "literal[.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "unclosed["
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "empty{}"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "brace{literal}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "star\\*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "question\\?.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "missing/**/*"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/../*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "bulk/**/*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 205
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "bulk/item*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 205
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "bulk/item{000..204}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 205
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{01..03}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{03..01}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{-02..01}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{3..1..-2}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{a..c..2}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{a..c}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{c..a}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{a,{b,c}}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "@(a|b|c).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "+(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "?(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!(*.test).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "x!(a|b)y.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/@(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/!(a|b).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 231
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "{src,bulk}/**/*.{txt,rs}"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 208
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "?.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "??.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[\u03bb].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[\ud83d\ude00].txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[[:alpha:]].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "linked*"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "linked-dir/**/*"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "linked-dir/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "node_modules/a.txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/./*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src//*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "././*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": "Normalize repeated leading ./ components; source fast-glob task/matcher mismatch otherwise loses existing files."
+    },
+    {
+      "input": {
+        "pattern": "src/deep/../*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/**/../*.txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": ""
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": true,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "linked.txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "\u03bb*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "\ud83d\ude00*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "????.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[\udb80\udc00].txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "\udb80\udc00.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[a-c].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "[!a-c].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/**/*.???"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/**/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/*/a.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/{a,b}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 4
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1,2,3}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1..1}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..0}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..9}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file{a..3}.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file\\{1..3\\}.txt"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "file[{1..3}].txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "@(a|@(b|c)).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!(@(a|b)).txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 24
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src/"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src"
+      },
+      "result": "PASS",
+      "metadata": {},
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "!(src)/**/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 208
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*/a.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 2
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "src///*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "**/*",
+        "path": "src"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 3
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "*.txt",
+        "path": "src"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "./*.txt",
+        "path": "src"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "../*.txt",
+        "path": "src"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "<WORKSPACE>/src/*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 1
+      },
+      "isError": false,
+      "intentional_fix": null
+    },
+    {
+      "input": {
+        "pattern": "<WORKSPACE>/src/../*.txt"
+      },
+      "result": "PASS",
+      "metadata": {
+        "count": 29
+      },
+      "isError": false,
+      "intentional_fix": null
+    }
+  ],
+  "scope": "actual production CLI, NDJSON, shared Agent, loopback OpenAI SSE, real glob registry and feedback; isolated home/workspace",
+  "not_covered": [
+    "authenticated remote providers",
+    "native UI",
+    "other-platform execution"
+  ]
+}

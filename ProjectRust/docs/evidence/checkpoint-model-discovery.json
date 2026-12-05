@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "rust_tests": {
+    "core": 47,
+    "cli": 11,
+    "passed": 58,
+    "failed": 0
+  },
+  "new_discovery_tests": 8,
+  "original_executed_mapping_oracle": 4,
+  "full_workspace_check_all_targets_capture": "PASS",
+  "full_workspace_clippy_all_targets_capture_deny_warnings": "PASS",
+  "native_capture_build": "PASS",
+  "tui_live_picker_http_fixture": "PASS",
+  "desktop_picker_http_fixture": "PASS",
+  "public_openrouter_models_without_credentials": 473,
+  "paid_chat_api_calls": 0,
+  "native_ui_gate": "IN_PROGRESS",
+  "goal_complete": false
+}

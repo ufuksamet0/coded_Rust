@@ -1,0 +1,130 @@
+{
+  "reason": "recover disk for current build/checks; closed obsolete development fixtures only",
+  "records": [
+    {
+      "archive": "test-data/archived-fixture-binaries/2741d5390250a393ce44d188c0c99b32bcbd07bc0443b527a170f8b087624592.gz",
+      "sha256": "2741d5390250a393ce44d188c0c99b32bcbd07bc0443b527a170f8b087624592",
+      "bytes": 25049552,
+      "mode": 493,
+      "mtime_ns": 1796401168535131104,
+      "paths": [
+        "test-data/Coded Rust.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/a06bc3bc584e6f95a727512861d33c02e4be9f5fdc0b1e1633fa66b32dba56c9.gz",
+      "sha256": "a06bc3bc584e6f95a727512861d33c02e4be9f5fdc0b1e1633fa66b32dba56c9",
+      "bytes": 18553600,
+      "mode": 493,
+      "mtime_ns": 1796406896152191673,
+      "paths": [
+        "test-data/Coded Rust x64.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/cbedf1f4ec36d6de047d575fe15c66171365a33fabbc9220ecea1863e4ab3de3.gz",
+      "sha256": "cbedf1f4ec36d6de047d575fe15c66171365a33fabbc9220ecea1863e4ab3de3",
+      "bytes": 18553648,
+      "mode": 493,
+      "mtime_ns": 1796408030816357508,
+      "paths": [
+        "test-data/Coded Welcome Settings.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/d925c73b13df4b58120937a95ab2083c8307520c87d56e255190aa55ba5bcb14.gz",
+      "sha256": "d925c73b13df4b58120937a95ab2083c8307520c87d56e255190aa55ba5bcb14",
+      "bytes": 24981008,
+      "mode": 493,
+      "mtime_ns": 1796409182770928658,
+      "paths": [
+        "test-data/Coded Welcome ARM64.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/40cb77156a548f51676c40cea308b74267d58670c8ae58c431ee3b5e8a1bf84f.gz",
+      "sha256": "40cb77156a548f51676c40cea308b74267d58670c8ae58c431ee3b5e8a1bf84f",
+      "bytes": 14456808,
+      "mode": 493,
+      "mtime_ns": 1796403280990161108,
+      "paths": [
+        "test-data/latest-dev/coded"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/148849e1a1864997e705f6b12f8ead44a03f6e01f1b2b50404a1a9b54ad20b0a.gz",
+      "sha256": "148849e1a1864997e705f6b12f8ead44a03f6e01f1b2b50404a1a9b54ad20b0a",
+      "bytes": 10591832,
+      "mode": 493,
+      "mtime_ns": 1796407908869115756,
+      "paths": [
+        "test-data/latest-dev/coded-welcome-settings-x64"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/a552b37ee7b3b49c9ba383d04963836c00654bcba2ebcc8dec806a9d7a3da3a8.gz",
+      "sha256": "a552b37ee7b3b49c9ba383d04963836c00654bcba2ebcc8dec806a9d7a3da3a8",
+      "bytes": 18409516,
+      "mode": 493,
+      "mtime_ns": 1796408009570043503,
+      "paths": [
+        "test-data/latest-dev/coded-desktop-welcome-settings-x64"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/cb6b85d59fe31c66d040a2e30311cd78a50d958ee8cf4317ad496102f2f76130.gz",
+      "sha256": "cb6b85d59fe31c66d040a2e30311cd78a50d958ee8cf4317ad496102f2f76130",
+      "bytes": 25921216,
+      "mode": 493,
+      "mtime_ns": 1796425240016828181,
+      "paths": [
+        "test-data/Coded Fresh Gate 21432365.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/22c60ce2ed4e7e83507d84d56d83eb8ad5ed35e9b17f875fbd142f15af089f62.gz",
+      "sha256": "22c60ce2ed4e7e83507d84d56d83eb8ad5ed35e9b17f875fbd142f15af089f62",
+      "bytes": 25012096,
+      "mode": 493,
+      "mtime_ns": 1796426618413477434,
+      "paths": [
+        "test-data/Coded Keyboard Gate abca230f.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/13b35bfa30eecc2c1d41e1b2569b59b2e1e002778f3b8c2824493ec36fa87fb0.gz",
+      "sha256": "13b35bfa30eecc2c1d41e1b2569b59b2e1e002778f3b8c2824493ec36fa87fb0",
+      "bytes": 25008880,
+      "mode": 493,
+      "mtime_ns": 1796427186378011887,
+      "paths": [
+        "test-data/Coded Keyboard Gate 9f959764.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/9ca1b76cfac347120d55ecb38d3999db64d3032ffedd500b03d4dc53742150bc.gz",
+      "sha256": "9ca1b76cfac347120d55ecb38d3999db64d3032ffedd500b03d4dc53742150bc",
+      "bytes": 24980336,
+      "mode": 493,
+      "mtime_ns": 1796412386498617176,
+      "paths": [
+        "test-data/Coded AX Trace.app/Contents/MacOS/coded-desktop"
+      ]
+    },
+    {
+      "archive": "test-data/archived-fixture-binaries/a5e73e5474c3a2a9030335b6c9ae0e436d54c73444419a593398d1f44e76221c.gz",
+      "sha256": "a5e73e5474c3a2a9030335b6c9ae0e436d54c73444419a593398d1f44e76221c",
+      "bytes": 25169680,
+      "mode": 493,
+      "mtime_ns": 1796403608974062541,
+      "paths": [
+        "test-data/latest-dev/coded-desktop",
+        "test-data/Coded Models.app/Contents/MacOS/coded-desktop"
+      ]
+    }
+  ],
+  "original_bytes": 256688172,
+  "compressed_bytes": 89543167,
+  "roundtrip_verified": true,
+  "preserved": "current AX test bundle and release baselines; externally shared hardlink groups skipped"
+}

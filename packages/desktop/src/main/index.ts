@@ -2,7 +2,7 @@ import { app, BrowserWindow, ipcMain, shell, dialog } from 'electron';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createAgent, type AgentHandle, type CreateAgentOptions } from '@coded/core/desktop/desktop-agent.js';
-import { loadConfig } from '@coded/core';
+import { loadConfig, listModelsAsync } from '@coded/core';
 import { SessionStore } from '@coded/core/agent/session.js';
 import { configDir, normalizeWorkspace, resolveInside } from '@coded/core/utils/paths.js';
 import { saveProviderConfig, saveThemeConfig } from './config-store.js';
@@ -120,6 +120,15 @@ ipcMain.handle('app:get-config-dir', () => configDir());
 ipcMain.handle('app:load-config', async (_event, workspace: string) => {
   try {
     return loadConfig({ workspace: normalizeWorkspace(workspace) });
+  } catch (error) {
+    throw new Error(error instanceof Error ? error.message : String(error));
+  }
+});
+
+ipcMain.handle('app:list-models', async (_event, workspace: string) => {
+  try {
+    const config = loadConfig({ workspace: normalizeWorkspace(workspace) });
+    return listModelsAsync(config.providers, { connectedOnly: true, fetchOpenRouter: true });
   } catch (error) {
     throw new Error(error instanceof Error ? error.message : String(error));
   }

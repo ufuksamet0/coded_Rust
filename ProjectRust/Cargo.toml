@@ -1,0 +1,53 @@
+[workspace]
+members = ["crates/coded-core", "crates/coded-cli", "crates/coded-desktop"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+indexmap = { version = "2.14.2", features = ["serde"] }
+thiserror = "2.0.21"
+chrono = { version = "0.4.45", default-features = false, features = ["clock", "std"] }
+tempfile = "3.27.0"
+getrandom = "0.4"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "fs", "io-util", "io-std", "net", "process", "signal", "sync", "time"] }
+tokio-util = { version = "0.7.20", features = ["rt"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "json", "stream", "http2", "system-proxy"] }
+futures-util = "0.3.34"
+async-stream = "0.3.6"
+walkdir = "2.5.1"
+regress = { version = "0.12.0", features = ["prohibit-unsafe"] }
+nix = { version = "0.32.0", features = ["signal", "process"] }
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "accesskit", "clipboard", "default_fonts", "links", "system_fonts", "wayland", "x11", "__screenshot"] }
+rfd = "0.18.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+# Keep the large native/UI dependency graph practical on constrained developer disks.
+[profile.dev]
+debug = 0
+incremental = false
+opt-level = 1
+strip = "none"
+
+[profile.test]
+debug = 0
+incremental = false
+opt-level = 1
+strip = "none"

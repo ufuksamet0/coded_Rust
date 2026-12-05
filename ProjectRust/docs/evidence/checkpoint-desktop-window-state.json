@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_workspace_tests": {
+    "passed": 64,
+    "log": "window-state-default-tests-final.log"
+  },
+  "all_features_tests": {
+    "passed": 65,
+    "log": "window-state-all-features-tests.log"
+  },
+  "check": {
+    "result": "PASS",
+    "log": "window-state-check.log",
+    "scope": "host all Cargo targets/all features"
+  },
+  "clippy": {
+    "result": "PASS",
+    "log": "window-state-clippy-final.log",
+    "warnings": "denied"
+  },
+  "fmt": "PASS",
+  "default_workspace_build": {
+    "result": "PASS",
+    "log": "window-state-current-build.log"
+  },
+  "source_sha256": {
+    "crates/coded-desktop/src/app.rs": "c2213eeb8742971beffa7a6122b8d14a4d4d38814915b1c15f9f41ffa03cb820",
+    "crates/coded-desktop/src/prefs.rs": "58ec9dde74b5d20ecc814dd659f41b2a6084a5dc0feb09a5d87d91e5a7b755b6",
+    "crates/coded-desktop/src/capture.rs": "8ce4a2f96c476797e006cdb19d7ff8d7f65d90f66b0bd51c7403f6c58a7e72c8",
+    "crates/coded-desktop/Cargo.toml": "17b151f510c588612dae8e0c9cad865b7ff79cfa28b733a215cc98cba3240022",
+    "Cargo.lock": "965a323e2da58ecb3ca574d77cd5ce63c2dff3af03db8ce4484af92056c09a22"
+  },
+  "binaries": {
+    "target/debug/coded": "fc7d62c8888c240472b708c3a715dce63140fdaa280dac2bc41cf5c97ec7273b",
+    "target/debug/coded-desktop": "089537c63fecedc780c92a7b0bdf4f134b0f859b0f6a923a48046559347597d4",
+    "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded AX Trace.app/Contents/MacOS/coded-desktop": "9ca1b76cfac347120d55ecb38d3999db64d3032ffedd500b03d4dc53742150bc"
+  },
+  "modal_accessibility": {
+    "earlier_capture_native": "PASS_SCOPED: first open displayed provider controls; keyboard tab switching and focus wrap observed",
+    "before": "native-modal-tree-before.json",
+    "after": "native-modal-tree-after.json",
+    "current_headless": "PASS: settings/permission descendants, labels, finite bounds, modal marker, resolved child references",
+    "current_default_native": "NOT_VERIFIED: startup stalled opening isolated preferences before window creation",
+    "trace_privacy": "PASS: no input values, outside-home paths refused, Unix 0600; optional capture feature only"
+  },
+  "window_state": {
+    "implemented": "last viewport observed each frame; on_exit saves on Quit and Close; persisted width/height retain original outer-bound semantics; startup subtracts measured chrome",
+    "tests": "PASS: on_exit without Close saves, preserves unknown fields/0600; four synthetic outer-bound roundtrips stable; minimized/unknown geometry preserved",
+    "native": "BLOCKED_AT_STARTUP; no resize/restart claim",
+    "fixture": "window-state-native-fixture.json",
+    "sample": "window-state-native-startup-sample.txt",
+    "sample_finding": "main thread blocked in PreferenceStore::load -> std::fs::read -> open before eframe initialization; underlying reason unconfirmed",
+    "system_dialog_inspection": "UserNotificationCenter inspection was denied by computer-use safety controls; no permission/security changes attempted"
+  },
+  "cleanup": {
+    "stalled_own_process": "exact executable path absent after SIGTERM; verified with ps",
+    "removed": "only owned completed test/frontend/dependency build artifacts and check-only rmeta",
+    "first_clippy_attempt": "ENOSPC; preserved window-state-clippy.log",
+    "lint_retry": "one collapsible_if fixed; final checks passed"
+  },
+  "source_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "remaining": [
+    "current default native launch/modal/resize/restart",
+    "complete native/TUI parity",
+    "cross-process data and failure recovery",
+    "filesystem/regex/security and comparable performance",
+    "platform/installers/license gates"
+  ]
+}

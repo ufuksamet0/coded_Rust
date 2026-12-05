@@ -1,0 +1,8097 @@
+{
+  "tokens": [
+    {
+      "input": 0,
+      "output": "0"
+    },
+    {
+      "input": 1,
+      "output": "1"
+    },
+    {
+      "input": 999,
+      "output": "999"
+    },
+    {
+      "input": 1000,
+      "output": "1.0k"
+    },
+    {
+      "input": 1050,
+      "output": "1.1k"
+    },
+    {
+      "input": 1100,
+      "output": "1.1k"
+    },
+    {
+      "input": 1150,
+      "output": "1.1k"
+    },
+    {
+      "input": 1200,
+      "output": "1.2k"
+    },
+    {
+      "input": 1250,
+      "output": "1.3k"
+    },
+    {
+      "input": 1300,
+      "output": "1.3k"
+    },
+    {
+      "input": 1350,
+      "output": "1.4k"
+    },
+    {
+      "input": 1400,
+      "output": "1.4k"
+    },
+    {
+      "input": 1450,
+      "output": "1.4k"
+    },
+    {
+      "input": 1500,
+      "output": "1.5k"
+    },
+    {
+      "input": 1550,
+      "output": "1.6k"
+    },
+    {
+      "input": 1600,
+      "output": "1.6k"
+    },
+    {
+      "input": 1650,
+      "output": "1.6k"
+    },
+    {
+      "input": 1700,
+      "output": "1.7k"
+    },
+    {
+      "input": 1750,
+      "output": "1.8k"
+    },
+    {
+      "input": 1800,
+      "output": "1.8k"
+    },
+    {
+      "input": 1850,
+      "output": "1.9k"
+    },
+    {
+      "input": 1900,
+      "output": "1.9k"
+    },
+    {
+      "input": 1950,
+      "output": "1.9k"
+    },
+    {
+      "input": 2000,
+      "output": "2.0k"
+    },
+    {
+      "input": 2050,
+      "output": "2.0k"
+    },
+    {
+      "input": 2100,
+      "output": "2.1k"
+    },
+    {
+      "input": 2150,
+      "output": "2.1k"
+    },
+    {
+      "input": 2200,
+      "output": "2.2k"
+    },
+    {
+      "input": 2250,
+      "output": "2.3k"
+    },
+    {
+      "input": 2300,
+      "output": "2.3k"
+    },
+    {
+      "input": 2350,
+      "output": "2.4k"
+    },
+    {
+      "input": 2400,
+      "output": "2.4k"
+    },
+    {
+      "input": 2450,
+      "output": "2.5k"
+    },
+    {
+      "input": 2500,
+      "output": "2.5k"
+    },
+    {
+      "input": 2550,
+      "output": "2.5k"
+    },
+    {
+      "input": 2600,
+      "output": "2.6k"
+    },
+    {
+      "input": 2650,
+      "output": "2.6k"
+    },
+    {
+      "input": 2700,
+      "output": "2.7k"
+    },
+    {
+      "input": 2750,
+      "output": "2.8k"
+    },
+    {
+      "input": 2800,
+      "output": "2.8k"
+    },
+    {
+      "input": 2850,
+      "output": "2.9k"
+    },
+    {
+      "input": 2900,
+      "output": "2.9k"
+    },
+    {
+      "input": 2950,
+      "output": "3.0k"
+    },
+    {
+      "input": 3000,
+      "output": "3.0k"
+    },
+    {
+      "input": 3050,
+      "output": "3.0k"
+    },
+    {
+      "input": 3100,
+      "output": "3.1k"
+    },
+    {
+      "input": 3150,
+      "output": "3.1k"
+    },
+    {
+      "input": 3200,
+      "output": "3.2k"
+    },
+    {
+      "input": 3250,
+      "output": "3.3k"
+    },
+    {
+      "input": 3300,
+      "output": "3.3k"
+    },
+    {
+      "input": 3350,
+      "output": "3.4k"
+    },
+    {
+      "input": 3400,
+      "output": "3.4k"
+    },
+    {
+      "input": 3450,
+      "output": "3.5k"
+    },
+    {
+      "input": 3500,
+      "output": "3.5k"
+    },
+    {
+      "input": 3550,
+      "output": "3.5k"
+    },
+    {
+      "input": 3600,
+      "output": "3.6k"
+    },
+    {
+      "input": 3650,
+      "output": "3.6k"
+    },
+    {
+      "input": 3700,
+      "output": "3.7k"
+    },
+    {
+      "input": 3750,
+      "output": "3.8k"
+    },
+    {
+      "input": 3800,
+      "output": "3.8k"
+    },
+    {
+      "input": 3850,
+      "output": "3.9k"
+    },
+    {
+      "input": 3900,
+      "output": "3.9k"
+    },
+    {
+      "input": 3950,
+      "output": "4.0k"
+    },
+    {
+      "input": 4000,
+      "output": "4.0k"
+    },
+    {
+      "input": 4050,
+      "output": "4.0k"
+    },
+    {
+      "input": 4100,
+      "output": "4.1k"
+    },
+    {
+      "input": 4150,
+      "output": "4.2k"
+    },
+    {
+      "input": 4200,
+      "output": "4.2k"
+    },
+    {
+      "input": 4250,
+      "output": "4.3k"
+    },
+    {
+      "input": 4300,
+      "output": "4.3k"
+    },
+    {
+      "input": 4350,
+      "output": "4.3k"
+    },
+    {
+      "input": 4400,
+      "output": "4.4k"
+    },
+    {
+      "input": 4450,
+      "output": "4.5k"
+    },
+    {
+      "input": 4500,
+      "output": "4.5k"
+    },
+    {
+      "input": 4550,
+      "output": "4.5k"
+    },
+    {
+      "input": 4600,
+      "output": "4.6k"
+    },
+    {
+      "input": 4650,
+      "output": "4.7k"
+    },
+    {
+      "input": 4700,
+      "output": "4.7k"
+    },
+    {
+      "input": 4750,
+      "output": "4.8k"
+    },
+    {
+      "input": 4800,
+      "output": "4.8k"
+    },
+    {
+      "input": 4850,
+      "output": "4.8k"
+    },
+    {
+      "input": 4900,
+      "output": "4.9k"
+    },
+    {
+      "input": 4950,
+      "output": "5.0k"
+    },
+    {
+      "input": 5000,
+      "output": "5.0k"
+    },
+    {
+      "input": 5050,
+      "output": "5.0k"
+    },
+    {
+      "input": 5100,
+      "output": "5.1k"
+    },
+    {
+      "input": 5150,
+      "output": "5.2k"
+    },
+    {
+      "input": 5200,
+      "output": "5.2k"
+    },
+    {
+      "input": 5250,
+      "output": "5.3k"
+    },
+    {
+      "input": 5300,
+      "output": "5.3k"
+    },
+    {
+      "input": 5350,
+      "output": "5.3k"
+    },
+    {
+      "input": 5400,
+      "output": "5.4k"
+    },
+    {
+      "input": 5450,
+      "output": "5.5k"
+    },
+    {
+      "input": 5500,
+      "output": "5.5k"
+    },
+    {
+      "input": 5550,
+      "output": "5.5k"
+    },
+    {
+      "input": 5600,
+      "output": "5.6k"
+    },
+    {
+      "input": 5650,
+      "output": "5.7k"
+    },
+    {
+      "input": 5700,
+      "output": "5.7k"
+    },
+    {
+      "input": 5750,
+      "output": "5.8k"
+    },
+    {
+      "input": 5800,
+      "output": "5.8k"
+    },
+    {
+      "input": 5850,
+      "output": "5.8k"
+    },
+    {
+      "input": 5900,
+      "output": "5.9k"
+    },
+    {
+      "input": 5950,
+      "output": "6.0k"
+    },
+    {
+      "input": 6000,
+      "output": "6.0k"
+    },
+    {
+      "input": 6050,
+      "output": "6.0k"
+    },
+    {
+      "input": 6100,
+      "output": "6.1k"
+    },
+    {
+      "input": 6150,
+      "output": "6.2k"
+    },
+    {
+      "input": 6200,
+      "output": "6.2k"
+    },
+    {
+      "input": 6250,
+      "output": "6.3k"
+    },
+    {
+      "input": 6300,
+      "output": "6.3k"
+    },
+    {
+      "input": 6350,
+      "output": "6.3k"
+    },
+    {
+      "input": 6400,
+      "output": "6.4k"
+    },
+    {
+      "input": 6450,
+      "output": "6.5k"
+    },
+    {
+      "input": 6500,
+      "output": "6.5k"
+    },
+    {
+      "input": 6550,
+      "output": "6.5k"
+    },
+    {
+      "input": 6600,
+      "output": "6.6k"
+    },
+    {
+      "input": 6650,
+      "output": "6.7k"
+    },
+    {
+      "input": 6700,
+      "output": "6.7k"
+    },
+    {
+      "input": 6750,
+      "output": "6.8k"
+    },
+    {
+      "input": 6800,
+      "output": "6.8k"
+    },
+    {
+      "input": 6850,
+      "output": "6.8k"
+    },
+    {
+      "input": 6900,
+      "output": "6.9k"
+    },
+    {
+      "input": 6950,
+      "output": "7.0k"
+    },
+    {
+      "input": 7000,
+      "output": "7.0k"
+    },
+    {
+      "input": 7050,
+      "output": "7.0k"
+    },
+    {
+      "input": 7100,
+      "output": "7.1k"
+    },
+    {
+      "input": 7150,
+      "output": "7.2k"
+    },
+    {
+      "input": 7200,
+      "output": "7.2k"
+    },
+    {
+      "input": 7250,
+      "output": "7.3k"
+    },
+    {
+      "input": 7300,
+      "output": "7.3k"
+    },
+    {
+      "input": 7350,
+      "output": "7.3k"
+    },
+    {
+      "input": 7400,
+      "output": "7.4k"
+    },
+    {
+      "input": 7450,
+      "output": "7.5k"
+    },
+    {
+      "input": 7500,
+      "output": "7.5k"
+    },
+    {
+      "input": 7550,
+      "output": "7.5k"
+    },
+    {
+      "input": 7600,
+      "output": "7.6k"
+    },
+    {
+      "input": 7650,
+      "output": "7.7k"
+    },
+    {
+      "input": 7700,
+      "output": "7.7k"
+    },
+    {
+      "input": 7750,
+      "output": "7.8k"
+    },
+    {
+      "input": 7800,
+      "output": "7.8k"
+    },
+    {
+      "input": 7850,
+      "output": "7.8k"
+    },
+    {
+      "input": 7900,
+      "output": "7.9k"
+    },
+    {
+      "input": 7950,
+      "output": "8.0k"
+    },
+    {
+      "input": 8000,
+      "output": "8.0k"
+    },
+    {
+      "input": 8050,
+      "output": "8.1k"
+    },
+    {
+      "input": 8100,
+      "output": "8.1k"
+    },
+    {
+      "input": 8150,
+      "output": "8.2k"
+    },
+    {
+      "input": 8200,
+      "output": "8.2k"
+    },
+    {
+      "input": 8250,
+      "output": "8.3k"
+    },
+    {
+      "input": 8300,
+      "output": "8.3k"
+    },
+    {
+      "input": 8350,
+      "output": "8.3k"
+    },
+    {
+      "input": 8400,
+      "output": "8.4k"
+    },
+    {
+      "input": 8450,
+      "output": "8.4k"
+    },
+    {
+      "input": 8500,
+      "output": "8.5k"
+    },
+    {
+      "input": 8550,
+      "output": "8.6k"
+    },
+    {
+      "input": 8600,
+      "output": "8.6k"
+    },
+    {
+      "input": 8650,
+      "output": "8.7k"
+    },
+    {
+      "input": 8700,
+      "output": "8.7k"
+    },
+    {
+      "input": 8750,
+      "output": "8.8k"
+    },
+    {
+      "input": 8800,
+      "output": "8.8k"
+    },
+    {
+      "input": 8850,
+      "output": "8.8k"
+    },
+    {
+      "input": 8900,
+      "output": "8.9k"
+    },
+    {
+      "input": 8950,
+      "output": "8.9k"
+    },
+    {
+      "input": 9000,
+      "output": "9.0k"
+    },
+    {
+      "input": 9050,
+      "output": "9.1k"
+    },
+    {
+      "input": 9100,
+      "output": "9.1k"
+    },
+    {
+      "input": 9150,
+      "output": "9.2k"
+    },
+    {
+      "input": 9200,
+      "output": "9.2k"
+    },
+    {
+      "input": 9250,
+      "output": "9.3k"
+    },
+    {
+      "input": 9300,
+      "output": "9.3k"
+    },
+    {
+      "input": 9350,
+      "output": "9.3k"
+    },
+    {
+      "input": 9400,
+      "output": "9.4k"
+    },
+    {
+      "input": 9450,
+      "output": "9.4k"
+    },
+    {
+      "input": 9500,
+      "output": "9.5k"
+    },
+    {
+      "input": 9550,
+      "output": "9.6k"
+    },
+    {
+      "input": 9600,
+      "output": "9.6k"
+    },
+    {
+      "input": 9650,
+      "output": "9.7k"
+    },
+    {
+      "input": 9700,
+      "output": "9.7k"
+    },
+    {
+      "input": 9750,
+      "output": "9.8k"
+    },
+    {
+      "input": 9800,
+      "output": "9.8k"
+    },
+    {
+      "input": 9850,
+      "output": "9.8k"
+    },
+    {
+      "input": 9900,
+      "output": "9.9k"
+    },
+    {
+      "input": 9950,
+      "output": "9.9k"
+    },
+    {
+      "input": 9999,
+      "output": "10.0k"
+    },
+    {
+      "input": 10000,
+      "output": "10k"
+    },
+    {
+      "input": 10050,
+      "output": "10k"
+    },
+    {
+      "input": 10100,
+      "output": "10k"
+    },
+    {
+      "input": 10150,
+      "output": "10k"
+    },
+    {
+      "input": 10200,
+      "output": "10k"
+    },
+    {
+      "input": 10250,
+      "output": "10k"
+    },
+    {
+      "input": 10300,
+      "output": "10k"
+    },
+    {
+      "input": 10350,
+      "output": "10k"
+    },
+    {
+      "input": 10400,
+      "output": "10k"
+    },
+    {
+      "input": 10450,
+      "output": "10k"
+    },
+    {
+      "input": 10500,
+      "output": "11k"
+    },
+    {
+      "input": 10550,
+      "output": "11k"
+    },
+    {
+      "input": 10600,
+      "output": "11k"
+    },
+    {
+      "input": 10650,
+      "output": "11k"
+    },
+    {
+      "input": 10700,
+      "output": "11k"
+    },
+    {
+      "input": 10750,
+      "output": "11k"
+    },
+    {
+      "input": 10800,
+      "output": "11k"
+    },
+    {
+      "input": 10850,
+      "output": "11k"
+    },
+    {
+      "input": 10900,
+      "output": "11k"
+    },
+    {
+      "input": 10950,
+      "output": "11k"
+    },
+    {
+      "input": 11000,
+      "output": "11k"
+    },
+    {
+      "input": 11050,
+      "output": "11k"
+    },
+    {
+      "input": 11100,
+      "output": "11k"
+    },
+    {
+      "input": 11150,
+      "output": "11k"
+    },
+    {
+      "input": 11200,
+      "output": "11k"
+    },
+    {
+      "input": 11250,
+      "output": "11k"
+    },
+    {
+      "input": 11300,
+      "output": "11k"
+    },
+    {
+      "input": 11350,
+      "output": "11k"
+    },
+    {
+      "input": 11400,
+      "output": "11k"
+    },
+    {
+      "input": 11450,
+      "output": "11k"
+    },
+    {
+      "input": 11500,
+      "output": "12k"
+    },
+    {
+      "input": 11550,
+      "output": "12k"
+    },
+    {
+      "input": 11600,
+      "output": "12k"
+    },
+    {
+      "input": 11650,
+      "output": "12k"
+    },
+    {
+      "input": 11700,
+      "output": "12k"
+    },
+    {
+      "input": 11750,
+      "output": "12k"
+    },
+    {
+      "input": 11800,
+      "output": "12k"
+    },
+    {
+      "input": 11850,
+      "output": "12k"
+    },
+    {
+      "input": 11900,
+      "output": "12k"
+    },
+    {
+      "input": 11950,
+      "output": "12k"
+    },
+    {
+      "input": 12000,
+      "output": "12k"
+    },
+    {
+      "input": 12050,
+      "output": "12k"
+    },
+    {
+      "input": 12100,
+      "output": "12k"
+    },
+    {
+      "input": 12150,
+      "output": "12k"
+    },
+    {
+      "input": 12200,
+      "output": "12k"
+    },
+    {
+      "input": 12250,
+      "output": "12k"
+    },
+    {
+      "input": 12300,
+      "output": "12k"
+    },
+    {
+      "input": 12350,
+      "output": "12k"
+    },
+    {
+      "input": 12400,
+      "output": "12k"
+    },
+    {
+      "input": 12450,
+      "output": "12k"
+    },
+    {
+      "input": 12500,
+      "output": "13k"
+    },
+    {
+      "input": 12550,
+      "output": "13k"
+    },
+    {
+      "input": 12600,
+      "output": "13k"
+    },
+    {
+      "input": 12650,
+      "output": "13k"
+    },
+    {
+      "input": 12700,
+      "output": "13k"
+    },
+    {
+      "input": 12750,
+      "output": "13k"
+    },
+    {
+      "input": 12800,
+      "output": "13k"
+    },
+    {
+      "input": 12850,
+      "output": "13k"
+    },
+    {
+      "input": 12900,
+      "output": "13k"
+    },
+    {
+      "input": 12950,
+      "output": "13k"
+    },
+    {
+      "input": 13000,
+      "output": "13k"
+    },
+    {
+      "input": 13050,
+      "output": "13k"
+    },
+    {
+      "input": 13100,
+      "output": "13k"
+    },
+    {
+      "input": 13150,
+      "output": "13k"
+    },
+    {
+      "input": 13200,
+      "output": "13k"
+    },
+    {
+      "input": 13250,
+      "output": "13k"
+    },
+    {
+      "input": 13300,
+      "output": "13k"
+    },
+    {
+      "input": 13350,
+      "output": "13k"
+    },
+    {
+      "input": 13400,
+      "output": "13k"
+    },
+    {
+      "input": 13450,
+      "output": "13k"
+    },
+    {
+      "input": 13500,
+      "output": "14k"
+    },
+    {
+      "input": 13550,
+      "output": "14k"
+    },
+    {
+      "input": 13600,
+      "output": "14k"
+    },
+    {
+      "input": 13650,
+      "output": "14k"
+    },
+    {
+      "input": 13700,
+      "output": "14k"
+    },
+    {
+      "input": 13750,
+      "output": "14k"
+    },
+    {
+      "input": 13800,
+      "output": "14k"
+    },
+    {
+      "input": 13850,
+      "output": "14k"
+    },
+    {
+      "input": 13900,
+      "output": "14k"
+    },
+    {
+      "input": 13950,
+      "output": "14k"
+    },
+    {
+      "input": 14000,
+      "output": "14k"
+    },
+    {
+      "input": 14050,
+      "output": "14k"
+    },
+    {
+      "input": 14100,
+      "output": "14k"
+    },
+    {
+      "input": 14150,
+      "output": "14k"
+    },
+    {
+      "input": 14200,
+      "output": "14k"
+    },
+    {
+      "input": 14250,
+      "output": "14k"
+    },
+    {
+      "input": 14300,
+      "output": "14k"
+    },
+    {
+      "input": 14350,
+      "output": "14k"
+    },
+    {
+      "input": 14400,
+      "output": "14k"
+    },
+    {
+      "input": 14450,
+      "output": "14k"
+    },
+    {
+      "input": 14500,
+      "output": "15k"
+    },
+    {
+      "input": 14550,
+      "output": "15k"
+    },
+    {
+      "input": 14600,
+      "output": "15k"
+    },
+    {
+      "input": 14650,
+      "output": "15k"
+    },
+    {
+      "input": 14700,
+      "output": "15k"
+    },
+    {
+      "input": 14750,
+      "output": "15k"
+    },
+    {
+      "input": 14800,
+      "output": "15k"
+    },
+    {
+      "input": 14850,
+      "output": "15k"
+    },
+    {
+      "input": 14900,
+      "output": "15k"
+    },
+    {
+      "input": 14950,
+      "output": "15k"
+    },
+    {
+      "input": 15000,
+      "output": "15k"
+    },
+    {
+      "input": 15050,
+      "output": "15k"
+    },
+    {
+      "input": 15100,
+      "output": "15k"
+    },
+    {
+      "input": 15150,
+      "output": "15k"
+    },
+    {
+      "input": 15200,
+      "output": "15k"
+    },
+    {
+      "input": 15250,
+      "output": "15k"
+    },
+    {
+      "input": 15300,
+      "output": "15k"
+    },
+    {
+      "input": 15350,
+      "output": "15k"
+    },
+    {
+      "input": 15400,
+      "output": "15k"
+    },
+    {
+      "input": 15450,
+      "output": "15k"
+    },
+    {
+      "input": 15500,
+      "output": "16k"
+    },
+    {
+      "input": 15550,
+      "output": "16k"
+    },
+    {
+      "input": 15600,
+      "output": "16k"
+    },
+    {
+      "input": 15650,
+      "output": "16k"
+    },
+    {
+      "input": 15700,
+      "output": "16k"
+    },
+    {
+      "input": 15750,
+      "output": "16k"
+    },
+    {
+      "input": 15800,
+      "output": "16k"
+    },
+    {
+      "input": 15850,
+      "output": "16k"
+    },
+    {
+      "input": 15900,
+      "output": "16k"
+    },
+    {
+      "input": 15950,
+      "output": "16k"
+    },
+    {
+      "input": 16000,
+      "output": "16k"
+    },
+    {
+      "input": 16050,
+      "output": "16k"
+    },
+    {
+      "input": 16100,
+      "output": "16k"
+    },
+    {
+      "input": 16150,
+      "output": "16k"
+    },
+    {
+      "input": 16200,
+      "output": "16k"
+    },
+    {
+      "input": 16250,
+      "output": "16k"
+    },
+    {
+      "input": 16300,
+      "output": "16k"
+    },
+    {
+      "input": 16350,
+      "output": "16k"
+    },
+    {
+      "input": 16400,
+      "output": "16k"
+    },
+    {
+      "input": 16450,
+      "output": "16k"
+    },
+    {
+      "input": 16500,
+      "output": "17k"
+    },
+    {
+      "input": 16550,
+      "output": "17k"
+    },
+    {
+      "input": 16600,
+      "output": "17k"
+    },
+    {
+      "input": 16650,
+      "output": "17k"
+    },
+    {
+      "input": 16700,
+      "output": "17k"
+    },
+    {
+      "input": 16750,
+      "output": "17k"
+    },
+    {
+      "input": 16800,
+      "output": "17k"
+    },
+    {
+      "input": 16850,
+      "output": "17k"
+    },
+    {
+      "input": 16900,
+      "output": "17k"
+    },
+    {
+      "input": 16950,
+      "output": "17k"
+    },
+    {
+      "input": 17000,
+      "output": "17k"
+    },
+    {
+      "input": 17050,
+      "output": "17k"
+    },
+    {
+      "input": 17100,
+      "output": "17k"
+    },
+    {
+      "input": 17150,
+      "output": "17k"
+    },
+    {
+      "input": 17200,
+      "output": "17k"
+    },
+    {
+      "input": 17250,
+      "output": "17k"
+    },
+    {
+      "input": 17300,
+      "output": "17k"
+    },
+    {
+      "input": 17350,
+      "output": "17k"
+    },
+    {
+      "input": 17400,
+      "output": "17k"
+    },
+    {
+      "input": 17450,
+      "output": "17k"
+    },
+    {
+      "input": 17500,
+      "output": "18k"
+    },
+    {
+      "input": 17550,
+      "output": "18k"
+    },
+    {
+      "input": 17600,
+      "output": "18k"
+    },
+    {
+      "input": 17650,
+      "output": "18k"
+    },
+    {
+      "input": 17700,
+      "output": "18k"
+    },
+    {
+      "input": 17750,
+      "output": "18k"
+    },
+    {
+      "input": 17800,
+      "output": "18k"
+    },
+    {
+      "input": 17850,
+      "output": "18k"
+    },
+    {
+      "input": 17900,
+      "output": "18k"
+    },
+    {
+      "input": 17950,
+      "output": "18k"
+    },
+    {
+      "input": 18000,
+      "output": "18k"
+    },
+    {
+      "input": 18050,
+      "output": "18k"
+    },
+    {
+      "input": 18100,
+      "output": "18k"
+    },
+    {
+      "input": 18150,
+      "output": "18k"
+    },
+    {
+      "input": 18200,
+      "output": "18k"
+    },
+    {
+      "input": 18250,
+      "output": "18k"
+    },
+    {
+      "input": 18300,
+      "output": "18k"
+    },
+    {
+      "input": 18350,
+      "output": "18k"
+    },
+    {
+      "input": 18400,
+      "output": "18k"
+    },
+    {
+      "input": 18450,
+      "output": "18k"
+    },
+    {
+      "input": 18500,
+      "output": "19k"
+    },
+    {
+      "input": 18550,
+      "output": "19k"
+    },
+    {
+      "input": 18600,
+      "output": "19k"
+    },
+    {
+      "input": 18650,
+      "output": "19k"
+    },
+    {
+      "input": 18700,
+      "output": "19k"
+    },
+    {
+      "input": 18750,
+      "output": "19k"
+    },
+    {
+      "input": 18800,
+      "output": "19k"
+    },
+    {
+      "input": 18850,
+      "output": "19k"
+    },
+    {
+      "input": 18900,
+      "output": "19k"
+    },
+    {
+      "input": 18950,
+      "output": "19k"
+    },
+    {
+      "input": 19000,
+      "output": "19k"
+    },
+    {
+      "input": 19050,
+      "output": "19k"
+    },
+    {
+      "input": 19100,
+      "output": "19k"
+    },
+    {
+      "input": 19150,
+      "output": "19k"
+    },
+    {
+      "input": 19200,
+      "output": "19k"
+    },
+    {
+      "input": 19250,
+      "output": "19k"
+    },
+    {
+      "input": 19300,
+      "output": "19k"
+    },
+    {
+      "input": 19350,
+      "output": "19k"
+    },
+    {
+      "input": 19400,
+      "output": "19k"
+    },
+    {
+      "input": 19450,
+      "output": "19k"
+    },
+    {
+      "input": 19500,
+      "output": "20k"
+    },
+    {
+      "input": 19550,
+      "output": "20k"
+    },
+    {
+      "input": 19600,
+      "output": "20k"
+    },
+    {
+      "input": 19650,
+      "output": "20k"
+    },
+    {
+      "input": 19700,
+      "output": "20k"
+    },
+    {
+      "input": 19750,
+      "output": "20k"
+    },
+    {
+      "input": 19800,
+      "output": "20k"
+    },
+    {
+      "input": 19850,
+      "output": "20k"
+    },
+    {
+      "input": 19900,
+      "output": "20k"
+    },
+    {
+      "input": 19950,
+      "output": "20k"
+    },
+    {
+      "input": 20000,
+      "output": "20k"
+    },
+    {
+      "input": 999499,
+      "output": "999k"
+    },
+    {
+      "input": 999500,
+      "output": "1000k"
+    },
+    {
+      "input": 999999,
+      "output": "1000k"
+    },
+    {
+      "input": 1000000,
+      "output": "1.0M"
+    },
+    {
+      "input": 1050000,
+      "output": "1.1M"
+    },
+    {
+      "input": 1100000,
+      "output": "1.1M"
+    },
+    {
+      "input": 1150000,
+      "output": "1.1M"
+    },
+    {
+      "input": 1200000,
+      "output": "1.2M"
+    },
+    {
+      "input": 1250000,
+      "output": "1.3M"
+    },
+    {
+      "input": 1300000,
+      "output": "1.3M"
+    },
+    {
+      "input": 1350000,
+      "output": "1.4M"
+    },
+    {
+      "input": 1400000,
+      "output": "1.4M"
+    },
+    {
+      "input": 1450000,
+      "output": "1.4M"
+    },
+    {
+      "input": 1500000,
+      "output": "1.5M"
+    },
+    {
+      "input": 1550000,
+      "output": "1.6M"
+    },
+    {
+      "input": 1600000,
+      "output": "1.6M"
+    },
+    {
+      "input": 1650000,
+      "output": "1.6M"
+    },
+    {
+      "input": 1700000,
+      "output": "1.7M"
+    },
+    {
+      "input": 1750000,
+      "output": "1.8M"
+    },
+    {
+      "input": 1800000,
+      "output": "1.8M"
+    },
+    {
+      "input": 1850000,
+      "output": "1.9M"
+    },
+    {
+      "input": 1900000,
+      "output": "1.9M"
+    },
+    {
+      "input": 1950000,
+      "output": "1.9M"
+    },
+    {
+      "input": 2000000,
+      "output": "2.0M"
+    },
+    {
+      "input": 2050000,
+      "output": "2.0M"
+    },
+    {
+      "input": 2100000,
+      "output": "2.1M"
+    },
+    {
+      "input": 2150000,
+      "output": "2.1M"
+    },
+    {
+      "input": 2200000,
+      "output": "2.2M"
+    },
+    {
+      "input": 2250000,
+      "output": "2.3M"
+    },
+    {
+      "input": 2300000,
+      "output": "2.3M"
+    },
+    {
+      "input": 2350000,
+      "output": "2.4M"
+    },
+    {
+      "input": 2400000,
+      "output": "2.4M"
+    },
+    {
+      "input": 2450000,
+      "output": "2.5M"
+    },
+    {
+      "input": 2500000,
+      "output": "2.5M"
+    },
+    {
+      "input": 2550000,
+      "output": "2.5M"
+    },
+    {
+      "input": 2600000,
+      "output": "2.6M"
+    },
+    {
+      "input": 2650000,
+      "output": "2.6M"
+    },
+    {
+      "input": 2700000,
+      "output": "2.7M"
+    },
+    {
+      "input": 2750000,
+      "output": "2.8M"
+    },
+    {
+      "input": 2800000,
+      "output": "2.8M"
+    },
+    {
+      "input": 2850000,
+      "output": "2.9M"
+    },
+    {
+      "input": 2900000,
+      "output": "2.9M"
+    },
+    {
+      "input": 2950000,
+      "output": "3.0M"
+    },
+    {
+      "input": 3000000,
+      "output": "3.0M"
+    },
+    {
+      "input": 999999999,
+      "output": "1000.0M"
+    },
+    {
+      "input": 9007199254740991,
+      "output": "9007199254.7M"
+    }
+  ],
+  "costs": [
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.001425,
+      "outputBits": "3f5758e219652bd4"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.39,
+      "outputBits": "3fd8f5c28f5c28f6"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 165,
+      "outputBits": "4064a00000000000"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 5.276925,
+      "outputBits": "40151b923a29c77a"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.001425,
+      "outputBits": "3f5758e219652bd4"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.39,
+      "outputBits": "3fd8f5c28f5c28f6"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 165,
+      "outputBits": "4064a00000000000"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 5.276925,
+      "outputBits": "40151b923a29c77a"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.000285,
+      "outputBits": "3f32ad81adea8976"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.078,
+      "outputBits": "3fb3f7ced916872b"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 33,
+      "outputBits": "4040800000000000"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 1.055385,
+      "outputBits": "3ff0e2db61bb05fb"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.000285,
+      "outputBits": "3f32ad81adea8976"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.078,
+      "outputBits": "3fb3f7ced916872b"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 33,
+      "outputBits": "4040800000000000"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 1.055385,
+      "outputBits": "3ff0e2db61bb05fb"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00002375,
+      "outputBits": "3ef8e757928e0c9e"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.006500000000000001,
+      "outputBits": "3f7a9fbe76c8b43a"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 2.75,
+      "outputBits": "4006000000000000"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.08794875,
+      "outputBits": "3fb683cf2cf95d4f"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.000285,
+      "outputBits": "3f32ad81adea8976"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.078,
+      "outputBits": "3fb3f7ced916872b"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 33,
+      "outputBits": "4040800000000000"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 1.055385,
+      "outputBits": "3ff0e2db61bb05fb"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00017500000000000003,
+      "outputBits": "3f26f0068db8bac8"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.051250000000000004,
+      "outputBits": "3faa3d70a3d70a3e"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 21.25,
+      "outputBits": "4035400000000000"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.6943312500000001,
+      "outputBits": "3fe637f62b6ae7d6"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00016,
+      "outputBits": "3f24f8b588e368f1"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.042,
+      "outputBits": "3fa5810624dd2f1b"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 18,
+      "outputBits": "4032000000000000"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.56781,
+      "outputBits": "3fe22b7fe08aefb3"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.0002,
+      "outputBits": "3f2a36e2eb1c432d"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.052500000000000005,
+      "outputBits": "3faae147ae147ae2"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 22.5,
+      "outputBits": "4036800000000000"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.7097625000000001,
+      "outputBits": "3fe6b65fd8adaba0"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00008800000000000001,
+      "outputBits": "3f1711947cfa26a3"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.023100000000000002,
+      "outputBits": "3f97a786c226809e"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 9.9,
+      "outputBits": "4023cccccccccccd"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.31229550000000006,
+      "outputBits": "3fd3fca643cc07ac"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00008800000000000001,
+      "outputBits": "3f1711947cfa26a3"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.023100000000000002,
+      "outputBits": "3f97a786c226809e"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 9.9,
+      "outputBits": "4023cccccccccccd"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.31229550000000006,
+      "outputBits": "3fd3fca643cc07ac"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00008800000000000001,
+      "outputBits": "3f1711947cfa26a3"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.023100000000000002,
+      "outputBits": "3f97a786c226809e"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 9.9,
+      "outputBits": "4023cccccccccccd"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.31229550000000006,
+      "outputBits": "3fd3fca643cc07ac"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00017500000000000003,
+      "outputBits": "3f26f0068db8bac8"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.051250000000000004,
+      "outputBits": "3faa3d70a3d70a3e"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 21.25,
+      "outputBits": "4035400000000000"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.6943312500000001,
+      "outputBits": "3fe637f62b6ae7d6"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.0000435,
+      "outputBits": "3f06ce789e774eec"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.0128,
+      "outputBits": "3f8a36e2eb1c432d"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 5.3,
+      "outputBits": "4015333333333333"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.1734285,
+      "outputBits": "3fc632e7b3d8e001"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.00017500000000000003,
+      "outputBits": "3f26f0068db8bac8"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.051250000000000004,
+      "outputBits": "3faa3d70a3d70a3e"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 21.25,
+      "outputBits": "4035400000000000"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 0.6943312500000001,
+      "outputBits": "3fe637f62b6ae7d6"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "output": 0,
+      "outputBits": "0000000000000000"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "output": 0.001425,
+      "outputBits": "3f5758e219652bd4"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "output": 0.39,
+      "outputBits": "3fd8f5c28f5c28f6"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "output": 165,
+      "outputBits": "4064a00000000000"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "output": 5.276925,
+      "outputBits": "40151b923a29c77a"
+    }
+  ],
+  "summaries": [
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (anthropic/claude-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (anthropic/claude-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (anthropic/claude-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (anthropic/claude-opus-4)"
+    },
+    {
+      "model": "anthropic/claude-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (anthropic/claude-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (opus-4)"
+    },
+    {
+      "model": "opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)"
+    },
+    {
+      "model": "ANTHROPIC/CLAUDE-SONNET-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (ANTHROPIC/CLAUDE-SONNET-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (sonnet-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (sonnet-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (sonnet-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (sonnet-4)"
+    },
+    {
+      "model": "sonnet-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (sonnet-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (haiku)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.0065 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.0065 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.0065 estimated cost (haiku)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$2.75 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$2.75 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$2.75 estimated cost (haiku)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.09 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.09 estimated cost (haiku)"
+    },
+    {
+      "model": "haiku",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.09 estimated cost (haiku)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0003 estimated cost (claude-custom)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.08 estimated cost (claude-custom)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$33.00 estimated cost (claude-custom)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (claude-custom)"
+    },
+    {
+      "model": "claude-custom",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$1.06 estimated cost (claude-custom)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-5-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-5-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (openai/gpt-5-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (openai/gpt-5-mini)"
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (openai/gpt-5-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4.1-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.04 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.04 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.04 estimated cost (openai/gpt-4.1-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$18.00 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$18.00 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$18.00 estimated cost (openai/gpt-4.1-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.57 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.57 estimated cost (openai/gpt-4.1-mini)"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.57 estimated cost (openai/gpt-4.1-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (openai/gpt-4o-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (openai/gpt-4o-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$22.50 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$22.50 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$22.50 estimated cost (openai/gpt-4o-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.71 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.71 estimated cost (openai/gpt-4o-mini)"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.71 estimated cost (openai/gpt-4o-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (openai/o4-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (openai/o4-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (openai/o4-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (openai/o4-mini)"
+    },
+    {
+      "model": "openai/o4-mini",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (openai/o4-mini)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o3)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o3)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o3)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o3)"
+    },
+    {
+      "model": "o3",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o3)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0001 estimated cost (o1)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.02 estimated cost (o1)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$9.90 estimated cost (o1)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o1)"
+    },
+    {
+      "model": "o1",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.31 estimated cost (o1)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (google/gemini-2.5-pro)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (google/gemini-2.5-pro)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (google/gemini-2.5-pro)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (google/gemini-2.5-pro)"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (google/gemini-2.5-pro)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0000 estimated cost (gemini-unknown)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.01 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.01 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.01 estimated cost (gemini-unknown)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$5.30 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$5.30 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$5.30 estimated cost (gemini-unknown)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.17 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.17 estimated cost (gemini-unknown)"
+    },
+    {
+      "model": "gemini-unknown",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.17 estimated cost (gemini-unknown)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost"
+    },
+    {
+      "model": "OLLAMA/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "fixture/test",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nLocal model — no API cost\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0002 estimated cost (local/gpt-5)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.05 estimated cost (local/gpt-5)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$21.25 estimated cost (local/gpt-5)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (local/gpt-5)"
+    },
+    {
+      "model": "local/gpt-5",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$0.69 estimated cost (local/gpt-5)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [],
+      "output": "Henüz token kullanılmadı."
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "0 input · 0 output · 0 total\nCost estimate unavailable for this model\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 15
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "20 input · 15 output · 35 total\n~$0.0014 estimated cost (claude-haiku-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000,
+        "outputTokens": 5000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0k input · 5.0k output · 6.0k total\n~$0.39 estimated cost (claude-haiku-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 1000000,
+        "outputTokens": 2000000
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "1.0M input · 2.0M output · 3.0M total\n~$165.00 estimated cost (claude-haiku-opus-4)\nper-turn output ▅█▁"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 5,
+          "outputTokens": 3
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (claude-haiku-opus-4)"
+    },
+    {
+      "model": "claude-haiku-opus-4",
+      "usage": {
+        "inputTokens": 12345,
+        "outputTokens": 67890
+      },
+      "history": [
+        {
+          "inputTokens": 4,
+          "outputTokens": 10
+        },
+        {
+          "inputTokens": 8,
+          "outputTokens": 20
+        },
+        {
+          "inputTokens": 2,
+          "outputTokens": 0
+        }
+      ],
+      "output": "12k input · 68k output · 80k total\n~$5.28 estimated cost (claude-haiku-opus-4)\nper-turn output ▅█▁"
+    }
+  ],
+  "bars": [
+    {
+      "used": 0,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 10,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 10,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 10,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 100,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 100,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 100,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 128000,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 128000,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 0,
+      "budget": 128000,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 10
+    },
+    {
+      "used": 1,
+      "budget": 10,
+      "width": 1,
+      "output": "▱",
+      "percentage": 10
+    },
+    {
+      "used": 1,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▱▱▱▱▱",
+      "percentage": 10
+    },
+    {
+      "used": 1,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 10
+    },
+    {
+      "used": 1,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 1
+    },
+    {
+      "used": 1,
+      "budget": 100,
+      "width": 1,
+      "output": "▱",
+      "percentage": 1
+    },
+    {
+      "used": 1,
+      "budget": 100,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 1
+    },
+    {
+      "used": 1,
+      "budget": 100,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 1
+    },
+    {
+      "used": 1,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 128000,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 128000,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 1,
+      "budget": 128000,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 50
+    },
+    {
+      "used": 5,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 50
+    },
+    {
+      "used": 5,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▱▱▱",
+      "percentage": 50
+    },
+    {
+      "used": 5,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▱▱▱▱▱▱",
+      "percentage": 50
+    },
+    {
+      "used": 5,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 5
+    },
+    {
+      "used": 5,
+      "budget": 100,
+      "width": 1,
+      "output": "▱",
+      "percentage": 5
+    },
+    {
+      "used": 5,
+      "budget": 100,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 5
+    },
+    {
+      "used": 5,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 5
+    },
+    {
+      "used": 5,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 128000,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 128000,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 5,
+      "budget": 128000,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 50,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 50,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 50,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 50,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 50
+    },
+    {
+      "used": 50,
+      "budget": 100,
+      "width": 1,
+      "output": "▰",
+      "percentage": 50
+    },
+    {
+      "used": 50,
+      "budget": 100,
+      "width": 6,
+      "output": "▰▰▰▱▱▱",
+      "percentage": 50
+    },
+    {
+      "used": 50,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▱▱▱▱▱▱",
+      "percentage": 50
+    },
+    {
+      "used": 50,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 128000,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 128000,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 50,
+      "budget": 128000,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 100,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 100,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 100,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 128000,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 128000,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 100,
+      "budget": 128000,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 128000,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 128000,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 128000,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 128000,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 128000,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 100,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 100,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 128000,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 128000,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 128000,
+      "budget": 128000,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 256000,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 256000,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 256000,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 256000,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 100,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 100,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 128000,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 128000,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 256000,
+      "budget": 128000,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 0,
+      "width": 0,
+      "output": "",
+      "percentage": 0
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 0,
+      "width": 1,
+      "output": "▱",
+      "percentage": 0
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 0,
+      "width": 6,
+      "output": "▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 0,
+      "width": 12,
+      "output": "▱▱▱▱▱▱▱▱▱▱▱▱",
+      "percentage": 0
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 10,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 10,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 10,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 10,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 100,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 100,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 100,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 100,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 128000,
+      "width": 0,
+      "output": "",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 128000,
+      "width": 1,
+      "output": "▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 128000,
+      "width": 6,
+      "output": "▰▰▰▰▰▰",
+      "percentage": 100
+    },
+    {
+      "used": 9007199254740991,
+      "budget": 128000,
+      "width": 12,
+      "output": "▰▰▰▰▰▰▰▰▰▰▰▰",
+      "percentage": 100
+    }
+  ],
+  "sparks": [
+    {
+      "input": [],
+      "output": ""
+    },
+    {
+      "input": [
+        0
+      ],
+      "output": "▁"
+    },
+    {
+      "input": [
+        1
+      ],
+      "output": "█"
+    },
+    {
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": "▁▁▁"
+    },
+    {
+      "input": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "output": "▂▃▄▅▅▆▇█"
+    },
+    {
+      "input": [
+        10,
+        20,
+        0
+      ],
+      "output": "▅█▁"
+    },
+    {
+      "input": [
+        1,
+        14
+      ],
+      "output": "▂█"
+    },
+    {
+      "input": [
+        9007199254740991,
+        1,
+        0
+      ],
+      "output": "█▁▁"
+    }
+  ],
+  "rates": [
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 0,
+      "output": 6
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 1,
+      "output": 6
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 100,
+      "output": 6
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 200,
+      "output": 6
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 500,
+      "output": 3
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 1000,
+      "output": 1
+    },
+    {
+      "deltas": [
+        "hello"
+      ],
+      "elapsedMs": 10000,
+      "output": 0
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 0,
+      "output": 16
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 1,
+      "output": 16
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 100,
+      "output": 16
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 200,
+      "output": 16
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 500,
+      "output": 7
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 1000,
+      "output": 3
+    },
+    {
+      "deltas": [
+        "😀",
+        "İstanbul",
+        " é"
+      ],
+      "elapsedMs": 10000,
+      "output": 0
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 0,
+      "output": 4
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 1,
+      "output": 4
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 100,
+      "output": 4
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 200,
+      "output": 4
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 500,
+      "output": 2
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 1000,
+      "output": 1
+    },
+    {
+      "deltas": [
+        "a",
+        "b",
+        "c"
+      ],
+      "elapsedMs": 10000,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 0,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 1,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 100,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 200,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 500,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 1000,
+      "output": 0
+    },
+    {
+      "deltas": [
+        ""
+      ],
+      "elapsedMs": 10000,
+      "output": 0
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 0,
+      "output": 500
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 1,
+      "output": 500
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 100,
+      "output": 500
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 200,
+      "output": 500
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 500,
+      "output": 200
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 1000,
+      "output": 100
+    },
+    {
+      "deltas": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "elapsedMs": 10000,
+      "output": 10
+    }
+  ]
+}

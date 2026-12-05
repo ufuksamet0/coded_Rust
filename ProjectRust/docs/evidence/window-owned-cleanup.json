@@ -1,0 +1,10 @@
+{
+  "scope": "completed owned check-only metadata; all preceding build/test handles terminal; root binaries preserved",
+  "files": 156,
+  "bytes": 98552920,
+  "after_final_validation": {
+    "scope": "completed owned check-only metadata; every build/test/PTY handle terminal, root binaries retained",
+    "files": 300,
+    "bytes": 238478249
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "tests": {
+    "command": "cargo test --workspace --locked",
+    "profile": "test (debug=0, opt-level=1, incremental=false)",
+    "passed": 60,
+    "failed": 0,
+    "log": "welcome-settings-workspace-debug-tests-final.log"
+  },
+  "check": {
+    "command": "cargo check --workspace --locked --all-targets --all-features",
+    "result": "PASS",
+    "log": "welcome-settings-workspace-check-final.log",
+    "scope": "host Cargo targets, not all operating systems"
+  },
+  "clippy": {
+    "command": "cargo clippy --workspace --locked --all-targets --all-features -- -D warnings",
+    "result": "PASS",
+    "log": "welcome-settings-workspace-clippy-verified.log"
+  },
+  "fmt": "PASS",
+  "arm64_dev_workspace_build": "PASS",
+  "x64_release_workspace_build": "PASS_AT_WELCOME_SETTINGS_FEATURE_CHECKPOINT",
+  "runtime": {
+    "x64_release_global_settings": "PASS_SCOPED; see welcome-settings-binary.json",
+    "arm64_dev_settings_open_escape_quit": "PASS_SCOPED; see welcome-settings-arm64-binary.json",
+    "first_modal_accessible_children": "FAIL; extra repaint did not resolve and was removed",
+    "full_ui_gate": "IN_PROGRESS"
+  },
+  "source_preservation": "93 original files unchanged",
+  "source_sha256": {
+    "crates/coded-core/src/config.rs": "636d5e06f891957932a04468b3802395deeb15c4e992dfd98914a0a120579c72",
+    "crates/coded-core/src/paths.rs": "45d2ad0ef12b5eeb134ce069475197cca7e5103ea079600eb23606cef68003c2",
+    "crates/coded-core/tests/compatibility.rs": "8c7f6ccafad42a685b5a10931708b04310bda7e8f520508b3c8a6575fea72f71",
+    "crates/coded-desktop/src/app.rs": "90859e77734739d2366a7961129a567bcf5aa1b224f87efc20c56abe9c8be0b5"
+  },
+  "cleanup": {
+    "own_i686_rust_std": "removed after SDK-blocked check; reinstall when a Windows SDK is available",
+    "preexisting_macos_targets": "preserved",
+    "check_only_metadata": "removed after successful checks to recover space",
+    "notice_evidence": "gzip roundtrip verified; see platform-notices-artifacts.json"
+  },
+  "remaining": [
+    "Modal accessibility/focus and text selection/copy gate",
+    "Window geometry persistence on quit",
+    "Complete TUI/native visual and workflow parity",
+    "Data cross-process/failure recovery, security and comparable performance",
+    "macOS license gate and remaining Windows/Linux/native Intel/installer verification"
+  ],
+  "current_arm64_tui": {
+    "checks": 17,
+    "result": "PASS",
+    "evidence": "rust-tui-pty.json",
+    "binary_sha256": "fc7d62c8888c240472b708c3a715dce63140fdaa280dac2bc41cf5c97ec7273b"
+  },
+  "current_arm64_binaries": {
+    "coded": {
+      "path": "target/debug/coded",
+      "sha256": "fc7d62c8888c240472b708c3a715dce63140fdaa280dac2bc41cf5c97ec7273b"
+    },
+    "coded-desktop": {
+      "path": "target/debug/coded-desktop",
+      "sha256": "1846389fd23c3746469c911b44bd9abdc7477e8b9e7d7327ab0bde862bcedd97"
+    }
+  }
+}

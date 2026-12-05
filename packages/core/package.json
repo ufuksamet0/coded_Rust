@@ -50,6 +50,14 @@
     "./theme.js": {
       "types": "./dist/theme.d.ts",
       "import": "./dist/theme.js"
+    },
+    "./models.js": {
+      "types": "./dist/models.d.ts",
+      "import": "./dist/models.js"
+    },
+    "./providers/presets.js": {
+      "types": "./dist/providers/presets.d.ts",
+      "import": "./dist/providers/presets.js"
     }
   },
   "files": ["dist"],

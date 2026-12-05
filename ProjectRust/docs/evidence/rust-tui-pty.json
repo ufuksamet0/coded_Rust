@@ -1,0 +1,64 @@
+{
+  "platform": "Darwin arm64",
+  "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/target/debug/coded",
+  "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+  "wide": [
+    120,
+    36
+  ],
+  "narrow": [
+    78,
+    24
+  ],
+  "palette_narrow": [
+    73,
+    24
+  ],
+  "SIGTERM_size": [
+    73,
+    24
+  ],
+  "checks": {
+    "startup": "PASS",
+    "dashboard": "PASS",
+    "live_model_discovery_picker": "PASS",
+    "real_http_stream": "PASS",
+    "tool_permission_allow": "PASS",
+    "stream_cancel": "PASS",
+    "autosave": "PASS",
+    "clear_resume": "PASS",
+    "help_overlay": "PASS",
+    "live_measured_token_rate": "PASS",
+    "compact_usage_status": "PASS",
+    "empty_usage_notice": "PASS",
+    "configured_context_budget": "PASS",
+    "cumulative_usage_summary": "PASS",
+    "per_turn_usage_sparkline": "PASS",
+    "rich_markdown_blocks": "PASS",
+    "syntax_keyword_ansi_color": "PASS",
+    "markdown_transcript_scrolling": "PASS",
+    "adaptive_command_palette": "PASS",
+    "zero_result_palette": "PASS",
+    "file_preview_ten_lines": "PASS",
+    "file_preview_selection": "PASS",
+    "file_eighth_candidate_visible": "PASS",
+    "file_completion_without_submit": "PASS",
+    "palette_argument_width_threshold": "PASS",
+    "Turkish_command_keyword": "PASS",
+    "fuzzy_command_execution": "PASS",
+    "recent_command_order": "PASS",
+    "completion_selection_visible_after_sixth_row": "PASS",
+    "mode_switch": "PASS",
+    "theme_persistence": "PASS",
+    "word_delete": "PASS",
+    "kernel_resize": "PASS",
+    "ctrl_c_exit": "PASS",
+    "terminal_attributes_restored": "PASS",
+    "SIGTERM_terminal_restoration": "PASS",
+    "original_normal_screen_buffer": "PASS"
+  },
+  "exit_codes": {
+    "normal": 0,
+    "SIGTERM": 130
+  }
+}

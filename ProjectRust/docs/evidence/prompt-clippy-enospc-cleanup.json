@@ -1,0 +1,622 @@
+{
+  "scope": "completed check-only metadata; cargo and rustc terminal; no paired rlib removed",
+  "bytes": 104606688,
+  "files": [
+    {
+      "path": "target/debug/deps/librustls-02b9f961eea82a64.rmeta",
+      "bytes": 3784876
+    },
+    {
+      "path": "target/debug/deps/libicu_normalizer-51dd1d1f6864146d.rmeta",
+      "bytes": 437210
+    },
+    {
+      "path": "target/debug/deps/libwant-d83596baba1eae85.rmeta",
+      "bytes": 25499
+    },
+    {
+      "path": "target/debug/deps/libindexmap-f94452a50a50472f.rmeta",
+      "bytes": 948125
+    },
+    {
+      "path": "target/debug/deps/libobjc2_core_foundation-cae9a582381a9268.rmeta",
+      "bytes": 4900747
+    },
+    {
+      "path": "target/debug/deps/libsubtle-5be11147f61f0f34.rmeta",
+      "bytes": 70880
+    },
+    {
+      "path": "target/debug/deps/libhttp_body-d07bfd92a8afe4bc.rmeta",
+      "bytes": 35839
+    },
+    {
+      "path": "target/debug/deps/libreqwest-032748e14d6f4fec.rmeta",
+      "bytes": 820838
+    },
+    {
+      "path": "target/debug/deps/libequivalent-7e8358de1028844d.rmeta",
+      "bytes": 7928
+    },
+    {
+      "path": "target/debug/deps/libform_urlencoded-22e8ba5ccc32b6ad.rmeta",
+      "bytes": 27128
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook-bceccc0d9fc59348.rmeta",
+      "bytes": 199794
+    },
+    {
+      "path": "target/debug/deps/libhyper-1b1830dc42279617.rmeta",
+      "bytes": 1225992
+    },
+    {
+      "path": "target/debug/deps/libserde-44906c5bb262f10d.rmeta",
+      "bytes": 514864
+    },
+    {
+      "path": "target/debug/deps/libline_clipping-475af6c788a25077.rmeta",
+      "bytes": 96427
+    },
+    {
+      "path": "target/debug/deps/libparking_lot_core-7fb906d51bb29602.rmeta",
+      "bytes": 89312
+    },
+    {
+      "path": "target/debug/deps/libonce_cell-1b721fa17cc456e5.rmeta",
+      "bytes": 138388
+    },
+    {
+      "path": "target/debug/deps/libcastaway-657f086fae9d6a50.rmeta",
+      "bytes": 58348
+    },
+    {
+      "path": "target/debug/deps/libsystem_configuration_sys-615b3a357b1237ec.rmeta",
+      "bytes": 92682
+    },
+    {
+      "path": "target/debug/deps/liberrno-841a8c90814e62eb.rmeta",
+      "bytes": 14702
+    },
+    {
+      "path": "target/debug/deps/libzeroize-064d925454c0ffdb.rmeta",
+      "bytes": 490670
+    },
+    {
+      "path": "target/debug/deps/libhttparse-9da53a69703509f0.rmeta",
+      "bytes": 490798
+    },
+    {
+      "path": "target/debug/deps/libcompact_str-66a33dbdf65ee046.rmeta",
+      "bytes": 472225
+    },
+    {
+      "path": "target/debug/deps/libsystem_configuration-bec016fca063212d.rmeta",
+      "bytes": 218421
+    },
+    {
+      "path": "target/debug/deps/libitoa-58d7776b2f076885.rmeta",
+      "bytes": 49521
+    },
+    {
+      "path": "target/debug/deps/libicu_provider-3f07a7364c4cd2c4.rmeta",
+      "bytes": 349086
+    },
+    {
+      "path": "target/debug/deps/libwebpki-3bf81204c61b68d8.rmeta",
+      "bytes": 521739
+    },
+    {
+      "path": "target/debug/deps/libtower_http-ca7cfddced1ec7b0.rmeta",
+      "bytes": 390329
+    },
+    {
+      "path": "target/debug/deps/libtokio-4277622a9f6bd5e7.rmeta",
+      "bytes": 7873445
+    },
+    {
+      "path": "target/debug/deps/libsame_file-569c3ac32ac8c849.rmeta",
+      "bytes": 26841
+    },
+    {
+      "path": "target/debug/deps/libsmallvec-fa2e8ad0a9476f07.rmeta",
+      "bytes": 117068
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook_registry-5c8a9e3e00e642ec.rmeta",
+      "bytes": 64990
+    },
+    {
+      "path": "target/debug/deps/libatomic_waker-0dcac39b5484c0c4.rmeta",
+      "bytes": 13923
+    },
+    {
+      "path": "target/debug/deps/libhttp-5f2ed7959137c079.rmeta",
+      "bytes": 1090841
+    },
+    {
+      "path": "target/debug/deps/libhyper_util-848e5f8f877b3fe0.rmeta",
+      "bytes": 1270403
+    },
+    {
+      "path": "target/debug/deps/libserde_json-6865913ce62ec377.rmeta",
+      "bytes": 952514
+    },
+    {
+      "path": "target/debug/deps/librustls_platform_verifier-b4cf5abf83bb37da.rmeta",
+      "bytes": 48056
+    },
+    {
+      "path": "target/debug/deps/libtower_layer-a2059c0ae5ccefa8.rmeta",
+      "bytes": 60008
+    },
+    {
+      "path": "target/debug/deps/libnix-9876c6cea66b9ba6.rmeta",
+      "bytes": 859136
+    },
+    {
+      "path": "target/debug/deps/libmio-9f041548f8827eab.rmeta",
+      "bytes": 413751
+    },
+    {
+      "path": "target/debug/deps/libfutures_core-f00d27d9431c0ba7.rmeta",
+      "bytes": 55527
+    },
+    {
+      "path": "target/debug/deps/libaho_corasick-87cb8e987384b79a.rmeta",
+      "bytes": 1367551
+    },
+    {
+      "path": "target/debug/deps/libunicode_truncate-e67862750d345eea.rmeta",
+      "bytes": 18012
+    },
+    {
+      "path": "target/debug/deps/libnum_traits-ca14a9e9f69d4556.rmeta",
+      "bytes": 1248546
+    },
+    {
+      "path": "target/debug/deps/liburl-5c391c4ffe81da30.rmeta",
+      "bytes": 292712
+    },
+    {
+      "path": "target/debug/deps/libwalkdir-d80413e5890e0f0b.rmeta",
+      "bytes": 86613
+    },
+    {
+      "path": "target/debug/deps/libicu_collections-4668789f767ed20f.rmeta",
+      "bytes": 309264
+    },
+    {
+      "path": "target/debug/deps/libeither-1e63b80f21f41a4b.rmeta",
+      "bytes": 168635
+    },
+    {
+      "path": "target/debug/deps/libunicode_normalization-cca0b5f67c4065bc.rmeta",
+      "bytes": 1498009
+    },
+    {
+      "path": "target/debug/deps/libiana_time_zone-7342f8f15dcec11f.rmeta",
+      "bytes": 17477
+    },
+    {
+      "path": "target/debug/deps/librustix-5867ceedb97785c8.rmeta",
+      "bytes": 2832695
+    },
+    {
+      "path": "target/debug/deps/liblock_api-105315e99168a413.rmeta",
+      "bytes": 286010
+    },
+    {
+      "path": "target/debug/deps/libitertools-d0b2a619051a0cb4.rmeta",
+      "bytes": 1602088
+    },
+    {
+      "path": "target/debug/deps/libcfg_if-64c6da4f59ee832d.rmeta",
+      "bytes": 5866
+    },
+    {
+      "path": "target/debug/deps/libthiserror-08e12e79991f1ea4.rmeta",
+      "bytes": 29005
+    },
+    {
+      "path": "target/debug/deps/libtinyvec-d607b4f4cbd38f81.rmeta",
+      "bytes": 270500
+    },
+    {
+      "path": "target/debug/deps/libyoke-f9557040e9ba6052.rmeta",
+      "bytes": 217002
+    },
+    {
+      "path": "target/debug/deps/libslab-e994d35ac3152430.rmeta",
+      "bytes": 79087
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation-35af94055ff6adf2.rmeta",
+      "bytes": 421220
+    },
+    {
+      "path": "target/debug/deps/libzerofrom-fd76565f26683e0e.rmeta",
+      "bytes": 55797
+    },
+    {
+      "path": "target/debug/deps/librustls_pki_types-4787789318882e11.rmeta",
+      "bytes": 332637
+    },
+    {
+      "path": "target/debug/deps/liblru-d007fd9bd9048120.rmeta",
+      "bytes": 90004
+    },
+    {
+      "path": "target/debug/deps/libbitflags-58dd6f672c58c662.rmeta",
+      "bytes": 175512
+    },
+    {
+      "path": "target/debug/deps/libzerotrie-26ae5cf14e8a24c3.rmeta",
+      "bytes": 345608
+    },
+    {
+      "path": "target/debug/deps/libfnv-4d9072069d1fe413.rmeta",
+      "bytes": 9557
+    },
+    {
+      "path": "target/debug/deps/libfutures_sink-60828950cd133088.rmeta",
+      "bytes": 24018
+    },
+    {
+      "path": "target/debug/deps/libsecurity_framework-2ee25d37c79c4844.rmeta",
+      "bytes": 1463710
+    },
+    {
+      "path": "target/debug/deps/libuntrusted-58d9528cc84a2e28.rmeta",
+      "bytes": 30395
+    },
+    {
+      "path": "target/debug/deps/libtokio_util-633a6aaba5303f2c.rmeta",
+      "bytes": 955103
+    },
+    {
+      "path": "target/debug/deps/libpotential_utf-9fd9524029d7fbed.rmeta",
+      "bytes": 37285
+    },
+    {
+      "path": "target/debug/deps/libbincode-6d25dd7c1e697a32.rmeta",
+      "bytes": 381481
+    },
+    {
+      "path": "target/debug/deps/libbytes-253d3a537507c5af.rmeta",
+      "bytes": 592112
+    },
+    {
+      "path": "target/debug/deps/libhttp_body_util-7ac922b30522e4bc.rmeta",
+      "bytes": 311199
+    },
+    {
+      "path": "target/debug/deps/libicu_normalizer_data-8255c72320e1c7a6.rmeta",
+      "bytes": 442192
+    },
+    {
+      "path": "target/debug/deps/libstatic_assertions-12f7133788e153c5.rmeta",
+      "bytes": 52585
+    },
+    {
+      "path": "target/debug/deps/libtower_service-75ad9f6c88fe4315.rmeta",
+      "bytes": 21920
+    },
+    {
+      "path": "target/debug/deps/libzerovec-7c53524ed9ffb5b5.rmeta",
+      "bytes": 818369
+    },
+    {
+      "path": "target/debug/deps/libfastrand-02dea15b967bc471.rmeta",
+      "bytes": 63402
+    },
+    {
+      "path": "target/debug/deps/libunicode_width-153d22f9242477dc.rmeta",
+      "bytes": 85930
+    },
+    {
+      "path": "target/debug/deps/libfutures_task-f94e4f3511398630.rmeta",
+      "bytes": 72790
+    },
+    {
+      "path": "target/debug/deps/libobjc2_io_kit-8db3c22896afd3ff.rmeta",
+      "bytes": 840975
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation_sys-b979db46deca750d.rmeta",
+      "bytes": 637654
+    },
+    {
+      "path": "target/debug/deps/libcritical_section-b96a52e54c60ee40.rmeta",
+      "bytes": 43792
+    },
+    {
+      "path": "target/debug/deps/libfutures_channel-c55e42c89bff9d73.rmeta",
+      "bytes": 129921
+    },
+    {
+      "path": "target/debug/deps/libcrossterm-a7726219d6e52d7b.rmeta",
+      "bytes": 1071663
+    },
+    {
+      "path": "target/debug/deps/libtinystr-49fc91122f1f8b44.rmeta",
+      "bytes": 253768
+    },
+    {
+      "path": "target/debug/deps/libbytemuck-17824860663c5d00.rmeta",
+      "bytes": 412716
+    },
+    {
+      "path": "target/debug/deps/libratatui_crossterm-7ac7d9157df5f812.rmeta",
+      "bytes": 53492
+    },
+    {
+      "path": "target/debug/deps/libutf8_iter-a876cf2d6c08ca9e.rmeta",
+      "bytes": 90658
+    },
+    {
+      "path": "target/debug/deps/libflate2-f50b452796171681.rmeta",
+      "bytes": 430237
+    },
+    {
+      "path": "target/debug/deps/libkasuari-cdcf8db689251878.rmeta",
+      "bytes": 210797
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook_mio-25f3bf69f1a79254.rmeta",
+      "bytes": 17686
+    },
+    {
+      "path": "target/debug/deps/libipnet-07da44d0ffdbbdaa.rmeta",
+      "bytes": 225841
+    },
+    {
+      "path": "target/debug/deps/liblitemap-9e649d56e705b855.rmeta",
+      "bytes": 205679
+    },
+    {
+      "path": "target/debug/deps/libidna_adapter-4aa8870af145e381.rmeta",
+      "bytes": 27290
+    },
+    {
+      "path": "target/debug/deps/libregress-257c236b6f1cb21d.rmeta",
+      "bytes": 3769191
+    },
+    {
+      "path": "target/debug/deps/libminiz_oxide-2f5fd635b404e8df.rmeta",
+      "bytes": 354650
+    },
+    {
+      "path": "target/debug/deps/libparking_lot-4def111bb75bea96.rmeta",
+      "bytes": 151297
+    },
+    {
+      "path": "target/debug/deps/libbstr-9880acc125c1afe3.rmeta",
+      "bytes": 536731
+    },
+    {
+      "path": "target/debug/deps/libpercent_encoding-758bfc87c05c2071.rmeta",
+      "bytes": 45094
+    },
+    {
+      "path": "target/debug/deps/libcrc32fast-5e37d7a5f8fbb65f.rmeta",
+      "bytes": 65649
+    },
+    {
+      "path": "target/debug/deps/libfancy_regex-ff2d4591a9119d17.rmeta",
+      "bytes": 322037
+    },
+    {
+      "path": "target/debug/deps/libzmij-c1457191c03ecbe8.rmeta",
+      "bytes": 139347
+    },
+    {
+      "path": "target/debug/deps/libtower-6955dc6625b512c2.rmeta",
+      "bytes": 732804
+    },
+    {
+      "path": "target/debug/deps/libadler2-b53b1e35316467da.rmeta",
+      "bytes": 16056
+    },
+    {
+      "path": "target/debug/deps/libbit_vec-2d2cb882c0c03734.rmeta",
+      "bytes": 90215
+    },
+    {
+      "path": "target/debug/deps/libratatui_core-d60e2cf2c0a816d7.rmeta",
+      "bytes": 1481007
+    },
+    {
+      "path": "target/debug/deps/libwriteable-96fe5c90db922154.rmeta",
+      "bytes": 177838
+    },
+    {
+      "path": "target/debug/deps/libsync_wrapper-fe7c484f6ba2cc4f.rmeta",
+      "bytes": 19516
+    },
+    {
+      "path": "target/debug/deps/libmemchr-9f4fbef312fea7f6.rmeta",
+      "bytes": 830795
+    },
+    {
+      "path": "target/debug/deps/liblibc-ba509b63855020f5.rmeta",
+      "bytes": 2805767
+    },
+    {
+      "path": "target/debug/deps/libpin_project_lite-eb595bdeb631e114.rmeta",
+      "bytes": 102642
+    },
+    {
+      "path": "target/debug/deps/libtokio_rustls-3fc031c4bf28d53b.rmeta",
+      "bytes": 126561
+    },
+    {
+      "path": "target/debug/deps/libsimd_adler32-9b0839ddc3d68096.rmeta",
+      "bytes": 398358
+    },
+    {
+      "path": "target/debug/deps/libsyntect-fe18415383d21412.rmeta",
+      "bytes": 682190
+    },
+    {
+      "path": "target/debug/deps/libidna-0e43bf736d63592d.rmeta",
+      "bytes": 141369
+    },
+    {
+      "path": "target/debug/deps/libicu_properties-33b8dcd0076963ad.rmeta",
+      "bytes": 2832915
+    },
+    {
+      "path": "target/debug/deps/libobjc2-320be0d4649c08ec.rmeta",
+      "bytes": 3472997
+    },
+    {
+      "path": "target/debug/deps/libserde_core-7112a2611d366b03.rmeta",
+      "bytes": 2649927
+    },
+    {
+      "path": "target/debug/deps/libaws_lc_sys-a8ddfeee632448cc.rmeta",
+      "bytes": 2003870
+    },
+    {
+      "path": "target/debug/deps/libstrum-6023d011d2064107.rmeta",
+      "bytes": 27618
+    },
+    {
+      "path": "target/debug/deps/libicu_properties_data-dda23596277359c5.rmeta",
+      "bytes": 1999646
+    },
+    {
+      "path": "target/debug/deps/libtempfile-d9c441692d135ab3.rmeta",
+      "bytes": 187719
+    },
+    {
+      "path": "target/debug/deps/libgetrandom-040a1939a9197a1e.rmeta",
+      "bytes": 52078
+    },
+    {
+      "path": "target/debug/deps/libscopeguard-2d50197cd1c98efc.rmeta",
+      "bytes": 21894
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation-f28c78db75351c65.rmeta",
+      "bytes": 451861
+    },
+    {
+      "path": "target/debug/deps/libbase64-2a7870d1c7fccb31.rmeta",
+      "bytes": 677091
+    },
+    {
+      "path": "target/debug/deps/libstable_deref_trait-c7469f09aa311e5d.rmeta",
+      "bytes": 13403
+    },
+    {
+      "path": "target/debug/deps/libtry_lock-ab71e6fd300f23ec.rmeta",
+      "bytes": 16695
+    },
+    {
+      "path": "target/debug/deps/libh2-f08eaf0a0f085438.rmeta",
+      "bytes": 2365465
+    },
+    {
+      "path": "target/debug/deps/libasync_stream-ffe82e173820e509.rmeta",
+      "bytes": 44765
+    },
+    {
+      "path": "target/debug/deps/libbit_set-391c69196068729a.rmeta",
+      "bytes": 60335
+    },
+    {
+      "path": "target/debug/deps/libhashbrown-5eecd1c48dd8141d.rmeta",
+      "bytes": 1008078
+    },
+    {
+      "path": "target/debug/deps/libregex_automata-bd193df736d472a2.rmeta",
+      "bytes": 3163563
+    },
+    {
+      "path": "target/debug/deps/libfutures_util-c1796b20c767b2af.rmeta",
+      "bytes": 3378989
+    },
+    {
+      "path": "target/debug/deps/libglobset-fd36b3fcc9d71dab.rmeta",
+      "bytes": 137750
+    },
+    {
+      "path": "target/debug/deps/libsecurity_framework_sys-2613383c9e753bf9.rmeta",
+      "bytes": 411984
+    },
+    {
+      "path": "target/debug/deps/libutf_types-3cdd03ea6d101982.rmeta",
+      "bytes": 514627
+    },
+    {
+      "path": "target/debug/deps/libchrono-bd8483ce63f764b0.rmeta",
+      "bytes": 1584571
+    },
+    {
+      "path": "target/debug/deps/libunicode_segmentation-8c37a6ba85adf13b.rmeta",
+      "bytes": 977360
+    },
+    {
+      "path": "target/debug/deps/libtracing_core-8896812f613906dc.rmeta",
+      "bytes": 492097
+    },
+    {
+      "path": "target/debug/deps/libregex_syntax-1aa882bb3d29877a.rmeta",
+      "bytes": 4182277
+    },
+    {
+      "path": "target/debug/deps/libryu-d994bd40c031cf14.rmeta",
+      "bytes": 52025
+    },
+    {
+      "path": "target/debug/deps/libhyper_rustls-a07f1bb5e47b9f55.rmeta",
+      "bytes": 73574
+    },
+    {
+      "path": "target/debug/deps/libsocket2-1d78e8e307c2f04c.rmeta",
+      "bytes": 325103
+    },
+    {
+      "path": "target/debug/deps/libaws_lc_rs-d1f0f84bd33bf74d.rmeta",
+      "bytes": 1752593
+    },
+    {
+      "path": "target/debug/deps/libicu_locale_core-a6aa99067b0764aa.rmeta",
+      "bytes": 1348435
+    },
+    {
+      "path": "target/debug/deps/libfoldhash-df5bad9d424f2d00.rmeta",
+      "bytes": 77719
+    },
+    {
+      "path": "target/debug/deps/libtracing-907da0313d45071b.rmeta",
+      "bytes": 552593
+    },
+    {
+      "path": "target/debug/deps/liblog-69e0f1ed29c03a4e.rmeta",
+      "bytes": 168791
+    },
+    {
+      "path": "target/debug/deps/liballocator_api2-94c0661b66141f1c.rmeta",
+      "bytes": 476718
+    },
+    {
+      "path": "target/debug/deps/libratatui_widgets-6a7482ebe7c16736.rmeta",
+      "bytes": 1255698
+    },
+    {
+      "path": "target/debug/deps/libobjc2_encode-69e986859fcf3e09.rmeta",
+      "bytes": 198489
+    },
+    {
+      "path": "target/debug/deps/libcoded_core-67c99c9ced2b7b6b.rmeta",
+      "bytes": 1510933
+    },
+    {
+      "path": "target/debug/deps/libderive_more-f988bf0e354e0346.rmeta",
+      "bytes": 12390
+    }
+  ]
+}

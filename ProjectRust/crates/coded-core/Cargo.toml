@@ -1,0 +1,33 @@
+[package]
+name = "coded-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Shared Rust runtime for Coded"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+tempfile.workspace = true
+getrandom.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+reqwest.workspace = true
+futures-util.workspace = true
+async-stream.workspace = true
+picomatch-rs = "=0.1.0"
+walkdir.workspace = true
+regress.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+nix = { workspace = true, features = ["feature"] }
+
+[lints]
+workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-version = "0.101.0"

@@ -1,0 +1,33 @@
+coded — an AI coding agent in your terminal
+
+Usage
+  coded                       Start the interactive TUI
+  coded "fix the failing test" Start with a first message
+  coded -p "explain src/"     Non-interactive: print the answer and exit
+  cat file | coded -p "review this"
+
+Commands
+  coded init                  Write a project config at .coded/config.json
+  coded models                List known models and providers
+  coded doctor                Check keys, tools and configuration
+
+Options
+  -m, --model <provider/model>  Model to use (e.g. anthropic/claude-sonnet-4-5)
+      --mode <build|plan>       Start in a specific mode
+  -p, --print <prompt>          Non-interactive mode, prints to stdout
+      --json                    With --print: emit newline-delimited JSON events
+  -y, --yes                     Auto-approve tool actions (non-interactive)
+      --yolo                    Skip every permission prompt (dangerous)
+  -c, --continue                Resume the most recent session
+      --resume [id]             Resume a session by id, or pick one
+      --cwd <dir>               Workspace directory (default: current)
+  -h, --help                    Show this help
+  -v, --version                 Show the version
+
+Keys
+  Enter          Send                  Shift+Tab   Switch mode
+  Ctrl+J         New line              Ctrl+C      Stop / clear / exit
+  Ctrl+P         Pause after tool      Alt+D       Expand tool output
+  /              Commands              @           Mention a file
+  Ctrl+L         Clear screen          Esc         Close overlay
+  d (approval)   Expand diff           Ctrl+W      Delete word

@@ -1,0 +1,98 @@
+{
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_status": "active; full migration incomplete",
+  "feature": "F018 implemented; other-platform verification remains open",
+  "source_cases": 14,
+  "controlled_source_git_cases": 10,
+  "fixture_host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "release": "27.2.0"
+  },
+  "rust_sources_sha256": {
+    "Cargo.lock": "160be61a560e2132e0f089234caa5dcd64fb08d3b147768a3c7eb15f4d84ad60",
+    "crates/coded-core/Cargo.toml": "21de10ffa49599bd8c72881a372a84d5193e51ca13ef99ff00b35797438bf742",
+    "crates/coded-core/src/prompt.rs": "6f4214ac91fe58469795f86cb3bdc1d8b8bdf4cb37f539a309421052802ba5ef",
+    "crates/coded-core/src/text.rs": "11e7ea250f20270fadd379206245a44e502be85052bc5612ddcb05791f337e2e",
+    "crates/coded-core/tests/prompt.rs": "11e61dae4dd2b654767ce91ecbfab9e88e3908ea09367136f5dface63ec283f1",
+    "crates/coded-cli/src/tui/commands.rs": "45937e5e99958badc791c9044a1a9d50433a82bc1394089b1ee79abce844ffcd",
+    "scripts/original-prompt-fixtures.ts": "ad08c1a84afe3f7c4915fb33feaadddc71cca48a236d4b907876ed9b4d208a27"
+  },
+  "original_sources_sha256": {
+    "packages/core/src/agent/prompt.ts": "49d017d39b019f1ddae8e63910addca0cdd960ba48568b54463c68de50e73d0f",
+    "packages/core/src/utils/text.ts": "a25bb9bd920729b42195b83781243234c4f6004572f8446e24993e643517b915"
+  },
+  "cli_binary_sha256": "d01db5cfb2a96952387824395d3656322e3406a7b606efe7be14f3dd5e8ef982",
+  "desktop_binary_sha256": "e507cae7a113a9a27d48ea11ef81b7d4ee8da8669dd765c79f6cffdcd4b0954c",
+  "tests": {
+    "default": 109,
+    "all_features": 110
+  },
+  "routine_ignored_memory_workload": 1,
+  "checks": {
+    "workspace_build": {
+      "result": "PASS",
+      "log": "prompt-build.log"
+    },
+    "all_target_all_feature_check": {
+      "result": "PASS",
+      "log": "prompt-check.log"
+    },
+    "all_target_all_feature_clippy": {
+      "result": "PASS",
+      "log": "prompt-clippy.log"
+    }
+  },
+  "fmt": "PASS",
+  "original_preservation": "93 unchanged files",
+  "pty_checks": {
+    "rust-tui-pty.json": 37,
+    "permission-pty.json": 20,
+    "transcript-pty.json": 31
+  },
+  "resume": {
+    "assertions": 132,
+    "runs": 20
+  },
+  "reports": [
+    "original-prompt.json",
+    "prompt-pty-results.json",
+    "prompt-cli-resume-results.json",
+    "prompt-platform-notices.json"
+  ],
+  "intentional_difference": "Escaping instruction symlinks rejected; fixture expectedSafe explicitly records boundary policy.",
+  "new_dependencies": "Windows-only windows-version/windows-link 0.101.0; Unix existing nix feature enabled",
+  "windows_notices_per_target": 324,
+  "cleanup": [
+    "prompt-owned-cleanup.json",
+    "prompt-clippy-enospc-cleanup.json",
+    "prompt-unused-cache-inventory.json",
+    "prompt-obsolete-executable-cleanup.json"
+  ],
+  "failed_logs": [
+    "prompt-targeted-final.log",
+    "prompt-clippy-enospc.log",
+    "prompt-clippy-enospc-retry.log"
+  ],
+  "scope": "Current macOS host core/CLI/widget validation and desktop compilation. No new native visual or Windows execution claim.",
+  "remaining": [
+    "Native visual/focus/accessibility and complete TUI parity",
+    "Windows/Linux runtime and current releases/installers",
+    "Authenticated live providers",
+    "Filesystem race/resource security and full data compatibility",
+    "Original/Rust full-application performance",
+    "macOS dispatch full license notice"
+  ],
+  "evidence_sha256": {
+    "prompt-build.log": "3ef3d7de330b5d9a83f1d8b0c05ab9a02278c06412c72ec0bb0ee88c6f68faab",
+    "prompt-clippy.log": "08767896a31e81a83d683c497e403e3353ef4c39ad48761a998d189b4b419d43",
+    "prompt-original-preservation.json": "5ab7bf2eeee30ec2719310da35f5655677d9af4076a8fdbf91e3e2e1a4eeab73",
+    "prompt-workspace-final.log": "d8bb79d8ceb43ad7e139814af66a42822493cd964c2700ef191b00bf005e3345",
+    "original-prompt.json": "9b593ce7782338b027446eac0dfb28f112e277fd59624778a25fff1b4593392d",
+    "prompt-check.log": "4126c8a2635f06ee184d2f8f228ba94ef848cdf95d89252eb41bf654e098d23f",
+    "prompt-all-features.log": "1cc8906f67edd3fb0088831834b1932b22fa01ed07a5d71581b5cfc11eb8f3b4",
+    "prompt-platform-notices.json": "b324198e48bc37e8b0219d0ec6c29db7c5db119f8756dc79141099c93e0fa5b8",
+    "prompt-pty-results.json": "313eb9cc5bf7d0e434b46f43e56bc257063b592b98b0da942f76a3703b3ae912",
+    "prompt-cli-resume-results.json": "8dbe67aaa383c23f62bf00f4fd528db8c16e3afd31ea4f1b6d37a9563d1bd84e"
+  }
+}

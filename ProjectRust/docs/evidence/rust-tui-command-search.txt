@@ -1,0 +1,36 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Coded v0.1.0   Sohbet  Modeller  Oturumlar  Yardım    ● fixture/test · build                                       │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭ Sohbet ─────────────────────────────────────────────────────────────────────────╮ ╭ Dashboard ───────────────────────╮
+│◈ Coded · workspace                                                              │ │ARAÇLAR                           │
+│/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/coded-pty-4_etebbm/work│ │● read_file                       │
+│space                                                                            │ │● write_file                      │
+│                                                                                 │ │● edit_file                       │
+│                                                                                 │ │● list_dir                        │
+│                                                                                 │ │● glob                            │
+│                                                                                 │ │● grep                            │
+│                                                                                 │ │● run_command                     │
+╰─────────────────────────────────────────────────────────────────────────────────╯ ╰──────────────────────────────────╯
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Komutlar 15 sonuç                                                                                             tümü │
+│                                                                                                                      │
+│   /keys                        API anahtarı ekle veya değiştir                                                 Model │
+│   /theme     [dark|light]      Renk temasını değiştir                                                        Görünüm │
+│   /verbose                     Araç çıktısı ayrıntılarını aç / kapat                                         Görünüm │
+│   /clear                       Sohbeti ve ekranı temizle                                                      Sohbet │
+│   /compact                     Token boşaltmak için eski bağlamı düşür                                        Sohbet │
+│ ❯ /usage                       Bu oturumun token kullanımını göster                                           Sohbet │
+│   /fork                        Sohbeti yeni bir oturuma ayır                                                  Oturum │
+│   /resume    [id]              Kayıtlı bir oturuma devam et                                                   Oturum │
+│   /init                        Bu proje için AGENTS.md üret                                                    Proje │
+│   /exit                        Coded'dan çık                                                                  Sistem │
+│                                                                                                                      │
+│ ↑↓ gez · ⇥ argüman · ⏎ çalıştır · esc vazgeç                                                              11/15 · ↑↓ │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭ › Mesaj ─────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│/                                                                                                                     │
+│/ komutlar · @ dosya · ctrl+j satır                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+● Hazır │ workspace │ build │ ctx 0/64k ▱▱▱▱▱▱ │ / komutlar · @ dosya · Shift+Tab mod

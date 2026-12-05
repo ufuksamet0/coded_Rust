@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Coded
+Comment=An AI coding agent for your terminal and desktop
+Exec=coded-desktop
+Icon=coded
+Terminal=false
+Categories=Development;
+StartupWMClass=Coded

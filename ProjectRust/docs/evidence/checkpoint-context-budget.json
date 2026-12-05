@@ -1,0 +1,46 @@
+{
+  "agent_sha256": "66ae65822e8f3aa1f8769dcf5399b548080f9e742836280e2f0c11fd978341ad",
+  "cli_binary_sha256": "de0d4cb2044864cdf90abf2da759105f97a627416d017cafcdca756c9c7e4ab7",
+  "desktop_binary_sha256": "b5f2676486c59a8002e28f52bf38e09f083fa82143621d4cd696bd311f0704da",
+  "source_cases": 200,
+  "retention_cases": 120,
+  "tests": {
+    "default": 104,
+    "all_features": 105
+  },
+  "ignored_memory_workload": {
+    "default": 1,
+    "all_features": 1
+  },
+  "memory_workload_execution": "Explicitly passed in 3 fresh processes before and 3 after; context-memory-comparison.json",
+  "workspace_build": "PASS after cache recovery",
+  "all_target_all_feature_check": "PASS",
+  "all_target_all_feature_clippy": "PASS warnings denied",
+  "fmt": "PASS",
+  "pty_checks": {
+    "general": 37,
+    "permission": 20,
+    "transcript": 31
+  },
+  "headless_resume": {
+    "checks": 132,
+    "runs": 20,
+    "report": "context-cli-resume-results.json"
+  },
+  "immutable_pty_report": "context-pty-results.json",
+  "memory": "context-memory-comparison.json",
+  "cleanup": [
+    "context-owned-cleanup.json",
+    "context-unused-cache-inventory.json"
+  ],
+  "failed_build_logs": [
+    "context-build-enospc.log",
+    "context-build-final.log"
+  ],
+  "remaining": [
+    "Full original/Rust application and release/UI performance",
+    "Current release/platform/installer/native visual/accessibility gates",
+    "Other-target runtime and complete security/data constraints"
+  ],
+  "scope": "Current host core/CLI/widget validation; no full migration completion claim."
+}

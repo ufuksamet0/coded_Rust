@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 86,
+    "log": "transcript-default-complete.log"
+  },
+  "all_features_tests": {
+    "passed": 87,
+    "log": "transcript-all-feature-complete.log"
+  },
+  "source_oracles": {
+    "case_counts": {
+      "calls": 40,
+      "tools": 462,
+      "clips": 35,
+      "stripped": 7,
+      "durations": 16,
+      "elapsed": 16,
+      "animation": 10
+    },
+    "Rust_tests_added": 4,
+    "scope": "unchanged original summary/stats/duration/tool-item/detail/clipping/header/running helpers; selected styled cards, not full Ink frames or arbitrary JS Unicode/number equivalence"
+  },
+  "actual_pty": {
+    "general_checks": 37,
+    "permission_editor_checks": 20,
+    "transcript_checks": 16,
+    "reports": [
+      "rust-tui-pty.json",
+      "permission-pty.json",
+      "transcript-pty.json"
+    ],
+    "transcript_report_sha256": "00349d3697ff1d12af9373d23e223d2fe6f53172a597516f72765bc6f566498a",
+    "snapshots": [
+      "rust-transcript-compact.txt",
+      "rust-transcript-diff.txt",
+      "rust-transcript-error.txt",
+      "rust-transcript-light.txt",
+      "rust-transcript-messages.txt",
+      "rust-transcript-resume.txt",
+      "rust-transcript-running.txt",
+      "rust-transcript-verbose.txt"
+    ],
+    "binary_sha256": "926e5368896076a7b1877ccf5d2a35540def8150b8e87de62199b5ed64d01f08"
+  },
+  "intentional_repairs": [
+    "Chronological notices/errors remain between originating events instead of being rendered after all messages",
+    "Resumed cards retain actual saved diff/stats/duration omitted by original convertMessages; storage schema unchanged",
+    "UI history survives model-context compaction/configuration snapshots; explicit initial/resume/clear synchronizes with expected messages"
+  ],
+  "dependency_change": {
+    "chrono": "0.4.45 direct CLI edge, already locked/transitive through core",
+    "new_third_party_versions": false,
+    "graph": "transcript-chrono-graph.txt"
+  },
+  "host_checks": {
+    "workspace_build": "PASS",
+    "all_targets_all_features_check": "PASS",
+    "warnings_denied_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "source_sha256": {
+    "Cargo.lock": "67eed561c20d9a2bfc81e3dc2673eb65e8cc52934f0eef61b1883ef2b2a3a28e",
+    "crates/coded-cli/Cargo.toml": "baf63d00813e4c5e71d3f42311a6991e6ac1e06f5bb94bf2ac38c1b8345e42df",
+    "crates/coded-cli/src/tui/transcript.rs": "9c908463f90dcfccd6f2c66ae3cd10074720c4449a6f76465201e87d356f191c",
+    "crates/coded-cli/src/tui/mod.rs": "de8b3fedc9fb833332319481d43f191cfe88779df51f2970e65e53ce53935594",
+    "crates/coded-cli/src/tui/render.rs": "cb7ce61aad155499f6412f73b3ea190c9bc809fd44c99034ba2a24a188fd0635",
+    "crates/coded-cli/src/tui/usage.rs": "0c15ce0d6019d428e8e5934cec5c1becfbe28cde2c3f0ac126a272859485f27b",
+    "crates/coded-cli/src/tui/diff.rs": "b4e2b7ab7d77dbdf8c45fc6c3bba9945266372cc439371669c6bc308e2c4fdd6",
+    "crates/coded-cli/tests/transcript.rs": "680485d441425707e9a905e16619f6bdd101c1f9403a72dcde9b5a3771682214",
+    "crates/coded-cli/tests/transcript-fixtures.json": "daa4131b8cda358044ab17a4f41221b377ba14324092292407081d12ddfb0b5c",
+    "scripts/original-transcript-fixtures.ts": "92e8287371ca9da8ddd0ecebaf0f3100c9dadb3223ea23496ca8e1b34d65c908",
+    "scripts/verify_transcript_pty.py": "1254c4b177f5eb29146eba409eda4fd0c0b46b2e94705d707f373e007393b135",
+    "scripts/verify_permission_pty.py": "8f95410a82151064dac9e1002864f20b990b7cb435c0c8d19ea9534ce25397e8",
+    "scripts/verify_tui_pty.py": "4e17da21268ea6e0837dd9b1ad9d35d5696895d06c3aeda8ff74f288fa4a6ed8",
+    "scripts/native_smoke_server.py": "a89094c2baee302235ab486be8b1245b2a0acb171a5e443752426f73a981ccc1",
+    "scripts/pty_screen.py": "34a92c0b9b9ed157121695c290db20941888f2a409768af50ca9a73420d4ce83"
+  },
+  "original_sources_sha256": {
+    "packages/cli/src/tui/Transcript.tsx": "57fb89ddd7fef62821aae7f21305b7a9d97414b3d61ffe62bdfd523c3561601b",
+    "packages/cli/src/tui/App.tsx": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a",
+    "packages/cli/src/tui/types.ts": "345e54fd1405ea8fcf1cab1f3c5e88543f25e21b3ca718e854964805702e4595",
+    "packages/cli/src/tui/format.ts": "59888b2f6cd3321e76c6295d76b63c8145ce03689d8f623562609d4328bb9239",
+    "packages/cli/src/tui/theme.ts": "7f956e5f242415a1a516d5fdb07c1ad82710c693fde078302c27a86bfda59c26"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "926e5368896076a7b1877ccf5d2a35540def8150b8e87de62199b5ed64d01f08",
+    "target/debug/coded-desktop": "d5bc0a21ac8a2180a08e9717ef221b3e02ef8a7ed6b3843cf527d973d5b1c7bd"
+  },
+  "log_sha256": {
+    "transcript-build-complete.log": "961493ff70ac0527eef55ee6d5c7813faedd1b322d0135c0a1713117a2136b62",
+    "transcript-default-complete.log": "51e78870ec50da04c08a961583ffda882ef069023c2e8c95aa77ebfe2f31373e",
+    "transcript-all-feature-complete.log": "fddfc2e8d59ccd3e82aeff6c72011c5cf756a2b5d7c15993ae46055b565a3560",
+    "transcript-clippy-complete.log": "ace1a614002ddd4cfafa82cbea88d45525b343c13fb5c5afa706123460560a52",
+    "transcript-check-complete.log": "ff00311f8e6398c859a33ebdb15d2f17d3b898710110dc9f9fb7c37eb8e47f1d",
+    "transcript-general-complete.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609",
+    "transcript-permission-complete.log": "96cd6ce9e226a3aea4ac16fa7ac133a020a1a0be2af6818ac5e763bd3f228851",
+    "transcript-runtime-complete.log": "00349d3697ff1d12af9373d23e223d2fe6f53172a597516f72765bc6f566498a"
+  },
+  "resource_recovery": "transcript-artifact-cleanup.json",
+  "remaining": [
+    "Full Ink frame comparison and original item-based scroll windowing",
+    "Notice tones, recovery hints, full running/focus/keyboard/onboarding states",
+    "Lone UTF-16 and arbitrary JS Number/string conversion edges",
+    "Syntax language gaps and exact grammar/color parity",
+    "Native startup/full desktop gate, data/security/performance",
+    "Current release/platform/installers and license/minimum-OS verification"
+  ]
+}

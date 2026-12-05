@@ -1,0 +1,8 @@
+{
+  "bundle": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded Keyboard Gate 9f959764.app",
+  "bundle_id": "dev.coded.rust.keyboard-gate-9f959764",
+  "home": "/private/tmp/coded-keyboard-f95jzmfa",
+  "source_binary_sha256": "96ffbffb8822ded8fc0a8f0682192483b46b2841bcc96a3fb4b80e533177684f",
+  "signed_binary_sha256": "13b35bfa30eecc2c1d41e1b2569b59b2e1e002778f3b8c2824493ec36fa87fb0",
+  "scope": "Owned isolated local native keyboard test; no installer or distribution claim"
+}

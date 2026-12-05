@@ -1,0 +1,492 @@
+[
+  {
+    "id": "F001",
+    "name": "config layers",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Defaults then global, workspace, CODED_CONFIG, overrides, CODED_MODEL and CODED_THEME",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F002",
+    "name": "config validation",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Validate fields/ranges and retain errors with source path",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F003",
+    "name": "provider normalization",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Resolve env:/dollar secrets, aliases and base URL defaults",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F004",
+    "name": "provider connections",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Keys or explicit local opt-in; disabled takes precedence",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F005",
+    "name": "provider settings persistence",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Atomic restrictive global JSON updates, connect/disconnect and default model",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F006",
+    "name": "custom modes",
+    "source": "packages/core/src/config.ts",
+    "behavior": "Merge custom definitions with build/plan defaults",
+    "verification": "config contracts with isolated directories"
+  },
+  {
+    "id": "F007",
+    "name": "model references",
+    "source": "packages/core/src/models.ts",
+    "behavior": "Split first slash and infer bare Claude/GPT/Gemini/local names",
+    "verification": "catalog fixtures and HTTP contract server"
+  },
+  {
+    "id": "F008",
+    "name": "model catalog",
+    "source": "packages/core/src/models.ts",
+    "behavior": "Preserve all curated provider/model metadata plus custom models",
+    "verification": "catalog fixtures and HTTP contract server"
+  },
+  {
+    "id": "F009",
+    "name": "OpenRouter discovery",
+    "source": "packages/core/src/models.ts",
+    "behavior": "15s timeout, hourly cache, stale fallback, metadata mapping",
+    "verification": "catalog fixtures and HTTP contract server"
+  },
+  {
+    "id": "F010",
+    "name": "OpenAI streaming",
+    "source": "packages/core/src/providers/openai.ts",
+    "behavior": "Chat completions, fragmented tool arguments, reasoning parameters, usage fallback",
+    "verification": "local HTTP stream contracts and optional live validation"
+  },
+  {
+    "id": "F011",
+    "name": "Anthropic streaming",
+    "source": "packages/core/src/providers/anthropic.ts",
+    "behavior": "Messages blocks, tool-use/result conversion and stream usage",
+    "verification": "local HTTP stream contracts and optional live validation"
+  },
+  {
+    "id": "F012",
+    "name": "Google streaming",
+    "source": "packages/core/src/providers/google.ts",
+    "behavior": "Gemini contents, function calls/responses, schema filtering and blocked prompts",
+    "verification": "local HTTP stream contracts and optional live validation"
+  },
+  {
+    "id": "F013",
+    "name": "HTTP errors and SSE",
+    "source": "packages/core/src/providers/http.ts",
+    "behavior": "Auth/rate/server errors; CRLF, multi-line data and fragmented UTF-8",
+    "verification": "local HTTP stream contracts and optional live validation"
+  },
+  {
+    "id": "F014",
+    "name": "turn lifecycle",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "Single active run; text/tool events, empty response and max-step errors",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F015",
+    "name": "tool feedback",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "Sequential tool execution, call deduplication, malformed/unknown calls",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F016",
+    "name": "context budgeting",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "80% context budget, old payload compression, no orphan results",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F017",
+    "name": "usage and reset",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "Cumulative max-per-request usage, reset and retain-recent",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F018",
+    "name": "system prompt",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "Environment, git, project entries and instruction files",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F019",
+    "name": "cancellation",
+    "source": "packages/core/src/agent/agent.ts",
+    "behavior": "Abort stream/tools/permissions and restore idle",
+    "verification": "agent integration and cancellation tests"
+  },
+  {
+    "id": "F020",
+    "name": "permission precedence",
+    "source": "packages/core/src/permissions.ts",
+    "behavior": "Config deny, mode availability, config/auto allow, category policy, session grant, explicit flags",
+    "verification": "decision table regression tests"
+  },
+  {
+    "id": "F021",
+    "name": "permission preview",
+    "source": "packages/core/src/permissions.ts",
+    "behavior": "Summaries/diffs/warnings and preview failure fallback",
+    "verification": "decision table regression tests"
+  },
+  {
+    "id": "F022",
+    "name": "session approvals",
+    "source": "packages/core/src/permissions.ts",
+    "behavior": "Allow once, always per tool, deny; clear session approvals",
+    "verification": "decision table regression tests"
+  },
+  {
+    "id": "F023",
+    "name": "workspace path safety",
+    "source": "packages/core/src/utils/paths.ts",
+    "behavior": "Reject traversal and symlinks escaping workspace including nonexisting descendants",
+    "verification": "roundtrip fixtures and path attacks"
+  },
+  {
+    "id": "F024",
+    "name": "session identity",
+    "source": "packages/core/src/agent/session.ts",
+    "behavior": "Original UTF-16 signed hash and sanitized session identifiers",
+    "verification": "roundtrip fixtures and path attacks"
+  },
+  {
+    "id": "F025",
+    "name": "session persistence",
+    "source": "packages/core/src/agent/session.ts",
+    "behavior": "Read/list/save/latest/delete/fork, atomic JSON and sorting",
+    "verification": "roundtrip fixtures and path attacks"
+  },
+  {
+    "id": "F026",
+    "name": "session metadata",
+    "source": "packages/core/src/agent/session.ts",
+    "behavior": "Timestamps, title, parent ID and cumulative usage",
+    "verification": "roundtrip fixtures and path attacks"
+  },
+  {
+    "id": "F027",
+    "name": "read_file",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "Numbered lines, offsets, limits, binary and 2MB checks",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F028",
+    "name": "list_dir",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "Sorted depth-limited tree and 300-entry cap",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F029",
+    "name": "glob",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "Ignore patterns, no symlink following, sorted 200 results",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F030",
+    "name": "grep",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "ripgrep path, case/glob/max-results and fallback regex scan",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F031",
+    "name": "write_file",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "Create/overwrite, size limits and diff metadata",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F032",
+    "name": "edit_file",
+    "source": "packages/core/src/tools/fs.ts",
+    "behavior": "Exact unique replacement or replace_all with previews",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F033",
+    "name": "run_command",
+    "source": "packages/core/src/tools/shell.ts",
+    "behavior": "Shell flags/environment, bounded output, timeout and process-tree cancellation",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F034",
+    "name": "diff generation",
+    "source": "packages/core/src/utils/diff.ts",
+    "behavior": "Prefix/suffix/LCS, bounded large rewrites and unified hunks",
+    "verification": "isolated filesystem/process tests and differential fixtures"
+  },
+  {
+    "id": "F035",
+    "name": "CLI arguments",
+    "source": "packages/cli/src/args.ts",
+    "behavior": "All flags, aliases, equals syntax, positional prompt and unknown-option errors",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F036",
+    "name": "CLI utility commands",
+    "source": "packages/cli/src/index.ts",
+    "behavior": "help/version/init/models/doctor and exit status",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F037",
+    "name": "CLI input routing",
+    "source": "packages/cli/src/index.ts",
+    "behavior": "TTY detection, piped input joining, explicit print and initial interactive prompt",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F038",
+    "name": "headless text",
+    "source": "packages/cli/src/headless.ts",
+    "behavior": "Streaming stdout and progress stderr",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F039",
+    "name": "headless NDJSON",
+    "source": "packages/cli/src/headless.ts",
+    "behavior": "Event names/payloads, final usage/messages and interrupt exit 130",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F040",
+    "name": "CLI resume",
+    "source": "packages/cli/src/index.ts",
+    "behavior": "Explicit ID, latest/continue and graceful load errors",
+    "verification": "binary contract tests and original comparison"
+  },
+  {
+    "id": "F041",
+    "name": "TUI dashboard",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Fixed header/transcript/input/status with right rail >=104x26",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F042",
+    "name": "TUI responsive layout",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Height windowing, scroll offsets and resize reset",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F043",
+    "name": "TUI editor",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Multiline, cursor movement, word/line deletion and history",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F044",
+    "name": "TUI completions",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Fuzzy Turkish slash palette, recent ranking and @file preview",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F045",
+    "name": "TUI slash commands",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "help/mode/model/providers/keys/theme/verbose/clear/compact/usage/fork/sessions/resume/init/exit",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F046",
+    "name": "TUI permission UI",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "y/a/n, expanded diff, scrolling, editor review and typed dangerous confirmation",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F047",
+    "name": "TUI transcript",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Timestamp cards, tool summaries, duration/diff/output expansion",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F048",
+    "name": "TUI Markdown",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Fences/highlight, inline styles, tables/tasks/quotes/rules",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F049",
+    "name": "TUI dashboard data",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Real project/dependencies/git and sampled CPU/RAM/RSS",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F050",
+    "name": "TUI keybindings",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Ctrl+C/L/P/D, Shift+Tab, Alt+D/2/3/4, page and ctrl-arrow scrolling",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F051",
+    "name": "TUI usage",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Token rate, context bar, cost estimates and per-turn sparkline",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F052",
+    "name": "TUI onboarding",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Provider/key/local endpoint/model setup and auth recovery",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F053",
+    "name": "TUI themes",
+    "source": "packages/cli/src/tui/App.tsx",
+    "behavior": "Persist dark/light; original auto behaves as dark",
+    "verification": "PTY, screenshots and interaction recordings"
+  },
+  {
+    "id": "F054",
+    "name": "desktop welcome",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Open/create workspace, recent five and keyboard shortcuts",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F055",
+    "name": "desktop window state",
+    "source": "packages/desktop/src/main/index.ts",
+    "behavior": "Bounds/maximization persistence, macOS activation/close behavior",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F056",
+    "name": "desktop recents",
+    "source": "packages/desktop/src/main/index.ts",
+    "behavior": "Normalize, deduplicate and retain ten workspaces",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F057",
+    "name": "desktop sidebar",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Workspace/model/mode, sessions and settings actions",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F058",
+    "name": "desktop transcript",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Messages, streaming, tool output 8/300, diffs and word highlights",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F059",
+    "name": "desktop composer",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Multiline history/slash completion, disabled states and 100-history cap",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F060",
+    "name": "desktop permission",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Deny/once/always, summary/reason/warning and diff",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F061",
+    "name": "desktop model picker",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Connected providers, tabs/search, counts/loading/empty/error",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F062",
+    "name": "desktop mode picker",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Built-in and custom modes with active indication",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F063",
+    "name": "desktop sessions",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Session list/load/resume and errors",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F064",
+    "name": "desktop settings",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Provider connect/disconnect, key visibility, endpoint, themes and advanced info",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F065",
+    "name": "desktop status",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "Mode/model, state, tok/s, context bar and last tool",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F066",
+    "name": "desktop style",
+    "source": "packages/desktop/src/renderer/App.tsx",
+    "behavior": "280px sidebar, palette/fonts/spacing, modal sizing/transitions and light theme",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F067",
+    "name": "desktop native bridges",
+    "source": "packages/desktop/src/main/index.ts",
+    "behavior": "File dialogs, external URLs, filesystem/process operations and encryption hooks",
+    "verification": "native runtime + screenshot/keyboard/accessibility tests"
+  },
+  {
+    "id": "F068",
+    "name": "cross-platform packages",
+    "source": "packages/desktop/package.json",
+    "behavior": "macOS x64/arm64 DMG, Windows x64/ia32 NSIS, Linux x64/arm64 AppImage",
+    "verification": "target builds/install smoke and baseline hash verification"
+  },
+  {
+    "id": "F069",
+    "name": "release documentation",
+    "source": "README.md",
+    "behavior": "Build/run/install/test/migrate/rollback/troubleshoot and final evidence",
+    "verification": "target builds/install smoke and baseline hash verification"
+  },
+  {
+    "id": "F070",
+    "name": "source preservation",
+    "source": "README.md",
+    "behavior": "No original file changes including preexisting dirty/untracked changes",
+    "verification": "target builds/install smoke and baseline hash verification"
+  }
+]

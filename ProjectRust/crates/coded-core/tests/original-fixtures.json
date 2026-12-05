@@ -1,0 +1,1008 @@
+{
+  "projectKeysWindows": [
+    {
+      "input": "/tmp/project",
+      "output": "project-h3q4q6"
+    },
+    {
+      "input": "/tmp/proje-İstanbul",
+      "output": "proje--stanbul-j30061"
+    },
+    {
+      "input": "/tmp/😀",
+      "output": "---ytd1h2"
+    },
+    {
+      "input": "/",
+      "output": "project-1b"
+    },
+    {
+      "input": "/tmp/a b",
+      "output": "a-b-eq7elg"
+    },
+    {
+      "input": "C:\\Users\\User\\project",
+      "output": "project-y7nww1"
+    },
+    {
+      "input": ".",
+      "output": ".-1a"
+    },
+    {
+      "input": "..",
+      "output": "..-14w"
+    },
+    {
+      "input": "/tmp/project/.",
+      "output": ".-sbjh1r"
+    },
+    {
+      "input": "/tmp/project/..",
+      "output": "..-pkf0rn"
+    },
+    {
+      "input": "C:\\",
+      "output": "project-1f51"
+    },
+    {
+      "input": "C:relative",
+      "output": "relative-s7n12b"
+    },
+    {
+      "input": "\\\\server\\share\\project\\",
+      "output": "project-cx1l3b"
+    },
+    {
+      "input": "C:\\proje-😀\\",
+      "output": "proje----oae4bz"
+    }
+  ],
+  "openRouterModels": [
+    {
+      "input": {
+        "id": "vendor/CODER",
+        "name": "Coder",
+        "context_length": 1,
+        "top_provider": {
+          "context_length": 65536,
+          "max_completion_tokens": 8192
+        }
+      },
+      "output": {
+        "id": "vendor/CODER",
+        "label": "Coder",
+        "contextWindow": 65536,
+        "maxOutput": 8192,
+        "recommended": true
+      }
+    },
+    {
+      "input": {
+        "id": "vendor/plain",
+        "name": "Plain",
+        "context_length": 32000,
+        "top_provider": null
+      },
+      "output": {
+        "id": "vendor/plain",
+        "label": "Plain",
+        "contextWindow": 32000,
+        "recommended": false
+      }
+    },
+    {
+      "input": {
+        "id": "vendor/zero",
+        "name": "Zero",
+        "context_length": 99,
+        "top_provider": {
+          "context_length": 0,
+          "max_completion_tokens": 0
+        }
+      },
+      "output": {
+        "id": "vendor/zero",
+        "label": "Zero",
+        "contextWindow": 0,
+        "maxOutput": 0,
+        "recommended": false
+      }
+    },
+    {
+      "input": {
+        "id": "vendor/fallback",
+        "name": "Fallback"
+      },
+      "output": {
+        "id": "vendor/fallback",
+        "label": "Fallback",
+        "contextWindow": 128000,
+        "recommended": false
+      }
+    }
+  ],
+  "projectKeys": [
+    {
+      "input": "/tmp/project",
+      "output": "project-h3q4q6"
+    },
+    {
+      "input": "/tmp/proje-İstanbul",
+      "output": "proje--stanbul-j30061"
+    },
+    {
+      "input": "/tmp/😀",
+      "output": "---ytd1h2"
+    },
+    {
+      "input": "/",
+      "output": "project-1b"
+    },
+    {
+      "input": "/tmp/a b",
+      "output": "a-b-eq7elg"
+    },
+    {
+      "input": "C:\\Users\\User\\project",
+      "output": "C--Users-User-project-y7nww1"
+    },
+    {
+      "input": ".",
+      "output": ".-1a"
+    },
+    {
+      "input": "..",
+      "output": "..-14w"
+    },
+    {
+      "input": "/tmp/project/.",
+      "output": ".-sbjh1r"
+    },
+    {
+      "input": "/tmp/project/..",
+      "output": "..-pkf0rn"
+    },
+    {
+      "input": "C:\\",
+      "output": "C---1f51"
+    },
+    {
+      "input": "C:relative",
+      "output": "C-relative-s7n12b"
+    },
+    {
+      "input": "\\\\server\\share\\project\\",
+      "output": "--server-share-project--cx1l3b"
+    },
+    {
+      "input": "C:\\proje-😀\\",
+      "output": "C--proje-----oae4bz"
+    }
+  ],
+  "titles": [
+    {
+      "input": "",
+      "output": "Untitled session"
+    },
+    {
+      "input": "  hello\n\t world  ",
+      "output": "hello world"
+    },
+    {
+      "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "output": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…"
+    },
+    {
+      "input": "İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 ",
+      "output": "İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İstanbul 😀 İ…"
+    }
+  ],
+  "modelRefs": [
+    {
+      "input": "openrouter/anthropic/claude-sonnet-4.5",
+      "output": {
+        "provider": "openrouter",
+        "model": "anthropic/claude-sonnet-4.5"
+      }
+    },
+    {
+      "input": "claude-test",
+      "output": {
+        "provider": "anthropic",
+        "model": "claude-test"
+      }
+    },
+    {
+      "input": "gpt-5",
+      "output": {
+        "provider": "openai",
+        "model": "gpt-5"
+      }
+    },
+    {
+      "input": "gemini-2.5-pro",
+      "output": {
+        "provider": "google",
+        "model": "gemini-2.5-pro"
+      }
+    },
+    {
+      "input": "qwen:7b",
+      "output": {
+        "provider": "local",
+        "model": "qwen:7b"
+      }
+    },
+    {
+      "input": "/test",
+      "output": {
+        "provider": "local",
+        "model": "/test"
+      }
+    },
+    {
+      "input": "",
+      "output": {
+        "provider": "local",
+        "model": ""
+      }
+    }
+  ],
+  "diffs": [
+    {
+      "before": "a\nb\nc",
+      "after": "a\nB\nc",
+      "lines": [
+        {
+          "type": " ",
+          "text": "a",
+          "oldLine": 1,
+          "newLine": 1
+        },
+        {
+          "type": "-",
+          "text": "b",
+          "oldLine": 2
+        },
+        {
+          "type": "+",
+          "text": "B",
+          "newLine": 2
+        },
+        {
+          "type": " ",
+          "text": "c",
+          "oldLine": 3,
+          "newLine": 3
+        }
+      ],
+      "stat": {
+        "added": 1,
+        "removed": 1
+      },
+      "unified": "--- a\n+++ b\n@@ -1,3 +1,3 @@\n a\n-b\n+B\n c"
+    },
+    {
+      "before": "",
+      "after": "hello\nworld\n",
+      "lines": [
+        {
+          "type": "+",
+          "text": "hello",
+          "newLine": 1
+        },
+        {
+          "type": "+",
+          "text": "world",
+          "newLine": 2
+        }
+      ],
+      "stat": {
+        "added": 2,
+        "removed": 0
+      },
+      "unified": "--- a\n+++ b\n@@ -0,0 +1,2 @@\n+hello\n+world"
+    },
+    {
+      "before": "a\r\nb\n",
+      "after": "a\nb",
+      "lines": [
+        {
+          "type": " ",
+          "text": "a",
+          "oldLine": 1,
+          "newLine": 1
+        },
+        {
+          "type": " ",
+          "text": "b",
+          "oldLine": 2,
+          "newLine": 2
+        }
+      ],
+      "stat": {
+        "added": 0,
+        "removed": 0
+      },
+      "unified": "--- a\n+++ b"
+    },
+    {
+      "before": "a\nb",
+      "after": "",
+      "lines": [
+        {
+          "type": "-",
+          "text": "a",
+          "oldLine": 1
+        },
+        {
+          "type": "-",
+          "text": "b",
+          "oldLine": 2
+        }
+      ],
+      "stat": {
+        "added": 0,
+        "removed": 2
+      },
+      "unified": "--- a\n+++ b\n@@ -1,2 +0,0 @@\n-a\n-b"
+    },
+    {
+      "before": "a\nb\na",
+      "after": "b\na\nb",
+      "lines": [
+        {
+          "type": "-",
+          "text": "a",
+          "oldLine": 1
+        },
+        {
+          "type": " ",
+          "text": "b",
+          "oldLine": 2,
+          "newLine": 1
+        },
+        {
+          "type": " ",
+          "text": "a",
+          "oldLine": 3,
+          "newLine": 2
+        },
+        {
+          "type": "+",
+          "text": "b",
+          "newLine": 3
+        }
+      ],
+      "stat": {
+        "added": 1,
+        "removed": 1
+      },
+      "unified": "--- a\n+++ b\n@@ -1,3 +1,3 @@\n-a\n b\n a\n+b"
+    }
+  ],
+  "providerIds": [
+    "anthropic",
+    "openai",
+    "google",
+    "openrouter",
+    "meta",
+    "deepseek",
+    "xai",
+    "groq",
+    "mistral",
+    "together",
+    "cerebras",
+    "fireworks",
+    "perplexity",
+    "cohere",
+    "moonshot",
+    "zai",
+    "dashscope",
+    "ai21",
+    "sambanova",
+    "nebius",
+    "novita",
+    "hyperbolic",
+    "nvidia",
+    "github",
+    "local"
+  ],
+  "models": [
+    {
+      "id": "claude-opus-4-1",
+      "label": "Claude Opus 4.1",
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "anthropic"
+    },
+    {
+      "id": "claude-sonnet-4-5",
+      "label": "Claude Sonnet 4.5",
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "anthropic"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "label": "Claude Haiku 4.5",
+      "contextWindow": 200000,
+      "maxOutput": 16000,
+      "provider": "anthropic"
+    },
+    {
+      "id": "claude-3-7-sonnet-latest",
+      "label": "Claude 3.7 Sonnet",
+      "contextWindow": 200000,
+      "maxOutput": 16000,
+      "provider": "anthropic"
+    },
+    {
+      "id": "claude-3-5-haiku-latest",
+      "label": "Claude 3.5 Haiku",
+      "contextWindow": 200000,
+      "maxOutput": 8192,
+      "provider": "anthropic"
+    },
+    {
+      "id": "gpt-5",
+      "label": "GPT-5",
+      "contextWindow": 400000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openai"
+    },
+    {
+      "id": "gpt-5-codex",
+      "label": "GPT-5 Codex",
+      "contextWindow": 400000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openai"
+    },
+    {
+      "id": "gpt-5-mini",
+      "label": "GPT-5 mini",
+      "contextWindow": 400000,
+      "maxOutput": 16000,
+      "provider": "openai"
+    },
+    {
+      "id": "gpt-4.1",
+      "label": "GPT-4.1",
+      "contextWindow": 1000000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openai"
+    },
+    {
+      "id": "gpt-4.1-mini",
+      "label": "GPT-4.1 mini",
+      "contextWindow": 1000000,
+      "maxOutput": 16000,
+      "provider": "openai"
+    },
+    {
+      "id": "o4-mini",
+      "label": "o4-mini",
+      "contextWindow": 200000,
+      "maxOutput": 16000,
+      "provider": "openai"
+    },
+    {
+      "id": "gpt-4o",
+      "label": "GPT-4o",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "provider": "openai"
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro",
+      "contextWindow": 1000000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "google"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "label": "Gemini 2.5 Flash",
+      "contextWindow": 1000000,
+      "maxOutput": 16000,
+      "provider": "google"
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "label": "Gemini 2.0 Flash",
+      "contextWindow": 1000000,
+      "maxOutput": 8192,
+      "provider": "google"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "label": "Claude Sonnet 4.5",
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openrouter"
+    },
+    {
+      "id": "anthropic/claude-opus-4.1",
+      "label": "Claude Opus 4.1",
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "openai/gpt-5",
+      "label": "GPT-5",
+      "contextWindow": 400000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openrouter"
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "label": "GPT-4.1",
+      "contextWindow": 1000000,
+      "maxOutput": 32000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "google/gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro",
+      "contextWindow": 1000000,
+      "maxOutput": 32000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "label": "DeepSeek V3.1",
+      "contextWindow": 128000,
+      "maxOutput": 16000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "qwen/qwen3-coder",
+      "label": "Qwen3 Coder",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "openrouter"
+    },
+    {
+      "id": "x-ai/grok-code-fast-1",
+      "label": "Grok Code Fast 1",
+      "contextWindow": 256000,
+      "maxOutput": 32000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "moonshotai/kimi-k2",
+      "label": "Kimi K2",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "openrouter"
+    },
+    {
+      "id": "muse-spark-1.3-contributor",
+      "label": "Muse Spark 1.3 Contributor",
+      "contextWindow": 128000,
+      "recommended": true,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-spark-1.3",
+      "label": "Muse Spark 1.3",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-spark-1.2-contributor",
+      "label": "Muse Spark 1.2 Contributor",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-spark-1.2",
+      "label": "Muse Spark 1.2",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-spark-1.1",
+      "label": "Muse Spark 1.1",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-ember-1.0",
+      "label": "Muse Ember 1.0",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "muse-wonder-1.0",
+      "label": "Muse Wonder 1.0",
+      "contextWindow": 128000,
+      "provider": "meta"
+    },
+    {
+      "id": "deepseek-chat",
+      "label": "DeepSeek Chat",
+      "contextWindow": 128000,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "deepseek"
+    },
+    {
+      "id": "deepseek-reasoner",
+      "label": "DeepSeek Reasoner",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "provider": "deepseek"
+    },
+    {
+      "id": "grok-4",
+      "label": "Grok 4",
+      "contextWindow": 256000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "xai"
+    },
+    {
+      "id": "grok-3",
+      "label": "Grok 3",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "xai"
+    },
+    {
+      "id": "grok-code-fast-1",
+      "label": "Grok Code Fast 1",
+      "contextWindow": 256000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "xai"
+    },
+    {
+      "id": "llama-3.3-70b-versatile",
+      "label": "Llama 3.3 70B",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "recommended": true,
+      "provider": "groq"
+    },
+    {
+      "id": "llama-3.1-8b-instant",
+      "label": "Llama 3.1 8B",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "provider": "groq"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "label": "GPT-OSS 120B",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "recommended": true,
+      "provider": "groq"
+    },
+    {
+      "id": "moonshotai/kimi-k2-instruct",
+      "label": "Kimi K2 Instruct",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "provider": "groq"
+    },
+    {
+      "id": "qwen/qwen3-32b",
+      "label": "Qwen3 32B",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "provider": "groq"
+    },
+    {
+      "id": "mistral-large-latest",
+      "label": "Mistral Large",
+      "contextWindow": 131072,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "mistral"
+    },
+    {
+      "id": "mistral-medium-latest",
+      "label": "Mistral Medium",
+      "contextWindow": 131072,
+      "maxOutput": 32000,
+      "provider": "mistral"
+    },
+    {
+      "id": "codestral-latest",
+      "label": "Codestral",
+      "contextWindow": 256000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "mistral"
+    },
+    {
+      "id": "devstral-medium-latest",
+      "label": "Devstral Medium",
+      "contextWindow": 131072,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "mistral"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "label": "Qwen3 Coder 480B",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "together"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "label": "DeepSeek V3",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "together"
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "label": "Llama 3.3 70B Turbo",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "together"
+    },
+    {
+      "id": "llama-3.3-70b",
+      "label": "Llama 3.3 70B",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "recommended": true,
+      "provider": "cerebras"
+    },
+    {
+      "id": "qwen-3-32b",
+      "label": "Qwen3 32B",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "provider": "cerebras"
+    },
+    {
+      "id": "gpt-oss-120b",
+      "label": "GPT-OSS 120B",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "recommended": true,
+      "provider": "cerebras"
+    },
+    {
+      "id": "accounts/fireworks/models/deepseek-v3",
+      "label": "DeepSeek V3",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "fireworks"
+    },
+    {
+      "id": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+      "label": "Llama 3.3 70B",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "fireworks"
+    },
+    {
+      "id": "sonar-pro",
+      "label": "Sonar Pro",
+      "contextWindow": 200000,
+      "maxOutput": 8192,
+      "recommended": true,
+      "provider": "perplexity"
+    },
+    {
+      "id": "sonar-reasoning-pro",
+      "label": "Sonar Reasoning Pro",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "provider": "perplexity"
+    },
+    {
+      "id": "command-a-03-2025",
+      "label": "Command A",
+      "contextWindow": 256000,
+      "maxOutput": 8192,
+      "recommended": true,
+      "provider": "cohere"
+    },
+    {
+      "id": "command-r-plus-08-2024",
+      "label": "Command R+",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "provider": "cohere"
+    },
+    {
+      "id": "kimi-k2-0711-preview",
+      "label": "Kimi K2",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "moonshot"
+    },
+    {
+      "id": "moonshot-v1-128k",
+      "label": "Moonshot 128K",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "provider": "moonshot"
+    },
+    {
+      "id": "glm-4.6",
+      "label": "GLM-4.6",
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "zai"
+    },
+    {
+      "id": "glm-4.5",
+      "label": "GLM-4.5",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "zai"
+    },
+    {
+      "id": "qwen3-coder-plus",
+      "label": "Qwen3 Coder Plus",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "dashscope"
+    },
+    {
+      "id": "qwen-max",
+      "label": "Qwen Max",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "provider": "dashscope"
+    },
+    {
+      "id": "jamba-large-1.7",
+      "label": "Jamba Large 1.7",
+      "contextWindow": 256000,
+      "maxOutput": 8192,
+      "recommended": true,
+      "provider": "ai21"
+    },
+    {
+      "id": "jamba-mini-1.7",
+      "label": "Jamba Mini 1.7",
+      "contextWindow": 256000,
+      "maxOutput": 8192,
+      "provider": "ai21"
+    },
+    {
+      "id": "Meta-Llama-3.3-70B-Instruct",
+      "label": "Llama 3.3 70B",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "sambanova"
+    },
+    {
+      "id": "DeepSeek-R1",
+      "label": "DeepSeek R1",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "sambanova"
+    },
+    {
+      "id": "Qwen/Qwen3-235B-A22B",
+      "label": "Qwen3 235B",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "nebius"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3-0324",
+      "label": "DeepSeek V3",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "nebius"
+    },
+    {
+      "id": "deepseek/deepseek-v3.1",
+      "label": "DeepSeek V3.1",
+      "contextWindow": 128000,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "novita"
+    },
+    {
+      "id": "qwen/qwen3-coder-480b-a35b-instruct",
+      "label": "Qwen3 Coder 480B",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "provider": "novita"
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "label": "Qwen3 Coder 480B",
+      "contextWindow": 262144,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "hyperbolic"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "label": "DeepSeek V3",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "hyperbolic"
+    },
+    {
+      "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+      "label": "Nemotron Super 49B",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "recommended": true,
+      "provider": "nvidia"
+    },
+    {
+      "id": "deepseek-ai/deepseek-r1",
+      "label": "DeepSeek R1",
+      "contextWindow": 131072,
+      "maxOutput": 16000,
+      "provider": "nvidia"
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "label": "GPT-4.1",
+      "contextWindow": 1000000,
+      "maxOutput": 32000,
+      "recommended": true,
+      "provider": "github"
+    },
+    {
+      "id": "meta/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "label": "Llama 4 Maverick",
+      "contextWindow": 128000,
+      "maxOutput": 16000,
+      "provider": "github"
+    },
+    {
+      "id": "qwen2.5-coder:32b",
+      "label": "Qwen2.5 Coder 32B",
+      "contextWindow": 32768,
+      "recommended": true,
+      "provider": "local",
+      "local": true
+    },
+    {
+      "id": "qwen2.5-coder:7b",
+      "label": "Qwen2.5 Coder 7B",
+      "contextWindow": 32768,
+      "provider": "local",
+      "local": true
+    },
+    {
+      "id": "llama3.3:70b",
+      "label": "Llama 3.3 70B",
+      "contextWindow": 131072,
+      "provider": "local",
+      "local": true
+    },
+    {
+      "id": "deepseek-coder-v2:16b",
+      "label": "DeepSeek Coder V2 16B",
+      "contextWindow": 131072,
+      "provider": "local",
+      "local": true
+    }
+  ]
+}

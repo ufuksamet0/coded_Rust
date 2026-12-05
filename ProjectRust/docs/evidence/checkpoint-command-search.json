@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 67,
+    "log": "command-search-workspace-tests.log"
+  },
+  "all_features_tests": {
+    "passed": 68,
+    "log": "command-search-all-features-tests.log"
+  },
+  "command_search": {
+    "commands": 15,
+    "queries": 675,
+    "incremental_recency_phases": 3,
+    "ordered_comparisons": 2025,
+    "result": "PASS",
+    "original_fuse_version": "7.5.0",
+    "scope": "fixed original registry and captured queries; no arbitrary Fuse replacement claim"
+  },
+  "actual_pty": {
+    "result": "PASS",
+    "checks": 21,
+    "report": "rust-tui-pty.json",
+    "selected_row_snapshot": "rust-tui-command-search.txt",
+    "binary_sha256": "7945fc4c3bee9242233d02ff82faed2e25d13d00b8bdc536542c84110a71e4d1"
+  },
+  "check": {
+    "result": "PASS",
+    "log": "command-search-check.log",
+    "scope": "host all Cargo targets/all features"
+  },
+  "clippy": {
+    "result": "PASS",
+    "log": "command-search-clippy.log",
+    "warnings": "denied"
+  },
+  "fmt": "PASS",
+  "python_syntax": "PASS",
+  "default_workspace_build": {
+    "result": "PASS",
+    "log": "command-search-current-build.log"
+  },
+  "source_sha256": {
+    "crates/coded-cli/src/tui/commands.rs": "b14bb951fac5396147db2e57be49003eac1fcbf0ee971397df56d8149059191e",
+    "crates/coded-cli/src/tui/mod.rs": "3e5fc4f7c566ef1541b94e3f5f45c85f01b431ffcb059e4c16df6464699198f4",
+    "crates/coded-cli/src/tui/render.rs": "3f93d6628b2e0f49d78296ee532d8c09bd256a5962caf6b5eaa0b14fd7c9ba1c",
+    "crates/coded-cli/tests/command_search.rs": "bb7fb12064d691447af0f4fd763e3bdf093395abe8261756e85a6f720a6434c0",
+    "crates/coded-cli/tests/command-fixtures.json": "fc89a398bf397d30c91945e50719eafede8f804da44a087b94565dbf1691c56f",
+    "scripts/original-command-fixtures.ts": "511eaf03c80980b095d6c9c36f5501ca7908fc043a7e31e44065b281a68b9438",
+    "scripts/verify_tui_pty.py": "298046ebdb9cd915462917b8f7da76750f45c5a13be721a0515f917d4f4900d3"
+  },
+  "original_command_source_sha256": "c0f3e0fa746e1fc80c281370176e3cef73314af5b61195897ebc4f4354f6f18b",
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "7945fc4c3bee9242233d02ff82faed2e25d13d00b8bdc536542c84110a71e4d1",
+    "target/debug/coded-desktop": "089537c63fecedc780c92a7b0bdf4f134b0f859b0f6a923a48046559347597d4"
+  },
+  "headless_resume_comparison": "cli-resume-cross-process.json: preceding binary, unchanged main/headless source; 20 runs/132 checks; intentional original history/usage defect repair",
+  "remaining": [
+    "adaptive command palette layout, argument/category/no-result rendering and @file preview/ignore",
+    "full TUI Markdown/layout/metrics/key/focus/permissions coverage",
+    "native startup obstruction and full early desktop gate",
+    "remaining data/schema/security/performance work",
+    "platform/package/license requirements"
+  ],
+  "live_owned_handles": "none; tests, PTY and loopback server stopped"
+}

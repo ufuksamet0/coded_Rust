@@ -40,6 +40,23 @@ export const SLASH_COMMANDS: SlashCommand[] = [
     keywords: ['sağlayıcı', 'provider', 'gpt', 'claude', 'gemini', 'deepseek', 'openrouter'],
   },
   {
+    name: 'providers',
+    description: 'Sağlayıcıları listele, bağla veya bağlantıyı kes',
+    category: 'Model',
+    keywords: [
+      'sağlayıcı',
+      'saglayici',
+      'provider',
+      'bağla',
+      'bagla',
+      'bağlantı',
+      'api',
+      'anahtar',
+      'ollama',
+      'yerel',
+    ],
+  },
+  {
     name: 'keys',
     description: 'API anahtarı ekle veya değiştir',
     category: 'Model',

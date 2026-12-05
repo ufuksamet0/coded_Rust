@@ -1,0 +1,1469 @@
+{
+  "source": "packages/desktop/src/renderer/components/InputArea.tsx",
+  "sha256": "21cd5118063090872a545cba8c7fd288b2aacbe69db052179f6a2cba2b163227",
+  "cases": [
+    {
+      "text": "/",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/h",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/h",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/h",
+      "cursorChars": 2,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/HE",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/HE",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/HE",
+      "cursorChars": 2,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/HE",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 3,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 5,
+      "choices": [
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 6,
+      "choices": [
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 7,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 8,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 9,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 10,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 11,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 12,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "hi /mo suffix",
+      "cursorChars": 13,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 5,
+      "choices": [
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 6,
+      "choices": [
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 7,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 8,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 9,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 10,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "😀 /cle tail",
+      "cursorChars": 11,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 3,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 5,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "abc/@h",
+      "cursorChars": 6,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "@foo",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "@foo",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "@foo",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "@foo",
+      "cursorChars": 3,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "@foo",
+      "cursorChars": 4,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 2,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 5,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/help ",
+      "cursorChars": 6,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 3,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 4,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 5,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 6,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 7,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/foo-bar",
+      "cursorChars": 8,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "x\n/re",
+      "cursorChars": 5,
+      "choices": [
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/_",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/_",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/_",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/é",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/é",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/é",
+      "cursorChars": 2,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x//c",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x//c",
+      "cursorChars": 1,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "x//c",
+      "cursorChars": 2,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "x//c",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "x//c",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 0,
+      "choices": [],
+      "show": false
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 1,
+      "choices": [
+        {
+          "label": "/help",
+          "detail": "Show help",
+          "insert": "/help "
+        },
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        },
+        {
+          "label": "/keys",
+          "detail": "Manage API keys",
+          "insert": "/keys "
+        },
+        {
+          "label": "/clear",
+          "detail": "Clear conversation",
+          "insert": "/clear "
+        },
+        {
+          "label": "/compact",
+          "detail": "Compact context",
+          "insert": "/compact "
+        },
+        {
+          "label": "/init",
+          "detail": "Write AGENTS.md",
+          "insert": "/init "
+        },
+        {
+          "label": "/sessions",
+          "detail": "List sessions",
+          "insert": "/sessions "
+        },
+        {
+          "label": "/resume",
+          "detail": "Resume session",
+          "insert": "/resume "
+        },
+        {
+          "label": "/usage",
+          "detail": "Show token usage",
+          "insert": "/usage "
+        },
+        {
+          "label": "/exit",
+          "detail": "Exit",
+          "insert": "/exit "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 2,
+      "choices": [
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 3,
+      "choices": [
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 4,
+      "choices": [
+        {
+          "label": "/mode",
+          "detail": "Switch mode",
+          "insert": "/mode "
+        },
+        {
+          "label": "/model",
+          "detail": "Switch model",
+          "insert": "/model "
+        }
+      ],
+      "show": true
+    },
+    {
+      "text": "/modx",
+      "cursorChars": 5,
+      "choices": [],
+      "show": false
+    }
+  ],
+  "applyObservations": [
+    {
+      "value": "/he",
+      "cursor": 3,
+      "insert": "/help ",
+      "originalResult": "/he/help "
+    },
+    {
+      "value": "😀 /mo suffix",
+      "cursor": 6,
+      "insert": "/mode ",
+      "originalResult": "😀 /mo suffix/mode "
+    },
+    {
+      "value": "/",
+      "cursor": 1,
+      "insert": "/help ",
+      "originalResult": "/help "
+    }
+  ]
+}

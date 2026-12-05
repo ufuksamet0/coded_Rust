@@ -1,0 +1,2125 @@
+{
+  "source": "packages/core/src/tools/fs.ts",
+  "sourceSha256": "ec4ab8301f4863792f00efa3244e46d469097bf45b54005515077811f90d7405",
+  "host": "darwin",
+  "files": [
+    "a.txt",
+    "b.txt",
+    "c.rs",
+    "UPPER.TXT",
+    "file1.txt",
+    "file2.txt",
+    "file3.txt",
+    "literal[.txt",
+    "star*.txt",
+    "question?.txt",
+    "src/a.txt",
+    "src/b.rs",
+    "src/deep/c.txt",
+    "src/.secret.txt",
+    ".hidden.txt",
+    ".config/a.txt",
+    ".config/deep/x.txt",
+    "Cargo.lock",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+    "src/nested.lock",
+    "src/package-lock.json",
+    "node_modules/pkg/a.txt",
+    "dist/a.txt",
+    "build/a.txt",
+    "out/a.txt",
+    "coverage/a.txt",
+    "__pycache__/a.txt",
+    "venv/a.txt",
+    "target/a.txt",
+    ".git/a.txt",
+    ".next/a.txt",
+    ".nuxt/a.txt",
+    ".turbo/a.txt",
+    ".venv/a.txt",
+    "folder.lock/a.txt",
+    "node_modules.txt",
+    "λ.txt",
+    "😀.txt",
+    "𐀀.txt",
+    ".txt",
+    "󰀀.txt",
+    "😀😀.txt",
+    "empty{}",
+    "unclosed[",
+    "brace{literal}.txt",
+    "file01.txt",
+    "file02.txt",
+    "file03.txt",
+    "file-01.txt",
+    "file-02.txt",
+    "ab.txt",
+    "aaa.txt",
+    "foo.txt",
+    "foobar.txt",
+    "a.test.txt",
+    "xay.txt",
+    "xby.txt",
+    "xcy.txt",
+    "bulk/item000.txt",
+    "bulk/item001.txt",
+    "bulk/item002.txt",
+    "bulk/item003.txt",
+    "bulk/item004.txt",
+    "bulk/item005.txt",
+    "bulk/item006.txt",
+    "bulk/item007.txt",
+    "bulk/item008.txt",
+    "bulk/item009.txt",
+    "bulk/item010.txt",
+    "bulk/item011.txt",
+    "bulk/item012.txt",
+    "bulk/item013.txt",
+    "bulk/item014.txt",
+    "bulk/item015.txt",
+    "bulk/item016.txt",
+    "bulk/item017.txt",
+    "bulk/item018.txt",
+    "bulk/item019.txt",
+    "bulk/item020.txt",
+    "bulk/item021.txt",
+    "bulk/item022.txt",
+    "bulk/item023.txt",
+    "bulk/item024.txt",
+    "bulk/item025.txt",
+    "bulk/item026.txt",
+    "bulk/item027.txt",
+    "bulk/item028.txt",
+    "bulk/item029.txt",
+    "bulk/item030.txt",
+    "bulk/item031.txt",
+    "bulk/item032.txt",
+    "bulk/item033.txt",
+    "bulk/item034.txt",
+    "bulk/item035.txt",
+    "bulk/item036.txt",
+    "bulk/item037.txt",
+    "bulk/item038.txt",
+    "bulk/item039.txt",
+    "bulk/item040.txt",
+    "bulk/item041.txt",
+    "bulk/item042.txt",
+    "bulk/item043.txt",
+    "bulk/item044.txt",
+    "bulk/item045.txt",
+    "bulk/item046.txt",
+    "bulk/item047.txt",
+    "bulk/item048.txt",
+    "bulk/item049.txt",
+    "bulk/item050.txt",
+    "bulk/item051.txt",
+    "bulk/item052.txt",
+    "bulk/item053.txt",
+    "bulk/item054.txt",
+    "bulk/item055.txt",
+    "bulk/item056.txt",
+    "bulk/item057.txt",
+    "bulk/item058.txt",
+    "bulk/item059.txt",
+    "bulk/item060.txt",
+    "bulk/item061.txt",
+    "bulk/item062.txt",
+    "bulk/item063.txt",
+    "bulk/item064.txt",
+    "bulk/item065.txt",
+    "bulk/item066.txt",
+    "bulk/item067.txt",
+    "bulk/item068.txt",
+    "bulk/item069.txt",
+    "bulk/item070.txt",
+    "bulk/item071.txt",
+    "bulk/item072.txt",
+    "bulk/item073.txt",
+    "bulk/item074.txt",
+    "bulk/item075.txt",
+    "bulk/item076.txt",
+    "bulk/item077.txt",
+    "bulk/item078.txt",
+    "bulk/item079.txt",
+    "bulk/item080.txt",
+    "bulk/item081.txt",
+    "bulk/item082.txt",
+    "bulk/item083.txt",
+    "bulk/item084.txt",
+    "bulk/item085.txt",
+    "bulk/item086.txt",
+    "bulk/item087.txt",
+    "bulk/item088.txt",
+    "bulk/item089.txt",
+    "bulk/item090.txt",
+    "bulk/item091.txt",
+    "bulk/item092.txt",
+    "bulk/item093.txt",
+    "bulk/item094.txt",
+    "bulk/item095.txt",
+    "bulk/item096.txt",
+    "bulk/item097.txt",
+    "bulk/item098.txt",
+    "bulk/item099.txt",
+    "bulk/item100.txt",
+    "bulk/item101.txt",
+    "bulk/item102.txt",
+    "bulk/item103.txt",
+    "bulk/item104.txt",
+    "bulk/item105.txt",
+    "bulk/item106.txt",
+    "bulk/item107.txt",
+    "bulk/item108.txt",
+    "bulk/item109.txt",
+    "bulk/item110.txt",
+    "bulk/item111.txt",
+    "bulk/item112.txt",
+    "bulk/item113.txt",
+    "bulk/item114.txt",
+    "bulk/item115.txt",
+    "bulk/item116.txt",
+    "bulk/item117.txt",
+    "bulk/item118.txt",
+    "bulk/item119.txt",
+    "bulk/item120.txt",
+    "bulk/item121.txt",
+    "bulk/item122.txt",
+    "bulk/item123.txt",
+    "bulk/item124.txt",
+    "bulk/item125.txt",
+    "bulk/item126.txt",
+    "bulk/item127.txt",
+    "bulk/item128.txt",
+    "bulk/item129.txt",
+    "bulk/item130.txt",
+    "bulk/item131.txt",
+    "bulk/item132.txt",
+    "bulk/item133.txt",
+    "bulk/item134.txt",
+    "bulk/item135.txt",
+    "bulk/item136.txt",
+    "bulk/item137.txt",
+    "bulk/item138.txt",
+    "bulk/item139.txt",
+    "bulk/item140.txt",
+    "bulk/item141.txt",
+    "bulk/item142.txt",
+    "bulk/item143.txt",
+    "bulk/item144.txt",
+    "bulk/item145.txt",
+    "bulk/item146.txt",
+    "bulk/item147.txt",
+    "bulk/item148.txt",
+    "bulk/item149.txt",
+    "bulk/item150.txt",
+    "bulk/item151.txt",
+    "bulk/item152.txt",
+    "bulk/item153.txt",
+    "bulk/item154.txt",
+    "bulk/item155.txt",
+    "bulk/item156.txt",
+    "bulk/item157.txt",
+    "bulk/item158.txt",
+    "bulk/item159.txt",
+    "bulk/item160.txt",
+    "bulk/item161.txt",
+    "bulk/item162.txt",
+    "bulk/item163.txt",
+    "bulk/item164.txt",
+    "bulk/item165.txt",
+    "bulk/item166.txt",
+    "bulk/item167.txt",
+    "bulk/item168.txt",
+    "bulk/item169.txt",
+    "bulk/item170.txt",
+    "bulk/item171.txt",
+    "bulk/item172.txt",
+    "bulk/item173.txt",
+    "bulk/item174.txt",
+    "bulk/item175.txt",
+    "bulk/item176.txt",
+    "bulk/item177.txt",
+    "bulk/item178.txt",
+    "bulk/item179.txt",
+    "bulk/item180.txt",
+    "bulk/item181.txt",
+    "bulk/item182.txt",
+    "bulk/item183.txt",
+    "bulk/item184.txt",
+    "bulk/item185.txt",
+    "bulk/item186.txt",
+    "bulk/item187.txt",
+    "bulk/item188.txt",
+    "bulk/item189.txt",
+    "bulk/item190.txt",
+    "bulk/item191.txt",
+    "bulk/item192.txt",
+    "bulk/item193.txt",
+    "bulk/item194.txt",
+    "bulk/item195.txt",
+    "bulk/item196.txt",
+    "bulk/item197.txt",
+    "bulk/item198.txt",
+    "bulk/item199.txt",
+    "bulk/item200.txt",
+    "bulk/item201.txt",
+    "bulk/item202.txt",
+    "bulk/item203.txt",
+    "bulk/item204.txt"
+  ],
+  "portableExcludedFiles": [
+    "star*.txt",
+    "question?.txt"
+  ],
+  "links": [
+    [
+      "linked.txt",
+      "a.txt"
+    ],
+    [
+      "linked-dir",
+      "src"
+    ]
+  ],
+  "slashCases": [
+    {
+      "input": "src//a",
+      "expected": "src/a"
+    },
+    {
+      "input": "src///a",
+      "expected": "src/a"
+    },
+    {
+      "input": "//server//share///a",
+      "expected": "//server/share/a"
+    },
+    {
+      "input": "///server////share",
+      "expected": "//server/share"
+    },
+    {
+      "input": "////server",
+      "expected": "//server"
+    },
+    {
+      "input": "/root//a",
+      "expected": "/root/a"
+    },
+    {
+      "input": "a/b",
+      "expected": "a/b"
+    },
+    {
+      "input": "././a",
+      "expected": "././a"
+    }
+  ],
+  "cases": [
+    {
+      "input": {
+        "pattern": "**/*"
+      },
+      "expected": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\n… 42 more matches.",
+        "metadata": {
+          "count": 242
+        }
+      },
+      "expectedWindows": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\n… 40 more matches.",
+        "metadata": {
+          "count": 240
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*"
+      },
+      "expected": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nc.rs\nempty{}\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nunclosed[\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 33
+        }
+      },
+      "expectedWindows": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nc.rs\nempty{}\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nunclosed[\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 31
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*.txt"
+      },
+      "expected": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/*.txt"
+      },
+      "expected": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 37 more matches.",
+        "metadata": {
+          "count": 237
+        }
+      },
+      "expectedWindows": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 35 more matches.",
+        "metadata": {
+          "count": 235
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/**/*.txt"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/*"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/b.rs",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/b.rs",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/**"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/b.rs\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/b.rs\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**"
+      },
+      "expected": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\n… 42 more matches.",
+        "metadata": {
+          "count": 242
+        }
+      },
+      "expectedWindows": {
+        "content": "UPPER.TXT\na.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\n… 40 more matches.",
+        "metadata": {
+          "count": 240
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "./**/*.txt"
+      },
+      "expected": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 37 more matches.",
+        "metadata": {
+          "count": 237
+        }
+      },
+      "expectedWindows": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 35 more matches.",
+        "metadata": {
+          "count": 235
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/*.{txt,rs}"
+      },
+      "expected": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 39 more matches.",
+        "metadata": {
+          "count": 239
+        }
+      },
+      "expectedWindows": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\n… 37 more matches.",
+        "metadata": {
+          "count": 237
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{a,b}.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1..3}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..2}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file[1-2].txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile2.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile2.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file[!1].txt"
+      },
+      "expected": {
+        "content": "file2.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file2.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file[^1].txt"
+      },
+      "expected": {
+        "content": "file2.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file2.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "@(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "+(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "?(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "!(a|b).txt"
+      },
+      "expected": {
+        "content": ".hidden.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 24
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 22
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/!(b).txt"
+      },
+      "expected": {
+        "content": ".hidden.txt\na.test.txt\na.txt\naaa.txt\nab.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\n… 37 more matches.",
+        "metadata": {
+          "count": 237
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\na.test.txt\na.txt\naaa.txt\nab.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\n… 35 more matches.",
+        "metadata": {
+          "count": 235
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "!**/*.rs"
+      },
+      "expected": {
+        "content": "No files matched \"!**/*.rs\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"!**/*.rs\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "!!*.txt"
+      },
+      "expected": {
+        "content": "No files matched \"!!*.txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"!!*.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": ".hidden.txt"
+      },
+      "expected": {
+        "content": ".hidden.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": ".*.txt"
+      },
+      "expected": {
+        "content": ".hidden.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/.secret.txt"
+      },
+      "expected": {
+        "content": "src/.secret.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/.secret.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": ".config/**/*.txt"
+      },
+      "expected": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/.config/**/*.txt"
+      },
+      "expected": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{src,.config}/**/*.txt"
+      },
+      "expected": {
+        "content": ".config/a.txt\n.config/deep/x.txt\nsrc/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": ".config/a.txt\n.config/deep/x.txt\nsrc/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/.*"
+      },
+      "expected": {
+        "content": ".hidden.txt\nsrc/.secret.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\nsrc/.secret.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/.*/**/*.txt"
+      },
+      "expected": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": ".config/a.txt\n.config/deep/x.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "folder.lock/**/*"
+      },
+      "expected": {
+        "content": "folder.lock/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "folder.lock/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/*.lock"
+      },
+      "expected": {
+        "content": "No files matched \"**/*.lock\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"**/*.lock\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "node_modules/**/*"
+      },
+      "expected": {
+        "content": "No files matched \"node_modules/**/*\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"node_modules/**/*\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/package-lock.json"
+      },
+      "expected": {
+        "content": "No files matched \"**/package-lock.json\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"**/package-lock.json\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "literal[.txt"
+      },
+      "expected": {
+        "content": "literal[.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "literal[.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "unclosed["
+      },
+      "expected": {
+        "content": "unclosed[",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "unclosed[",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "empty{}"
+      },
+      "expected": {
+        "content": "empty{}",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "empty{}",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "brace{literal}.txt"
+      },
+      "expected": {
+        "content": "brace{literal}.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "brace{literal}.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "star\\*.txt"
+      },
+      "expected": {
+        "content": "star*.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "No files matched \"star\\*.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "question\\?.txt"
+      },
+      "expected": {
+        "content": "question?.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "No files matched \"question\\?.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "missing/**/*"
+      },
+      "expected": {
+        "content": "No files matched \"missing/**/*\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"missing/**/*\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/../*.txt"
+      },
+      "expected": {
+        "content": "src/../a.test.txt\nsrc/../a.txt\nsrc/../aaa.txt\nsrc/../ab.txt\nsrc/../b.txt\nsrc/../brace{literal}.txt\nsrc/../file-01.txt\nsrc/../file-02.txt\nsrc/../file01.txt\nsrc/../file02.txt\nsrc/../file03.txt\nsrc/../file1.txt\nsrc/../file2.txt\nsrc/../file3.txt\nsrc/../foo.txt\nsrc/../foobar.txt\nsrc/../literal[.txt\nsrc/../node_modules.txt\nsrc/../question?.txt\nsrc/../star*.txt\nsrc/../xay.txt\nsrc/../xby.txt\nsrc/../xcy.txt\nsrc/../λ.txt\nsrc/../𐀀.txt\nsrc/../😀.txt\nsrc/../😀😀.txt\nsrc/../󰀀.txt\nsrc/../.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": "src/../a.test.txt\nsrc/../a.txt\nsrc/../aaa.txt\nsrc/../ab.txt\nsrc/../b.txt\nsrc/../brace{literal}.txt\nsrc/../file-01.txt\nsrc/../file-02.txt\nsrc/../file01.txt\nsrc/../file02.txt\nsrc/../file03.txt\nsrc/../file1.txt\nsrc/../file2.txt\nsrc/../file3.txt\nsrc/../foo.txt\nsrc/../foobar.txt\nsrc/../literal[.txt\nsrc/../node_modules.txt\nsrc/../xay.txt\nsrc/../xby.txt\nsrc/../xcy.txt\nsrc/../λ.txt\nsrc/../𐀀.txt\nsrc/../😀.txt\nsrc/../😀😀.txt\nsrc/../󰀀.txt\nsrc/../.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "bulk/**/*"
+      },
+      "expected": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      },
+      "expectedWindows": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "bulk/item*.txt"
+      },
+      "expected": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      },
+      "expectedWindows": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "bulk/item{000..204}.txt"
+      },
+      "expected": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      },
+      "expectedWindows": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 5 more matches.",
+        "metadata": {
+          "count": 205
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{01..03}.txt"
+      },
+      "expected": {
+        "content": "file01.txt\nfile02.txt\nfile03.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file01.txt\nfile02.txt\nfile03.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{03..01}.txt"
+      },
+      "expected": {
+        "content": "file01.txt\nfile02.txt\nfile03.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file01.txt\nfile02.txt\nfile03.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{-02..01}.txt"
+      },
+      "expected": {
+        "content": "file-01.txt\nfile-02.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file-01.txt\nfile-02.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{3..1..-2}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{a..c..2}.txt"
+      },
+      "expected": {
+        "content": "a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{a..c}.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{c..a}.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{a,{b,c}}.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "@(a|b|c).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "+(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\naaa.txt\nab.txt\nb.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "?(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "!(*.test).txt"
+      },
+      "expected": {
+        "content": ".hidden.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "x!(a|b)y.txt"
+      },
+      "expected": {
+        "content": "xcy.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "xcy.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/@(a|b).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt\nfolder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt\nfolder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/!(a|b).txt"
+      },
+      "expected": {
+        "content": ".hidden.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\n… 31 more matches.",
+        "metadata": {
+          "count": 231
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\n… 29 more matches.",
+        "metadata": {
+          "count": 229
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "{src,bulk}/**/*.{txt,rs}"
+      },
+      "expected": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 8 more matches.",
+        "metadata": {
+          "count": 208
+        }
+      },
+      "expectedWindows": {
+        "content": "bulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\nbulk/item198.txt\nbulk/item199.txt\n… 8 more matches.",
+        "metadata": {
+          "count": 208
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "?.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt\nλ.txt\n.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt\nλ.txt\n.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "??.txt"
+      },
+      "expected": {
+        "content": "ab.txt\n𐀀.txt\n😀.txt\n󰀀.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "ab.txt\n𐀀.txt\n😀.txt\n󰀀.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "[λ].txt"
+      },
+      "expected": {
+        "content": "λ.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "λ.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "[😀].txt"
+      },
+      "expected": {
+        "content": "No files matched \"[😀].txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"[😀].txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "[[:alpha:]].txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "linked*"
+      },
+      "expected": {
+        "content": "No files matched \"linked*\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"linked*\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "linked-dir/**/*"
+      },
+      "expected": {
+        "content": "linked-dir/a.txt\nlinked-dir/b.rs\nlinked-dir/deep/c.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "No files matched \"linked-dir/**/*\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "linked-dir/*.txt"
+      },
+      "expected": {
+        "content": "linked-dir/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "No files matched \"linked-dir/*.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "node_modules/a.txt"
+      },
+      "expected": {
+        "content": "No files matched \"node_modules/a.txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"node_modules/a.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/./*.txt"
+      },
+      "expected": {
+        "content": "src/./a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/./a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src//*.txt"
+      },
+      "expected": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "././*.txt"
+      },
+      "expected": {
+        "content": "No files matched \"././*.txt\"."
+      },
+      "intentionalFix": "Normalize repeated leading ./ components; source fast-glob task/matcher mismatch otherwise loses existing files.",
+      "expectedRust": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": "No files matched \"././*.txt\"."
+      },
+      "expectedWindowsRust": {
+        "content": "a.test.txt\na.txt\naaa.txt\nab.txt\nb.txt\nbrace{literal}.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/deep/../*.txt"
+      },
+      "expected": {
+        "content": "src/deep/../a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/deep/../a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/**/../*.txt"
+      },
+      "expected": {
+        "content": "No files matched \"src/**/../*.txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"src/**/../*.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": ""
+      },
+      "expected": {
+        "content": "Invalid glob pattern: Patterns must be a string (non empty) or an array of strings",
+        "isError": true
+      },
+      "expectedWindows": {
+        "content": "Invalid glob pattern: Patterns must be a string (non empty) or an array of strings",
+        "isError": true
+      }
+    },
+    {
+      "input": {
+        "pattern": "linked.txt"
+      },
+      "expected": {
+        "content": "No files matched \"linked.txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"linked.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "λ*.txt"
+      },
+      "expected": {
+        "content": "λ.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "λ.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "😀*.txt"
+      },
+      "expected": {
+        "content": "😀.txt\n😀😀.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "😀.txt\n😀😀.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "????.txt"
+      },
+      "expected": {
+        "content": "😀😀.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "😀😀.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "[󰀀].txt"
+      },
+      "expected": {
+        "content": "No files matched \"[󰀀].txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"[󰀀].txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "󰀀.txt"
+      },
+      "expected": {
+        "content": "󰀀.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "󰀀.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "[a-c].txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "[!a-c].txt"
+      },
+      "expected": {
+        "content": "λ.txt\n.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "λ.txt\n.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/**/*.???"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/**/**/*.txt"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/*/a.txt"
+      },
+      "expected": {
+        "content": "folder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "folder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/{a,b}.txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt\nfolder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 4
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt\nfolder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 4
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1,2,3}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1..1}.txt"
+      },
+      "expected": {
+        "content": "file1.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..0}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{1..3..9}.txt"
+      },
+      "expected": {
+        "content": "file1.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file{a..3}.txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile2.txt\nfile3.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "file\\{1..3\\}.txt"
+      },
+      "expected": {
+        "content": "No files matched \"file\\{1..3\\}.txt\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"file\\{1..3\\}.txt\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "file[{1..3}].txt"
+      },
+      "expected": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "file1.txt\nfile3.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "@(a|@(b|c)).txt"
+      },
+      "expected": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "a.txt\nb.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "!(@(a|b)).txt"
+      },
+      "expected": {
+        "content": ".hidden.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nquestion?.txt\nstar*.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 24
+        }
+      },
+      "expectedWindows": {
+        "content": ".hidden.txt\nfile-01.txt\nfile-02.txt\nfile01.txt\nfile02.txt\nfile03.txt\nfile1.txt\nfile2.txt\nfile3.txt\nfoo.txt\nfoobar.txt\nliteral[.txt\nnode_modules.txt\nxay.txt\nxby.txt\nxcy.txt\nλ.txt\n𐀀.txt\n😀.txt\n😀😀.txt\n󰀀.txt\n.txt",
+        "metadata": {
+          "count": 22
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src/"
+      },
+      "expected": {
+        "content": "No files matched \"src/\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"src/\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/"
+      },
+      "expected": {
+        "content": "No files matched \"**/\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"**/\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "src"
+      },
+      "expected": {
+        "content": "No files matched \"src\"."
+      },
+      "expectedWindows": {
+        "content": "No files matched \"src\"."
+      }
+    },
+    {
+      "input": {
+        "pattern": "!(src)/**/*.txt"
+      },
+      "expected": {
+        "content": ".config/a.txt\n.config/deep/x.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\n… 8 more matches.",
+        "metadata": {
+          "count": 208
+        }
+      },
+      "expectedWindows": {
+        "content": ".config/a.txt\n.config/deep/x.txt\nbulk/item000.txt\nbulk/item001.txt\nbulk/item002.txt\nbulk/item003.txt\nbulk/item004.txt\nbulk/item005.txt\nbulk/item006.txt\nbulk/item007.txt\nbulk/item008.txt\nbulk/item009.txt\nbulk/item010.txt\nbulk/item011.txt\nbulk/item012.txt\nbulk/item013.txt\nbulk/item014.txt\nbulk/item015.txt\nbulk/item016.txt\nbulk/item017.txt\nbulk/item018.txt\nbulk/item019.txt\nbulk/item020.txt\nbulk/item021.txt\nbulk/item022.txt\nbulk/item023.txt\nbulk/item024.txt\nbulk/item025.txt\nbulk/item026.txt\nbulk/item027.txt\nbulk/item028.txt\nbulk/item029.txt\nbulk/item030.txt\nbulk/item031.txt\nbulk/item032.txt\nbulk/item033.txt\nbulk/item034.txt\nbulk/item035.txt\nbulk/item036.txt\nbulk/item037.txt\nbulk/item038.txt\nbulk/item039.txt\nbulk/item040.txt\nbulk/item041.txt\nbulk/item042.txt\nbulk/item043.txt\nbulk/item044.txt\nbulk/item045.txt\nbulk/item046.txt\nbulk/item047.txt\nbulk/item048.txt\nbulk/item049.txt\nbulk/item050.txt\nbulk/item051.txt\nbulk/item052.txt\nbulk/item053.txt\nbulk/item054.txt\nbulk/item055.txt\nbulk/item056.txt\nbulk/item057.txt\nbulk/item058.txt\nbulk/item059.txt\nbulk/item060.txt\nbulk/item061.txt\nbulk/item062.txt\nbulk/item063.txt\nbulk/item064.txt\nbulk/item065.txt\nbulk/item066.txt\nbulk/item067.txt\nbulk/item068.txt\nbulk/item069.txt\nbulk/item070.txt\nbulk/item071.txt\nbulk/item072.txt\nbulk/item073.txt\nbulk/item074.txt\nbulk/item075.txt\nbulk/item076.txt\nbulk/item077.txt\nbulk/item078.txt\nbulk/item079.txt\nbulk/item080.txt\nbulk/item081.txt\nbulk/item082.txt\nbulk/item083.txt\nbulk/item084.txt\nbulk/item085.txt\nbulk/item086.txt\nbulk/item087.txt\nbulk/item088.txt\nbulk/item089.txt\nbulk/item090.txt\nbulk/item091.txt\nbulk/item092.txt\nbulk/item093.txt\nbulk/item094.txt\nbulk/item095.txt\nbulk/item096.txt\nbulk/item097.txt\nbulk/item098.txt\nbulk/item099.txt\nbulk/item100.txt\nbulk/item101.txt\nbulk/item102.txt\nbulk/item103.txt\nbulk/item104.txt\nbulk/item105.txt\nbulk/item106.txt\nbulk/item107.txt\nbulk/item108.txt\nbulk/item109.txt\nbulk/item110.txt\nbulk/item111.txt\nbulk/item112.txt\nbulk/item113.txt\nbulk/item114.txt\nbulk/item115.txt\nbulk/item116.txt\nbulk/item117.txt\nbulk/item118.txt\nbulk/item119.txt\nbulk/item120.txt\nbulk/item121.txt\nbulk/item122.txt\nbulk/item123.txt\nbulk/item124.txt\nbulk/item125.txt\nbulk/item126.txt\nbulk/item127.txt\nbulk/item128.txt\nbulk/item129.txt\nbulk/item130.txt\nbulk/item131.txt\nbulk/item132.txt\nbulk/item133.txt\nbulk/item134.txt\nbulk/item135.txt\nbulk/item136.txt\nbulk/item137.txt\nbulk/item138.txt\nbulk/item139.txt\nbulk/item140.txt\nbulk/item141.txt\nbulk/item142.txt\nbulk/item143.txt\nbulk/item144.txt\nbulk/item145.txt\nbulk/item146.txt\nbulk/item147.txt\nbulk/item148.txt\nbulk/item149.txt\nbulk/item150.txt\nbulk/item151.txt\nbulk/item152.txt\nbulk/item153.txt\nbulk/item154.txt\nbulk/item155.txt\nbulk/item156.txt\nbulk/item157.txt\nbulk/item158.txt\nbulk/item159.txt\nbulk/item160.txt\nbulk/item161.txt\nbulk/item162.txt\nbulk/item163.txt\nbulk/item164.txt\nbulk/item165.txt\nbulk/item166.txt\nbulk/item167.txt\nbulk/item168.txt\nbulk/item169.txt\nbulk/item170.txt\nbulk/item171.txt\nbulk/item172.txt\nbulk/item173.txt\nbulk/item174.txt\nbulk/item175.txt\nbulk/item176.txt\nbulk/item177.txt\nbulk/item178.txt\nbulk/item179.txt\nbulk/item180.txt\nbulk/item181.txt\nbulk/item182.txt\nbulk/item183.txt\nbulk/item184.txt\nbulk/item185.txt\nbulk/item186.txt\nbulk/item187.txt\nbulk/item188.txt\nbulk/item189.txt\nbulk/item190.txt\nbulk/item191.txt\nbulk/item192.txt\nbulk/item193.txt\nbulk/item194.txt\nbulk/item195.txt\nbulk/item196.txt\nbulk/item197.txt\n… 8 more matches.",
+        "metadata": {
+          "count": 208
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*/a.txt"
+      },
+      "expected": {
+        "content": "folder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 2
+        }
+      },
+      "expectedWindows": {
+        "content": "folder.lock/a.txt\nsrc/a.txt",
+        "metadata": {
+          "count": 2
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "src///*.txt"
+      },
+      "expected": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "**/*",
+        "path": "src"
+      },
+      "expected": {
+        "content": "src/a.txt\nsrc/b.rs\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 3
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt\nsrc/b.rs\nsrc/deep/c.txt",
+        "metadata": {
+          "count": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "*.txt",
+        "path": "src"
+      },
+      "expected": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "./*.txt",
+        "path": "src"
+      },
+      "expected": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "../*.txt",
+        "path": "src"
+      },
+      "expected": {
+        "content": "src/../a.test.txt\nsrc/../a.txt\nsrc/../aaa.txt\nsrc/../ab.txt\nsrc/../b.txt\nsrc/../brace{literal}.txt\nsrc/../file-01.txt\nsrc/../file-02.txt\nsrc/../file01.txt\nsrc/../file02.txt\nsrc/../file03.txt\nsrc/../file1.txt\nsrc/../file2.txt\nsrc/../file3.txt\nsrc/../foo.txt\nsrc/../foobar.txt\nsrc/../literal[.txt\nsrc/../node_modules.txt\nsrc/../question?.txt\nsrc/../star*.txt\nsrc/../xay.txt\nsrc/../xby.txt\nsrc/../xcy.txt\nsrc/../λ.txt\nsrc/../𐀀.txt\nsrc/../😀.txt\nsrc/../😀😀.txt\nsrc/../󰀀.txt\nsrc/../.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": "src/../a.test.txt\nsrc/../a.txt\nsrc/../aaa.txt\nsrc/../ab.txt\nsrc/../b.txt\nsrc/../brace{literal}.txt\nsrc/../file-01.txt\nsrc/../file-02.txt\nsrc/../file01.txt\nsrc/../file02.txt\nsrc/../file03.txt\nsrc/../file1.txt\nsrc/../file2.txt\nsrc/../file3.txt\nsrc/../foo.txt\nsrc/../foobar.txt\nsrc/../literal[.txt\nsrc/../node_modules.txt\nsrc/../xay.txt\nsrc/../xby.txt\nsrc/../xcy.txt\nsrc/../λ.txt\nsrc/../𐀀.txt\nsrc/../😀.txt\nsrc/../😀😀.txt\nsrc/../󰀀.txt\nsrc/../.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "<WORKSPACE>/src/*.txt"
+      },
+      "expected": {
+        "content": "<WORKSPACE>/src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      },
+      "expectedWindows": {
+        "content": "<WORKSPACE>/src/a.txt",
+        "metadata": {
+          "count": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "pattern": "<WORKSPACE>/src/../*.txt"
+      },
+      "expected": {
+        "content": "<WORKSPACE>/src/../a.test.txt\n<WORKSPACE>/src/../a.txt\n<WORKSPACE>/src/../aaa.txt\n<WORKSPACE>/src/../ab.txt\n<WORKSPACE>/src/../b.txt\n<WORKSPACE>/src/../brace{literal}.txt\n<WORKSPACE>/src/../file-01.txt\n<WORKSPACE>/src/../file-02.txt\n<WORKSPACE>/src/../file01.txt\n<WORKSPACE>/src/../file02.txt\n<WORKSPACE>/src/../file03.txt\n<WORKSPACE>/src/../file1.txt\n<WORKSPACE>/src/../file2.txt\n<WORKSPACE>/src/../file3.txt\n<WORKSPACE>/src/../foo.txt\n<WORKSPACE>/src/../foobar.txt\n<WORKSPACE>/src/../literal[.txt\n<WORKSPACE>/src/../node_modules.txt\n<WORKSPACE>/src/../question?.txt\n<WORKSPACE>/src/../star*.txt\n<WORKSPACE>/src/../xay.txt\n<WORKSPACE>/src/../xby.txt\n<WORKSPACE>/src/../xcy.txt\n<WORKSPACE>/src/../λ.txt\n<WORKSPACE>/src/../𐀀.txt\n<WORKSPACE>/src/../😀.txt\n<WORKSPACE>/src/../😀😀.txt\n<WORKSPACE>/src/../󰀀.txt\n<WORKSPACE>/src/../.txt",
+        "metadata": {
+          "count": 29
+        }
+      },
+      "expectedWindows": {
+        "content": "<WORKSPACE>/src/../a.test.txt\n<WORKSPACE>/src/../a.txt\n<WORKSPACE>/src/../aaa.txt\n<WORKSPACE>/src/../ab.txt\n<WORKSPACE>/src/../b.txt\n<WORKSPACE>/src/../brace{literal}.txt\n<WORKSPACE>/src/../file-01.txt\n<WORKSPACE>/src/../file-02.txt\n<WORKSPACE>/src/../file01.txt\n<WORKSPACE>/src/../file02.txt\n<WORKSPACE>/src/../file03.txt\n<WORKSPACE>/src/../file1.txt\n<WORKSPACE>/src/../file2.txt\n<WORKSPACE>/src/../file3.txt\n<WORKSPACE>/src/../foo.txt\n<WORKSPACE>/src/../foobar.txt\n<WORKSPACE>/src/../literal[.txt\n<WORKSPACE>/src/../node_modules.txt\n<WORKSPACE>/src/../xay.txt\n<WORKSPACE>/src/../xby.txt\n<WORKSPACE>/src/../xcy.txt\n<WORKSPACE>/src/../λ.txt\n<WORKSPACE>/src/../𐀀.txt\n<WORKSPACE>/src/../😀.txt\n<WORKSPACE>/src/../😀😀.txt\n<WORKSPACE>/src/../󰀀.txt\n<WORKSPACE>/src/../.txt",
+        "metadata": {
+          "count": 27
+        }
+      }
+    }
+  ]
+}

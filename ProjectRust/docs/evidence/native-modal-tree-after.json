@@ -1,0 +1,5624 @@
+[
+  {
+    "id": "#3248543364090391552",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4148.0,
+      316.0,
+      4164.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1556372669126715394",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3090261795249926235",
+      "#12569683556224676368"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17771506389238257666",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      6907.5,
+      359.03125,
+      6924.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5046597309957808644",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      600.0,
+      556.75,
+      722.53125,
+      573.25
+    ],
+    "children": [
+      "#10282480364234132715"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3456673938506329605",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2625.0,
+      580.0,
+      2657.5
+    ],
+    "children": [
+      "#5825925879246819130"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8717003708000885765",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3128.5,
+      385.8125,
+      3149.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16976663112782695431",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3296.0,
+      454.15625,
+      3312.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6159207059063093765",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3734.5,
+      372.28125,
+      3755.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10123529300796189193",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      504.0,
+      372.15625,
+      520.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3483184439774466052",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5024.5,
+      372.15625,
+      5041.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1087534356053360131",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#5389070138501468709",
+      "#12812984463255867366",
+      "#16370842635634125581",
+      "#4865356980781674387",
+      "#4087009580574093882",
+      "#12363828576164657890",
+      "#372385043403304656",
+      "#287176527658129373",
+      "#12590348771117592381"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5337529695676950021",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      7178.0,
+      316.0,
+      7194.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#242106569091635214",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#16431210030491107002"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12569683556224676368",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      5049.0,
+      659.34375,
+      5081.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4510037070018867217",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6055.5,
+      475.1875,
+      6072.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12722860432939818007",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5958.0,
+      580.0,
+      5990.5
+    ],
+    "children": [
+      "#9068405977355814081"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1853385477487664151",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#12024970644246529608",
+      "#769590012729584579",
+      "#249596997456371365",
+      "#5684617719479801970",
+      "#3230952273066054866",
+      "#13988331398889472306",
+      "#5979406172246258080",
+      "#5319401559567424544",
+      "#14804174484849246852"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18338972296002281497",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1445.5,
+      316.0,
+      1462.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8449370042307192348",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4697.0,
+      376.0,
+      4713.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5967429471664347164",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      7481.0,
+      316.0,
+      7497.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12534865953314391072",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      1264.5,
+      365.0625,
+      1297.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13891913811421652513",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2116.5,
+      479.8125,
+      2133.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5319401559567424544",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6653.5,
+      900.0,
+      6686.0
+    ],
+    "children": [
+      "#13916314626366658545"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#489136339782212131",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2248.5,
+      466.1875,
+      2265.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4537275885219065381",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2576.0,
+      376.0,
+      2592.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16543152395273483814",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      1175.0,
+      359.03125,
+      1191.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15287000561188197414",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#13408499403678496356",
+      "#6955738131358123973",
+      "#346926143921306975",
+      "#11469504734733714760",
+      "#12816757076035515207",
+      "#13647280123195362348",
+      "#13225147686748644908",
+      "#12549241845696635668",
+      "#16768599732727215195"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5433212034696519208",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6867.0,
+      580.0,
+      6899.5
+    ],
+    "children": [
+      "#15033249241143393998"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5389070138501468709",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7067.5,
+      355.6875,
+      7088.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5916950633694723628",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#16419667917799859298",
+      "#12220507363168852866",
+      "#4117903918328552045",
+      "#12289797604754985803",
+      "#7326476025280105527",
+      "#11987318150158837605",
+      "#14735760392294597060",
+      "#11597586594002780022",
+      "#4068253198544209709",
+      "#3643723025813437328",
+      "#2784702647608997356",
+      "#5992810798397930797",
+      "#18213586792375282625",
+      "#12206284064937657847",
+      "#2608636375215517036",
+      "#17953958368722215508",
+      "#3287130261635420207",
+      "#6110009337386857353",
+      "#15287000561188197414",
+      "#15040233805210833123",
+      "#16394242020868256033",
+      "#1853385477487664151",
+      "#3058071569612659775",
+      "#1087534356053360131",
+      "#12721342367072193460",
+      "#10636894395046079059"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12520735702356343853",
+    "role": "Button",
+    "label": "Sağlayıcılar",
+    "bounds": [
+      300.0,
+      371.5,
+      398.6875,
+      404.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17011168920620666925",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1740.5,
+      580.0,
+      1773.0
+    ],
+    "children": [
+      "#10043384736416850865"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1194186060697652783",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#6167495390702509049",
+      "#14643238025615815654"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7164241519432440880",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      2019.0,
+      659.34375,
+      2051.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14520597345009834030",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4418.5,
+      372.15625,
+      4435.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3287130261635420207",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#14970244590212740485",
+      "#17711912675891811740",
+      "#465939466678836707",
+      "#3483184439774466052",
+      "#1556372669126715394",
+      "#15496673186517940357",
+      "#10477919988552475425",
+      "#13056057390827911086",
+      "#9307369643725356141"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17262100261105262131",
+    "role": "Button",
+    "label": "×",
+    "bounds": [
+      859.53125,
+      317.0,
+      900.0,
+      349.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13647280123195362348",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      5695.5,
+      359.03125,
+      5712.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13225147686748644908",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5720.0,
+      454.15625,
+      5736.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9910312933406985270",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      2755.0,
+      365.0625,
+      2787.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7326476025280105527",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#5125046268915462813",
+      "#18249937679242544863",
+      "#16588799099112046351",
+      "#12375932647952131819",
+      "#11095077820420073968",
+      "#8376264524796735457",
+      "#16169633929638783272",
+      "#15323974596385416480",
+      "#7602215889581212825"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2209309551315680823",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4237.5,
+      446.75,
+      4254.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6736718042655501365",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6261.0,
+      580.0,
+      6293.5
+    ],
+    "children": [
+      "#14626557682520944993"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13840633771896058422",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      6564.0,
+      659.34375,
+      6596.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9402125496766448699",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      4876.0,
+      365.0625,
+      4908.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4087009580574093882",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#17143285091546499289",
+      "#1194853550957627808"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4446360538544531005",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      360.0,
+      490.5,
+      444.21875,
+      507.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16316057305256682557",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      807.0,
+      372.15625,
+      823.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3058071569612659775",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#16734760978056927972",
+      "#4967716102711498873",
+      "#14751957424236971593",
+      "#7335379116536447699",
+      "#14823851290889204070",
+      "#17771506389238257666",
+      "#11384330065891593971",
+      "#16122617242081219874",
+      "#8501139885084464710"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3539642485272789569",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7370.5,
+      413.3125,
+      7391.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2607946446641749061",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1805.5,
+      900.0,
+      1838.0
+    ],
+    "children": [
+      "#12876938173218476543"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9290485169747586118",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      479.5,
+      376.0,
+      496.0
+    ],
+    "children": [
+      "#12128722556287548773"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7478358584410412615",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3623.5,
+      900.0,
+      3656.0
+    ],
+    "children": [
+      "#2140322189106214783"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12158961174415033415",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4746.0,
+      580.0,
+      4778.5
+    ],
+    "children": [
+      "#11753203849396364113"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12024970644246529608",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6461.5,
+      348.46875,
+      6482.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15047085813849430090",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#14537432578600009027",
+      "#13214771668342121165"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14751957424236971593",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6818.0,
+      376.0,
+      6834.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8501139885084464710",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      6997.0,
+      365.0625,
+      7029.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17202455936597490766",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1110.0,
+      372.15625,
+      1126.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4352005920409941071",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2825.5,
+      350.53125,
+      2846.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10636894395046079059",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10037666079787018894",
+      "#10342411457251395578",
+      "#14651446997298922692",
+      "#4990498401275032476",
+      "#2386927148919683923",
+      "#3038292377571091303"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16173916527510335572",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1199.5,
+      454.15625,
+      1216.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12142127420258781780",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2108.5,
+      900.0,
+      2141.0
+    ],
+    "children": [
+      "#13891913811421652513"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17953958368722215508",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#2984733934055229770",
+      "#14449251703785409118",
+      "#8449370042307192348",
+      "#1628855885736305094",
+      "#2120437036827434587",
+      "#8596109805097963905",
+      "#18346115049140229776",
+      "#18047918191569730729",
+      "#9402125496766448699"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4885787930777733719",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4843.5,
+      466.625,
+      4860.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11487943789092061272",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1032.0,
+      354.59375,
+      1053.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6163913279145436760",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      4746.0,
+      659.34375,
+      4778.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#976879512231049307",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4801050802188069765",
+      "#9524641886644328152"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2120437036827434587",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#12158961174415033415",
+      "#6163913279145436760"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3090261795249926235",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5049.0,
+      580.0,
+      5081.5
+    ],
+    "children": [
+      "#14574408022843498171"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14449251703785409118",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4672.5,
+      495.71875,
+      4689.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5944544515398831199",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3599.0,
+      454.15625,
+      3615.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16768599732727215195",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      5785.0,
+      365.0625,
+      5817.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1377213989085529695",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      7570.5,
+      510.15625,
+      7587.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16419667917799859298",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#12520735702356343853",
+      "#11982644951556424883",
+      "#17913067187647693233"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13408499403678496356",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5552.5,
+      333.65625,
+      5573.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14281580245328828518",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4205.0,
+      454.15625,
+      4221.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4558218725801250923",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      600.0,
+      528.75,
+      747.34375,
+      545.25
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1038697472628885611",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      6391.0,
+      365.0625,
+      6423.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4117903918328552045",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#15206925797810535769",
+      "#1719008528407717173",
+      "#11282294002164573368",
+      "#16316057305256682557",
+      "#12478037466062129871",
+      "#13874954800076900989",
+      "#57481484532579486",
+      "#12423531934557235871",
+      "#15092824697514692862"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7038980136531309166",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4115.5,
+      372.15625,
+      4132.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2973139411192503917",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4508.0,
+      454.15625,
+      4524.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7276931646915357296",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3902.0,
+      454.15625,
+      3918.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6775106619957964401",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1535.0,
+      471.59375,
+      1551.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9307369643725356141",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      5179.0,
+      365.0625,
+      5211.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3783706450162129523",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3456673938506329605",
+      "#781334870860353429"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14001017086194004591",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5441.5,
+      900.0,
+      5474.0
+    ],
+    "children": [
+      "#7089674767839855217"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7089674767839855217",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5449.5,
+      649.84375,
+      5466.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#91157659939521142",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2027.0,
+      316.0,
+      2043.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13354917491531223671",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2879.0,
+      376.0,
+      2895.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14422929136377684086",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3485.0,
+      376.0,
+      3501.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2213404995073767033",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#1362086902097632709"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1858258114680467566",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6187.5,
+      553.125,
+      6204.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5684617719479801970",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6539.5,
+      372.15625,
+      6556.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4967716102711498873",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6793.5,
+      489.3125,
+      6810.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13874954800076900989",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      872.0,
+      359.03125,
+      888.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11196551973324345459",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      7603.0,
+      365.0625,
+      7635.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11406876361517725311",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      455.0,
+      476.625,
+      471.5
+    ],
+    "children": [
+      "#6494681812540418869"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5328315554428914818",
+    "role": "Dialog",
+    "label": "Ayarlar",
+    "bounds": [
+      293.0,
+      310.0,
+      907.0,
+      490.0
+    ],
+    "children": [
+      "#14008285402690262905",
+      "#15097256424773967157"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14096243103226812547",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2387.0,
+      454.15625,
+      2403.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4815276323401194115",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4369.5,
+      474.25,
+      4386.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15496673186517940357",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      5089.5,
+      359.03125,
+      5106.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#281636072801656454",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1061.0,
+      436.6875,
+      1077.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2268421520122139782",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3844171847930252146",
+      "#12624389816164883935"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1749695935247113863",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4140.0,
+      580.0,
+      4172.5
+    ],
+    "children": [
+      "#3248543364090391552"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7192588363813172873",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#1240862254419432763"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4424597485931310729",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      1437.5,
+      659.34375,
+      1470.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10401833989740271237",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5146.5,
+      469.90625,
+      5163.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14804174484849246852",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      6694.0,
+      365.0625,
+      6726.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7941057726903816334",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4122863980800565051",
+      "#13968608360194510227"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10037666079787018894",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7673.5,
+      402.03125,
+      7694.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18346115049140229776",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4811.0,
+      454.15625,
+      4827.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6155798452003502226",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      2362.5,
+      359.03125,
+      2379.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11946583267679604373",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      4573.0,
+      365.0625,
+      4605.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15517846365441091221",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5352.0,
+      580.0,
+      5384.5
+    ],
+    "children": [
+      "#5325559533216320698"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10313773593004581015",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3542.0,
+      316.0,
+      3558.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7466595432788612245",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      5482.0,
+      365.0625,
+      5514.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7602215889581212825",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      1567.5,
+      365.0625,
+      1600.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15159335249233135769",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      5392.5,
+      359.03125,
+      5409.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9442911861979019419",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      3967.0,
+      365.0625,
+      3999.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3972532068694446741",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5752.5,
+      486.5625,
+      5769.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5125046268915462813",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1335.0,
+      391.5,
+      1356.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#57481484532579486",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      896.5,
+      454.15625,
+      913.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12423531934557235871",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      921.0,
+      900.0,
+      953.5
+    ],
+    "children": [
+      "#7354381801834173280"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1804833882909641877",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      7473.0,
+      659.34375,
+      7505.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14105327352618301093",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3025.5,
+      446.34375,
+      3042.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#249596997456371365",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6515.0,
+      376.0,
+      6531.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4043688114440747175",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3231.0,
+      580.0,
+      3263.5
+    ],
+    "children": [
+      "#5260087589251877110"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15933123413510620328",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2419.5,
+      413.96875,
+      2436.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18047918191569730729",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4835.5,
+      900.0,
+      4868.0
+    ],
+    "children": [
+      "#4885787930777733719"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5474386420452040874",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3812.5,
+      372.15625,
+      3829.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13393020662010750120",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#15517846365441091221",
+      "#5689764324521687446"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12259699799639616172",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      2059.5,
+      359.03125,
+      2076.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6908693871777375916",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      2452.0,
+      365.0625,
+      2484.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3057046382441925806",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      5958.0,
+      659.34375,
+      5990.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11009134495793433259",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      6261.0,
+      659.34375,
+      6293.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17588520556104813744",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      300.0,
+      426.0,
+      373.3125,
+      447.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10286766268527459504",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      831.5,
+      659.34375,
+      864.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15677823001671379634",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      839.5,
+      316.0,
+      856.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11982644951556424883",
+    "role": "Button",
+    "label": "Görünüm",
+    "bounds": [
+      406.6875,
+      371.5,
+      493.6875,
+      404.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16450834325468221108",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#8707918827268552675",
+      "#11392538632004725093"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4669260488475708596",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6158.5,
+      353.34375,
+      6179.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4154143421810128055",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      3877.5,
+      359.03125,
+      3894.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11282294002164573368",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      782.5,
+      376.0,
+      799.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16431210030491107002",
+    "role": "Button",
+    "label": "▤  New Project",
+    "bounds": [
+      630.0,
+      390.5,
+      796.0,
+      434.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8183830614100952251",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      593.5,
+      454.15625,
+      610.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17231707059838365371",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4043688114440747175",
+      "#12982892431656810171"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12982892431656810171",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      3231.0,
+      659.34375,
+      3263.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14574408022843498171",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5057.0,
+      316.0,
+      5073.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5325559533216320698",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5360.0,
+      316.0,
+      5376.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9068405977355814081",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5966.0,
+      316.0,
+      5982.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15344506766828049601",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6358.5,
+      485.28125,
+      6375.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14651446997298922692",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7727.0,
+      376.0,
+      7743.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5706728935316882122",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6236.5,
+      372.15625,
+      6253.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9632438235311653579",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#6736718042655501365",
+      "#11009134495793433259"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11650522211252859084",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10691480046861604733",
+      "#13600530936097726410"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13214771668342121165",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      1134.5,
+      659.34375,
+      1167.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18051152638801357516",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6326.0,
+      454.15625,
+      6342.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12478037466062129871",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#533928157678521076",
+      "#10286766268527459504"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15033249241143393998",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6875.0,
+      316.0,
+      6891.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#372385043403304656",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7235.0,
+      454.15625,
+      7251.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3230952273066054866",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#11322820707525540242",
+      "#13840633771896058422"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7335379116536447699",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6842.5,
+      372.15625,
+      6859.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10634911091230217940",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2273.0,
+      376.0,
+      2289.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10958074741994998999",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      618.0,
+      900.0,
+      650.5
+    ],
+    "children": [
+      "#8211549597125860729"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9524641886644328152",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#16033629661141536171"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17143285091546499289",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      7170.0,
+      580.0,
+      7202.5
+    ],
+    "children": [
+      "#5337529695676950021"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15749781839329098970",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6047.5,
+      900.0,
+      6080.0
+    ],
+    "children": [
+      "#4510037070018867217"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18249937679242544863",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1364.0,
+      653.5,
+      1380.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10243289708055050976",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2330.0,
+      316.0,
+      2346.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14821086495900667616",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4229.5,
+      900.0,
+      4262.0
+    ],
+    "children": [
+      "#2209309551315680823"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17210795082233438434",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      4180.5,
+      359.03125,
+      4197.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15040233805210833123",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#8637552187629454311",
+      "#8303644820811144166",
+      "#13161697273738167272",
+      "#13887039531176570623",
+      "#2701795592712125815",
+      "#2123808616778864888",
+      "#14245582137507884888",
+      "#15749781839329098970",
+      "#17496386387893049684"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16734760978056927972",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6764.5,
+      381.90625,
+      6785.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12363828576164657890",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      7210.5,
+      359.03125,
+      7227.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15800361639017930985",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2714.5,
+      900.0,
+      2747.0
+    ],
+    "children": [
+      "#15882589384797658941"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3223258117405639401",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4451.0,
+      316.0,
+      4467.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10282480364234132715",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      600.0,
+      556.75,
+      722.53125,
+      573.25
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12375932647952131819",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1413.0,
+      372.15625,
+      1429.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10699360323827578096",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      360.0,
+      556.75,
+      448.75,
+      573.25
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11384330065891593971",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6932.0,
+      454.15625,
+      6948.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#533928157678521076",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      831.5,
+      580.0,
+      864.0
+    ],
+    "children": [
+      "#15677823001671379634"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5260087589251877110",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3239.0,
+      316.0,
+      3255.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5013107538141831415",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1970.0,
+      376.0,
+      1986.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16867854679326774520",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      3361.0,
+      365.0625,
+      3393.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2123808616778864888",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      5998.5,
+      359.03125,
+      6015.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3292601017306602236",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      4483.5,
+      359.03125,
+      4500.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14485757729284299518",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      3574.5,
+      359.03125,
+      3591.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15092824697514692862",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      961.5,
+      365.0625,
+      994.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8779309988449676543",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      536.5,
+      316.0,
+      553.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13887039531176570623",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5933.5,
+      372.15625,
+      5950.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14780062458743723266",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#2440403608791638518",
+      "#12807436703891658055"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15815271834357253891",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      7267.5,
+      512.0,
+      7284.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5201616204247126279",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#114485583240940882",
+      "#14859703729097234408",
+      "#1057130725689668411"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14406589833235432203",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3934.5,
+      518.125,
+      3951.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16370842635634125581",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7121.0,
+      376.0,
+      7137.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15065107093181648654",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#17298770014379876806"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16588799099112046351",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1388.5,
+      376.0,
+      1405.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5646719073014718735",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5303.0,
+      376.0,
+      5319.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15550562573924778771",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#17011168920620666925",
+      "#4007565407945082756"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12549241845696635668",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5744.5,
+      900.0,
+      5777.0
+    ],
+    "children": [
+      "#3972532068694446741"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7288658284447682841",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      569.0,
+      359.03125,
+      585.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12119634807050472220",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3845.0,
+      316.0,
+      3861.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13265245151510579999",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      4140.0,
+      659.34375,
+      4172.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15323974596385416480",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1527.0,
+      900.0,
+      1559.5
+    ],
+    "children": [
+      "#6775106619957964401"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10712370388480348961",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4340.5,
+      355.15625,
+      4361.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11049488743083930402",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#15065107093181648654",
+      "#242106569091635214"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14423882344878586143",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4394.0,
+      376.0,
+      4410.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10477919988552475425",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5114.0,
+      454.15625,
+      5130.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16394242020868256033",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4669260488475708596",
+      "#1858258114680467566",
+      "#12719843915642690503",
+      "#5706728935316882122",
+      "#9632438235311653579",
+      "#14355329955482700767",
+      "#18051152638801357516",
+      "#9236987472984987033",
+      "#1038697472628885611"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16122617242081219874",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6956.5,
+      900.0,
+      6989.0
+    ],
+    "children": [
+      "#10642168674409765715"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16169633929638783272",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1502.5,
+      454.15625,
+      1519.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10734569069415061291",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1085.5,
+      376.0,
+      1102.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4068253198544209709",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10425427541075382204",
+      "#7036530578648624515",
+      "#4537275885219065381",
+      "#17008149333742667694",
+      "#3783706450162129523",
+      "#4433565713076328831",
+      "#10096051084454048244",
+      "#15800361639017930985",
+      "#9910312933406985270"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5992810798397930797",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#8780289294366691317",
+      "#16228667069756918698",
+      "#14422929136377684086",
+      "#6869611464319226262",
+      "#14780062458743723266",
+      "#14485757729284299518",
+      "#5944544515398831199",
+      "#7478358584410412615",
+      "#8680973796222397380"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14687619014802955055",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6572.0,
+      316.0,
+      6588.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3066360333014159665",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      317.0,
+      352.15625,
+      338.0
+    ],
+    "children": [
+      "#5293702737770236722"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5293702737770236722",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      300.0,
+      317.0,
+      352.15625,
+      338.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13988331398889472306",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      6604.5,
+      359.03125,
+      6621.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6494681812540418869",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      300.0,
+      455.0,
+      476.625,
+      471.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15097256424773967157",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#5201616204247126279"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1719008528407717173",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      758.0,
+      455.8125,
+      774.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10683071366841839928",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      1846.0,
+      365.0625,
+      1878.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4152570835830256953",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      545.5,
+      265.0,
+      654.4375,
+      307.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5825925879246819130",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2633.0,
+      316.0,
+      2649.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4122863980800565051",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      528.5,
+      580.0,
+      561.0
+    ],
+    "children": [
+      "#8779309988449676543"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1240862254419432763",
+    "role": "Pane",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#2213404995073767033"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4165388229003139388",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      545.53125,
+      265.0,
+      654.46875,
+      307.5
+    ],
+    "children": [
+      "#4152570835830256953"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15882589384797658941",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2722.5,
+      492.65625,
+      2739.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12590348771117592381",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      7300.0,
+      365.0625,
+      7332.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1057130725689668411",
+    "role": "ScrollBar",
+    "label": null,
+    "bounds": [
+      890.0,
+      371.5,
+      900.0,
+      483.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14537432578600009027",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1134.5,
+      580.0,
+      1167.0
+    ],
+    "children": [
+      "#6445495239356161876"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10394098471956846406",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4540.5,
+      525.53125,
+      4557.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12807436703891658055",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      3534.0,
+      659.34375,
+      3566.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11469504734733714760",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5630.5,
+      372.15625,
+      5647.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12816757076035515207",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#12735795768673844607",
+      "#5578423512395685873"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12150051095261629258",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1716.0,
+      372.15625,
+      1732.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12289797604754985803",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#11487943789092061272",
+      "#281636072801656454",
+      "#10734569069415061291",
+      "#17202455936597490766",
+      "#15047085813849430090",
+      "#16543152395273483814",
+      "#16173916527510335572",
+      "#4439227127632882663",
+      "#12534865953314391072"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2984733934055229770",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4643.5,
+      376.59375,
+      4664.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10671990571116045133",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      360.0,
+      528.75,
+      501.40625,
+      545.25
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#921717475153177423",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7538.0,
+      454.15625,
+      7554.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11753203849396364113",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      4754.0,
+      316.0,
+      4770.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#114485583240940882",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3066360333014159665",
+      "#2720907896392691078"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10914122039239451986",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1638.0,
+      338.46875,
+      1659.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6445495239356161876",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1142.5,
+      316.0,
+      1159.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14586725818057910610",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1994.5,
+      372.15625,
+      2011.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18060755087737234260",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3763.5,
+      472.78125,
+      3780.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10676256309493943637",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3926.5,
+      900.0,
+      3959.0
+    ],
+    "children": [
+      "#14406589833235432203"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14245582137507884888",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6023.0,
+      454.15625,
+      6039.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15206925797810535769",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      729.0,
+      357.25,
+      750.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17496386387893049684",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      6088.0,
+      365.0625,
+      6120.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10642168674409765715",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6964.5,
+      478.90625,
+      6981.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10196617469995508565",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      7473.0,
+      580.0,
+      7505.5
+    ],
+    "children": [
+      "#5967429471664347164"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2386927148919683923",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      7776.0,
+      900.0,
+      7808.5
+    ],
+    "children": [
+      "#5355194434456328141"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12251849647916511582",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7399.5,
+      552.875,
+      7416.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6559801711465939807",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      2149.0,
+      365.0625,
+      2181.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7354381801834173280",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      929.0,
+      461.96875,
+      945.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9562700362286369121",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1781.0,
+      454.15625,
+      1797.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#346926143921306975",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5606.0,
+      376.0,
+      5622.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14626557682520944993",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6269.0,
+      316.0,
+      6285.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12128722556287548773",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      300.0,
+      479.5,
+      376.0,
+      496.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11987318150158837605",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10914122039239451986",
+      "#13305730290241675183",
+      "#3742941360512721331",
+      "#12150051095261629258",
+      "#15550562573924778771",
+      "#9562700362286369121",
+      "#2607946446641749061",
+      "#10683071366841839928"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4092947877113044326",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3320.5,
+      900.0,
+      3353.0
+    ],
+    "children": [
+      "#4722199713164037506"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11392538632004725093",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      4443.0,
+      659.34375,
+      4475.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14823851290889204070",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#5433212034696519208",
+      "#8056595464567007206"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18228249403663437158",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10196617469995508565",
+      "#1804833882909641877"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11148944557255276395",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      600.0,
+      528.75,
+      747.34375,
+      545.25
+    ],
+    "children": [
+      "#4558218725801250923"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2608636375215517036",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#10712370388480348961",
+      "#4815276323401194115",
+      "#14423882344878586143",
+      "#14520597345009834030",
+      "#16450834325468221108",
+      "#3292601017306602236",
+      "#2973139411192503917",
+      "#6675484252314991003",
+      "#11946583267679604373"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3038292377571091303",
+    "role": "Button",
+    "label": "Yerel Sunucuyu Etkinleştir",
+    "bounds": [
+      300.0,
+      7816.5,
+      482.15625,
+      7849.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18025294796860088175",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2411.5,
+      900.0,
+      2444.0
+    ],
+    "children": [
+      "#15933123413510620328"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3844171847930252146",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3837.0,
+      580.0,
+      3869.5
+    ],
+    "children": [
+      "#12119634807050472220"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15227763410928143218",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4066.5,
+      517.78125,
+      4083.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11597586594002780022",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#14746459854097060347",
+      "#489136339782212131",
+      "#10634911091230217940",
+      "#2710306356371528665",
+      "#11650522211252859084",
+      "#6155798452003502226",
+      "#14096243103226812547",
+      "#18025294796860088175",
+      "#6908693871777375916"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8229381910434872182",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#1749695935247113863",
+      "#13265245151510579999"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2701795592712125815",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#12722860432939818007",
+      "#3057046382441925806"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14008285402690262905",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8211549597125860729",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      626.0,
+      461.0625,
+      642.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12023594724636354425",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3206.5,
+      372.15625,
+      3223.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12267851832153128827",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      5663.0,
+      316.0,
+      5679.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15086274755428891005",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1945.5,
+      467.03125,
+      1962.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10691480046861604733",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2322.0,
+      580.0,
+      2354.5
+    ],
+    "children": [
+      "#10243289708055050976"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4433565713076328831",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      2665.5,
+      359.03125,
+      2682.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11015439150846190975",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2993.0,
+      454.15625,
+      3009.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2140322189106214783",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3631.5,
+      457.8125,
+      3648.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12220507363168852866",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#582677518133859764",
+      "#11406876361517725311",
+      "#9290485169747586118",
+      "#10123529300796189193",
+      "#7941057726903816334",
+      "#7288658284447682841",
+      "#8183830614100952251",
+      "#10958074741994998999",
+      "#17768493057137904071"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4599412186031312771",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2084.0,
+      454.15625,
+      2100.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4007565407945082756",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      1740.5,
+      659.34375,
+      1773.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4801050802188069765",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      360.0,
+      490.5,
+      444.21875,
+      507.0
+    ],
+    "children": [
+      "#4446360538544531005"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2720907896392691078",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#17262100261105262131"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7036530578648624515",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2551.5,
+      527.15625,
+      2568.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15724808912885210504",
+    "role": "Window",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#7192588363813172873",
+      "#5328315554428914818"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8914154955610654083",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2903.5,
+      372.15625,
+      2920.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8378232752235114888",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3182.0,
+      376.0,
+      3198.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3218476557527607691",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      360.0,
+      528.75,
+      501.40625,
+      545.25
+    ],
+    "children": [
+      "#10671990571116045133"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4722199713164037506",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      3328.5,
+      465.6875,
+      3345.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8596109805097963905",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      4786.5,
+      359.03125,
+      4803.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14970244590212740485",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4946.5,
+      327.71875,
+      4967.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6110009337386857353",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#6786724930645682644",
+      "#7241552743860619666",
+      "#5646719073014718735",
+      "#18168598724264064943",
+      "#13393020662010750120",
+      "#15159335249233135769",
+      "#6428834109831433619",
+      "#14001017086194004591",
+      "#7466595432788612245"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3643723025813437328",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4352005920409941071",
+      "#513657624996285845",
+      "#13354917491531223671",
+      "#8914154955610654083",
+      "#1194186060697652783",
+      "#4670094947812470189",
+      "#11015439150846190975",
+      "#7153790123844505497",
+      "#16807392111086625245"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3220296465650639754",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      7513.5,
+      359.03125,
+      7530.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7241552743860619666",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5278.5,
+      588.59375,
+      5295.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13968608360194510227",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      528.5,
+      659.34375,
+      561.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6428834109831433619",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5417.0,
+      454.15625,
+      5433.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#781334870860353429",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      2625.0,
+      659.34375,
+      2657.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#513657624996285845",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2854.5,
+      504.6875,
+      2871.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6869611464319226262",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3509.5,
+      372.15625,
+      3526.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5689764324521687446",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      5352.0,
+      659.34375,
+      5384.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7153790123844505497",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3017.5,
+      900.0,
+      3050.0
+    ],
+    "children": [
+      "#14105327352618301093"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12735795768673844607",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5655.0,
+      580.0,
+      5687.5
+    ],
+    "children": [
+      "#12267851832153128827"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6675484252314991003",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4532.5,
+      900.0,
+      4565.0
+    ],
+    "children": [
+      "#10394098471956846406"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17711912675891811740",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4975.5,
+      429.0625,
+      4992.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15444163445476177821",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1437.5,
+      580.0,
+      1470.0
+    ],
+    "children": [
+      "#18338972296002281497"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9236987472984987033",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6350.5,
+      900.0,
+      6383.0
+    ],
+    "children": [
+      "#15344506766828049601"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11322820707525540242",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      6564.0,
+      580.0,
+      6596.5
+    ],
+    "children": [
+      "#14687619014802955055"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5979406172246258080",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6629.0,
+      454.15625,
+      6645.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4865356980781674387",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7145.5,
+      372.15625,
+      7162.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1194853550957627808",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      7170.0,
+      659.34375,
+      7202.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4990498401275032476",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7751.5,
+      454.15625,
+      7768.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#9539888971307447720",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7448.5,
+      372.15625,
+      7465.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16228667069756918698",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3460.5,
+      464.90625,
+      3477.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16033629661141536171",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3218476557527607691",
+      "#11148944557255276395",
+      "#5966773010879188442",
+      "#5046597309957808644"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4670094947812470189",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      2968.5,
+      359.03125,
+      2985.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17008149333742667694",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2600.5,
+      372.15625,
+      2617.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13305730290241675183",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1667.0,
+      478.71875,
+      1683.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13056057390827911086",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      5138.5,
+      900.0,
+      5171.0
+    ],
+    "children": [
+      "#10401833989740271237"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10043384736416850865",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1748.5,
+      316.0,
+      1765.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17913067187647693233",
+    "role": "Button",
+    "label": "Gelişmiş",
+    "bounds": [
+      501.6875,
+      371.5,
+      583.65625,
+      404.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#15766240035217292722",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1232.0,
+      610.75,
+      1248.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#582677518133859764",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      426.0,
+      373.3125,
+      447.0
+    ],
+    "children": [
+      "#17588520556104813744"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3742941360512721331",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1691.5,
+      376.0,
+      1708.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11217595767818633138",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      1916.5,
+      378.40625,
+      1937.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6997108359251021747",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2019.0,
+      580.0,
+      2051.5
+    ],
+    "children": [
+      "#91157659939521142"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8028264550577292211",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3788.0,
+      376.0,
+      3804.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18168598724264064943",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5327.5,
+      372.15625,
+      5344.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12721342367072193460",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#3539642485272789569",
+      "#12251849647916511582",
+      "#13358052571975827911",
+      "#9539888971307447720",
+      "#18228249403663437158",
+      "#3220296465650639754",
+      "#921717475153177423",
+      "#161199149546841035",
+      "#11196551973324345459"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10425427541075382204",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2522.5,
+      337.25,
+      2543.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3836071700567218624",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      3271.5,
+      359.03125,
+      3288.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#18213586792375282625",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#6159207059063093765",
+      "#18060755087737234260",
+      "#8028264550577292211",
+      "#5474386420452040874",
+      "#2268421520122139782",
+      "#4154143421810128055",
+      "#7276931646915357296",
+      "#10676256309493943637",
+      "#9442911861979019419"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17735097809454640067",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      438.875,
+      323.5,
+      761.15625,
+      342.5
+    ],
+    "children": [
+      "#3209998083532205047"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14735760392294597060",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#11217595767818633138",
+      "#15086274755428891005",
+      "#5013107538141831415",
+      "#14586725818057910610",
+      "#5918768500920452591",
+      "#12259699799639616172",
+      "#4599412186031312771",
+      "#12142127420258781780",
+      "#6559801711465939807"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1362086902097632709",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#4165388229003139388",
+      "#17735097809454640067",
+      "#11049488743083930402",
+      "#976879512231049307"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17298770014379876806",
+    "role": "Button",
+    "label": "＋  Open Workspace",
+    "bounds": [
+      404.0,
+      390.5,
+      614.0,
+      434.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#17768493057137904071",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      658.5,
+      365.0625,
+      691.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8680973796222397380",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      3664.0,
+      365.0625,
+      3696.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11883838852957752260",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4091.0,
+      376.0,
+      4107.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13600530936097726410",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      2322.0,
+      659.34375,
+      2354.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14083456643390444491",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3157.5,
+      522.3125,
+      3174.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3249354117892037067",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      4270.0,
+      365.0625,
+      4302.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#1628855885736305094",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4721.5,
+      372.15625,
+      4738.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6955738131358123973",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5581.5,
+      474.40625,
+      5598.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12719843915642690503",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6212.0,
+      376.0,
+      6228.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#769590012729584579",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      6490.5,
+      558.375,
+      6507.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13358052571975827911",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7424.0,
+      376.0,
+      7440.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#161199149546841035",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      7562.5,
+      900.0,
+      7595.0
+    ],
+    "children": [
+      "#1377213989085529695"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5355194434456328141",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      7784.0,
+      459.6875,
+      7800.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6786724930645682644",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5249.5,
+      413.96875,
+      5270.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14523514448615762901",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      4037.5,
+      373.65625,
+      4058.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2710306356371528665",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2297.5,
+      372.15625,
+      2314.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5966773010879188442",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      360.0,
+      556.75,
+      448.75,
+      573.25
+    ],
+    "children": [
+      "#10699360323827578096"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#16807392111086625245",
+    "role": "Button",
+    "label": "Bağla",
+    "bounds": [
+      300.0,
+      3058.0,
+      365.0625,
+      3090.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#287176527658129373",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      7259.5,
+      900.0,
+      7292.0
+    ],
+    "children": [
+      "#15815271834357253891"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12624389816164883935",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      3837.0,
+      659.34375,
+      3869.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14355329955482700767",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      6301.5,
+      359.03125,
+      6318.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8376264524796735457",
+    "role": "Link",
+    "label": "Anahtar al",
+    "bounds": [
+      300.0,
+      1478.0,
+      359.03125,
+      1494.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8707918827268552675",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      4443.0,
+      580.0,
+      4475.5
+    ],
+    "children": [
+      "#3223258117405639401"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#465939466678836707",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5000.0,
+      376.0,
+      5016.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14643238025615815654",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      2928.0,
+      659.34375,
+      2960.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#4439227127632882663",
+    "role": "TextInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      1224.0,
+      900.0,
+      1256.5
+    ],
+    "children": [
+      "#15766240035217292722"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14859703729097234408",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#5916950633694723628"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8637552187629454311",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5855.5,
+      392.5,
+      5876.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8303644820811144166",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5884.5,
+      517.34375,
+      5901.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13161697273738167272",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      5909.0,
+      376.0,
+      5925.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2784702647608997356",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#8717003708000885765",
+      "#14083456643390444491",
+      "#8378232752235114888",
+      "#12023594724636354425",
+      "#17231707059838365371",
+      "#3836071700567218624",
+      "#16976663112782695431",
+      "#4092947877113044326",
+      "#16867854679326774520"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8056595464567007206",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      6867.0,
+      659.34375,
+      6899.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12812984463255867366",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7096.5,
+      519.625,
+      7113.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5918768500920452591",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#6997108359251021747",
+      "#7164241519432440880"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#11095077820420073968",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#15444163445476177821",
+      "#4424597485931310729"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#7082361807732704751",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      2936.0,
+      316.0,
+      2952.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#5578423512395685873",
+    "role": "Button",
+    "label": "Göster",
+    "bounds": [
+      588.0,
+      5655.0,
+      659.34375,
+      5687.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#13916314626366658545",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      6661.5,
+      488.28125,
+      6678.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10096051084454048244",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2690.0,
+      454.15625,
+      2706.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#8780289294366691317",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      3431.5,
+      368.65625,
+      3452.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#2440403608791638518",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      3534.0,
+      580.0,
+      3566.5
+    ],
+    "children": [
+      "#10313773593004581015"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12206284064937657847",
+    "role": "GenericContainer",
+    "label": null,
+    "bounds": null,
+    "children": [
+      "#14523514448615762901",
+      "#15227763410928143218",
+      "#11883838852957752260",
+      "#7038980136531309166",
+      "#8229381910434872182",
+      "#17210795082233438434",
+      "#14281580245328828518",
+      "#14821086495900667616",
+      "#3249354117892037067"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#3209998083532205047",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      439.015625,
+      323.5,
+      761.296875,
+      342.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#6167495390702509049",
+    "role": "PasswordInput",
+    "label": null,
+    "bounds": [
+      300.0,
+      2928.0,
+      580.0,
+      2960.5
+    ],
+    "children": [
+      "#7082361807732704751"
+    ],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#10342411457251395578",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      7702.5,
+      523.03125,
+      7719.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#14746459854097060347",
+    "role": "Label",
+    "label": null,
+    "bounds": [
+      300.0,
+      2219.5,
+      323.90625,
+      2240.5
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  },
+  {
+    "id": "#12876938173218476543",
+    "role": "TextRun",
+    "label": null,
+    "bounds": [
+      316.0,
+      1813.5,
+      436.9375,
+      1830.0
+    ],
+    "children": [],
+    "hidden": false,
+    "clips_children": false
+  }
+]

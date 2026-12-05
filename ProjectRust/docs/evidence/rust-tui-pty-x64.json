@@ -1,0 +1,36 @@
+{
+  "platform": "Darwin arm64",
+  "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/releases/x86_64-apple-darwin/coded",
+  "binary_sha256": "daad4161e8b3039d6864f718c3ba5694f12fa45d9e609aab5960fcf1753f9888",
+  "wide": [
+    120,
+    36
+  ],
+  "narrow": [
+    78,
+    24
+  ],
+  "checks": {
+    "startup": "PASS",
+    "dashboard": "PASS",
+    "live_model_discovery_picker": "PASS",
+    "real_http_stream": "PASS",
+    "tool_permission_allow": "PASS",
+    "stream_cancel": "PASS",
+    "autosave": "PASS",
+    "clear_resume": "PASS",
+    "help_overlay": "PASS",
+    "mode_switch": "PASS",
+    "theme_persistence": "PASS",
+    "word_delete": "PASS",
+    "kernel_resize": "PASS",
+    "ctrl_c_exit": "PASS",
+    "terminal_attributes_restored": "PASS",
+    "SIGTERM_terminal_restoration": "PASS",
+    "original_normal_screen_buffer": "PASS"
+  },
+  "exit_codes": {
+    "normal": 0,
+    "SIGTERM": 130
+  }
+}

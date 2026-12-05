@@ -1,6 +1,7 @@
 import type { CodedConfig, ProviderConfig } from '../config.js';
 import { CodedError } from '../errors.js';
 import { contextWindowFor, parseModelRef } from '../models.js';
+import { isLocalEndpoint, providerPreset } from './presets.js';
 import type { Provider } from '../types.js';
 import { AnthropicProvider } from './anthropic.js';
 import { GoogleProvider } from './google.js';
@@ -9,6 +10,7 @@ import { OpenAiProvider } from './openai.js';
 export { AnthropicProvider } from './anthropic.js';
 export { GoogleProvider } from './google.js';
 export { OpenAiProvider } from './openai.js';
+export { fetchOpenRouterModels, mapOpenRouterModel, clearOpenRouterModelsCache } from './openrouter.js';
 
 export function createProvider(
   id: string,
@@ -22,11 +24,10 @@ export function createProvider(
     case 'google':
       return new GoogleProvider(id, config, fetchImpl);
     case 'openai': {
-      const baseURL = config.baseURL ?? 'https://api.openai.com/v1';
-      const isCloud = /api\.openai\.com|api\.meta\.ai|openrouter\.ai|api\.groq\.com|api\.mistral\.ai|api\.together\.xyz|api\.deepseek\.com/.test(
-        baseURL,
-      );
-      if (!config.apiKey && isCloud) {
+      const preset = providerPreset(id);
+      const baseURL = config.baseURL ?? preset?.baseURL ?? 'https://api.openai.com/v1';
+      const local = isLocalEndpoint(baseURL) || preset?.local === true;
+      if (!config.apiKey && !local) {
         const env = providerEnv(id);
         throw new CodedError(
           `No API key configured for "${id}". Set ${env} or add providers.${id}.apiKey to ~/.coded/config.json.`,
@@ -41,7 +42,9 @@ export function createProvider(
 }
 
 /** The environment variable a user is expected to set for a known provider. */
-function providerEnv(id: string): string {
+export function providerEnv(id: string): string {
+  const preset = providerPreset(id);
+  if (preset?.env) return preset.env;
   switch (id) {
     case 'openai':
       return 'OPENAI_API_KEY';
@@ -49,12 +52,6 @@ function providerEnv(id: string): string {
       return 'ANTHROPIC_API_KEY';
     case 'google':
       return 'GEMINI_API_KEY';
-    case 'meta':
-      return 'META_API_KEY';
-    case 'openrouter':
-      return 'OPENROUTER_API_KEY';
-    case 'groq':
-      return 'GROQ_API_KEY';
     default:
       return 'OPENAI_API_KEY';
   }

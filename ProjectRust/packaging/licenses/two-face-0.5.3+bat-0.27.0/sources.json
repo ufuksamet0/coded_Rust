@@ -1,0 +1,7 @@
+{
+  "version": "0.5.3+bat-0.27.0",
+  "source": "two_face::acknowledgement::listing().for_syntaxes() from the locked crate",
+  "acknowledgement_asset_sha256": "a8133ed263938bd486a089695be8ebe4bbb434cdbded7f6712f14ef03d06d286",
+  "notice_sha256": "30bc869dacc41b2d883c73e201e76ebaee6102b4d8f9d8a9369f3e22184934d4",
+  "helper_sha256": "06c8c32331fc17407177b6194ba14414be62f741783ffc1ff2085c9062b1d024"
+}

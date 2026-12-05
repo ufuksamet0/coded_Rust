@@ -1,0 +1,21 @@
+{
+  "fixture": "native-fresh-fixture.json",
+  "session_path": "/private/tmp/coded-native-gate-w1t6xkfp/home/sessions/workspace-ncss5w/2026-12-04T23-05-31-245Z-53f998.json",
+  "session_sha256": "370c226ebb87bd287efbbfa4d4adba0c28d8809c0076cc1cd0b3a1e412086c93",
+  "message_count": 12,
+  "saved_checks": [
+    "exact Unicode SSE response",
+    "approved process result and metadata",
+    "denied permission result",
+    "cancelled partial prefix",
+    "usage totals",
+    "workspace identity",
+    "preserved unknown preference",
+    "outer dimensions",
+    "recent workspace",
+    "0600 preferences",
+    "exact tested bundle hash"
+  ],
+  "result": "PASS",
+  "scope": "Disk assertions for this isolated fixture; native UI actions and restart are separately observed evidence."
+}

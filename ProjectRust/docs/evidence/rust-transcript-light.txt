@@ -1,0 +1,42 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Coded v0.1.0   Sohbet  Modeller  Oturumlar  Yardım    ● fixture/test · build                                       │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭ Sohbet ─────────────────────────────────────────────────────────────────────────╮ ╭ Dashboard ───────────────────────╮
+│↑ 11 önceki mesaj · PgUp                                                         │ │ARAÇLAR                           │
+│                                                                                 │ │● read_file                       │
+│◈ Coded 04:35                                                                    │ │● write_file                      │
+│The isolated fixture tool completed. Session history is retained.                │ │● edit_file                       │
+│                                                                                 │ │● list_dir                        │
+│▣ Sen 04:35                                                                      │ │● glob                            │
+│╭───────────────────────────────────────────────────────────────────────────────╮│ │● grep                            │
+││ diff permission fixture                                                       ││ │● run_command                     │
+│╰───────────────────────────────────────────────────────────────────────────────╯│ │                                  │
+│                                                                                 │ │PROJE                             │
+│✓ Yaz review.txt · +40 −40 · 1ms 04:35                                           │ │workspace                         │
+│  @@ -1,40 +1,40 @@                                                              │ │main                              │
+│    1     -old row 0                                                             │ │                                  │
+│        1 +new row 0                                                             │ │KAYNAKLAR                         │
+│    2     -old row 1                                                             │ │CPU 48% · 8 çekirdek              │
+│        2 +new row 1                                                             │ │RAM 7.8/8.0 GiB                   │
+│    3     -old row 2                                                             │ │RSS 15 MiB                        │
+│        3 +new row 2                                                             │ │                                  │
+│    4     -old row 3                                                             │ │BAĞLAM 0%                         │
+│        4 +new row 3                                                             │ │▱▱▱▱▱▱▱▱▱▱▱▱                      │
+│    5     -old row 4                                                             │ │175 / 128k                        │
+│  [+] 71 satır daha                                                              │ │                                  │
+│                                                                                 │ │                                  │
+│◈ Coded 04:35                                                                    │ │                                  │
+│The isolated fixture tool completed. Session history is retained.                │ │                                  │
+│                                                                                 │ │                                  │
+│ ℹ 100 input · 75 output · 175 total                                             │ │                                  │
+│ Cost estimate unavailable for this model                                        │ │                                  │
+│ per-turn output █████                                                           │ │                                  │
+│                                                                                 │ │                                  │
+│                                                                                 │ │                                  │
+│                                                                                 │ │                                  │
+╰─────────────────────────────────────────────────────────────────────────────────╯ ╰──────────────────────────────────╯
+╭ › Mesaj ─────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│/ komutlar · @ dosya · ctrl+j satır                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+● Hazır │ workspace │ build │ ctx 175/128k ▱▱▱▱▱▱ │ / komutlar · @ dosya · Shift+Tab mod

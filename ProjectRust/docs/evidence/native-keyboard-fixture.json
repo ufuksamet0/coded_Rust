@@ -1,0 +1,8 @@
+{
+  "bundle": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded Keyboard Gate abca230f.app",
+  "bundle_id": "dev.coded.rust.keyboard-gate-abca230f",
+  "home": "/private/tmp/coded-keyboard-c9p095sk",
+  "source_binary_sha256": "ba2ab4260b741e845a2e315fb6565419ee53b05efd1b78e40f7f745444331b39",
+  "signed_binary_sha256": "22c60ce2ed4e7e83507d84d56d83eb8ad5ed35e9b17f875fbd142f15af089f62",
+  "scope": "Owned isolated local native keyboard test; no installer or distribution claim"
+}

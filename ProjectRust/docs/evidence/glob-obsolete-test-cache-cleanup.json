@@ -1,0 +1,141 @@
+{
+  "scope": "prior prompt checkpoint generated test executables; core and dependency graph have changed; current root binaries, context memory workload binaries and source retained; no cargo/rustc compiling",
+  "bytes": 150081768,
+  "files": [
+    {
+      "path": "target/debug/deps/agent-39299691268747e1",
+      "bytes": 7348296,
+      "sha256": "ad3f77927b161c80c9881f7c44f576ccb12afed45a97c1c07fe3415908efef5e"
+    },
+    {
+      "path": "target/debug/deps/args-17f98d1b0305b0e9",
+      "bytes": 1945944,
+      "sha256": "4d83d1f6ac96541128905bfd3b74f3d9589227ad0507def9fd696174122b6d9b"
+    },
+    {
+      "path": "target/debug/deps/cli_process-5b4fd83c52712ae7",
+      "bytes": 2196464,
+      "sha256": "ddec56907f2dd554c058cf9856a8d824bd6d2a40e6c6a573beb5d5e650f65568"
+    },
+    {
+      "path": "target/debug/deps/client-1defc510998d3a9c",
+      "bytes": 14068920,
+      "sha256": "696682e516dfa8e7b4839a82a7f0c5c934466c6bf8b20c545ee3cc365408e176"
+    },
+    {
+      "path": "target/debug/deps/coded-efb198fd06c69087",
+      "bytes": 1002344,
+      "sha256": "b04397f4c7a9020db76b55507de43c60ef7be18e218dc37cadc3d5adecfb12d5"
+    },
+    {
+      "path": "target/debug/deps/coded_cli-97b26a4fa3e4600d",
+      "bytes": 1002360,
+      "sha256": "c2a08b653f0a41746736cf443f0d95bf50b34135705f13dd554bc584781052dc"
+    },
+    {
+      "path": "target/debug/deps/coded_core-1b2c6ef1bae0215c",
+      "bytes": 1565608,
+      "sha256": "b1860204121e4b9828f1d989caf689631b47ee4d8512515bb939b624f44537ec"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-19b388f09ab3d1b1",
+      "bytes": 22337776,
+      "sha256": "7f54da40009c2333242f22bef4053a168b8ba553f772f6b882760297ac6d82fd"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-e59990f4caaf039b",
+      "bytes": 22294592,
+      "sha256": "2f749797131142e5a048b513989f0f5e3966f421965148c64e718ca96fc83ea9"
+    },
+    {
+      "path": "target/debug/deps/command_palette-b7b18941b0eebf98",
+      "bytes": 2665312,
+      "sha256": "cf4b296edc9b688199f309199187e6dbcb49f06dd411562616ffd99034ebd48b"
+    },
+    {
+      "path": "target/debug/deps/command_search-79205d3428e80186",
+      "bytes": 2441408,
+      "sha256": "12cbbf279b9a7d81672bc4038e4e3586e9de143cabbbc66a5b6eee390dcf12b8"
+    },
+    {
+      "path": "target/debug/deps/compatibility-567b919b38542b2a",
+      "bytes": 2937808,
+      "sha256": "51c5b8461572e8fcd414b3061659e7e8170f9d0efc85b12acc8715e00df2b76b"
+    },
+    {
+      "path": "target/debug/deps/config_schema-8f708e8c0b1ca5c8",
+      "bytes": 2630560,
+      "sha256": "9cdcbe7621b8590e818a297c2c61b111a73132cbb3ef83b28d8a5202f9376246"
+    },
+    {
+      "path": "target/debug/deps/discovery-50ca9b4c2d545576",
+      "bytes": 9601208,
+      "sha256": "534216b0403b0ecdcb85691c518c89f2691320c5b14a7529b474f2e3f83cc095"
+    },
+    {
+      "path": "target/debug/deps/editor_routing-1efa87e002df72f4",
+      "bytes": 1828496,
+      "sha256": "1a1e6aa8960540196599a375a391f365927028d6dcf8f38485b1e4f936a2e8a2"
+    },
+    {
+      "path": "target/debug/deps/file_completion-a85b7369a19136e7",
+      "bytes": 2177008,
+      "sha256": "6e46082c50cc45dca795d6b6d2c6122e98e4f7367588f99e4216a76958ff921a"
+    },
+    {
+      "path": "target/debug/deps/geometry-83ba7b2e3342bb34",
+      "bytes": 2612904,
+      "sha256": "c2440b9ab9466b3b1a92303b2e0a7b57cc9d4061e330eb69ef420d7472eee7c4"
+    },
+    {
+      "path": "target/debug/deps/markdown-a4e3a88e804ec11b",
+      "bytes": 7498600,
+      "sha256": "674ac130ee34535e170652725fd15f56065083a0ff8b60d626aee83dac4515ec"
+    },
+    {
+      "path": "target/debug/deps/permission-450fe8dcbfc69ba3",
+      "bytes": 3350168,
+      "sha256": "c8054b7123f24e2529a0a82b73cc40934f5d2feee9d50aebf2e917232bbab013"
+    },
+    {
+      "path": "target/debug/deps/permissions_diff-7b5d4f4c27c7ab0e",
+      "bytes": 2459472,
+      "sha256": "734b359a562cbf6f9cca163a51d2beca6392e427eeed2e5a068338d2a7f067d8"
+    },
+    {
+      "path": "target/debug/deps/prompt-9514753c0bf9d7e1",
+      "bytes": 3709496,
+      "sha256": "4000ca6ae36dc9745741d62d9b6099571b34c69f9530a4a8d823c448415b191b"
+    },
+    {
+      "path": "target/debug/deps/provider_streams-bc6d7404aef2bc12",
+      "bytes": 9428960,
+      "sha256": "822ae2e7c6e43c39959cca5de39be8766a5abb517886816a3bb973e0e45dd636"
+    },
+    {
+      "path": "target/debug/deps/session_recovery-699b0840cac814eb",
+      "bytes": 2001040,
+      "sha256": "5efb592a150147896fb693012bae3333e0617d38436efccba65b5ba02d7e385a"
+    },
+    {
+      "path": "target/debug/deps/tools-12e1737730b6dcba",
+      "bytes": 6850648,
+      "sha256": "6d38bd8e391565eecc4833b4f3f1378f97865b25f50fd4e6f60b58e5c6c4830e"
+    },
+    {
+      "path": "target/debug/deps/transcript-546f469688617478",
+      "bytes": 8641272,
+      "sha256": "7fa207dd40174ebd1fa86eb0275a36e8e48c6da0676059932dd243353e6e76ad"
+    },
+    {
+      "path": "target/debug/deps/usage-a097f482f50a186f",
+      "bytes": 2136552,
+      "sha256": "13332f1485006677dd14e5d13cc4a1e642955d388d2e2ad27d4d499019b104d4"
+    },
+    {
+      "path": "target/debug/deps/window-358e79a348c0b864",
+      "bytes": 3348552,
+      "sha256": "4fff0c52b05ceaf74e323f256957478c8faeec0f67bdff72688c860cbf7ed394"
+    }
+  ]
+}

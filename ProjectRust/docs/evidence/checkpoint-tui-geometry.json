@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 90,
+    "log": "geometry-default-final.log"
+  },
+  "all_features_tests": {
+    "passed": 91,
+    "log": "geometry-all-feature-final.log"
+  },
+  "source_oracle": {
+    "cases": 2160,
+    "source": "executed unchanged App.tsx sizing statements",
+    "scope": "selected sizing intent fields; not full original rendered frames/overflow"
+  },
+  "physical_fit": {
+    "rail_width": 36,
+    "gap": 1,
+    "base_input_rows": 4,
+    "logical_lines_cap": 6,
+    "requested_completion_rows": 18,
+    "short_screens": "clamp reserve to actual bounds while retaining input; source overflow not claimed equivalent"
+  },
+  "runtime": {
+    "general_checks": 37,
+    "permission_editor_checks": 20,
+    "transcript_geometry_checks": 31,
+    "reports": [
+      "rust-tui-pty.json",
+      "permission-pty.json",
+      "transcript-pty.json"
+    ],
+    "report_sha256": {
+      "rust-tui-pty.json": "2adb6fdecadca398f3d4187f5fe63aa440a505581b229acdc33288dc2e7a3b04",
+      "permission-pty.json": "df8c8fa33e94fcfd3523eb3927070e59bd5d90f5ea3127a65c12599381993335",
+      "transcript-pty.json": "2fc8ea5c26fb48551599ec5c96f6a2f93f9bcafab38a20b2636e221f292286e6"
+    },
+    "binary_sha256": "e14a14c863225ba933f8fb60915978d8adebbf5e1e69bfdd7c4dcfbb169787be",
+    "new_scenarios": [
+      "multiline height independent of caret",
+      "hint footer",
+      "long-input caret viewport",
+      "36-column rail borders",
+      "modal sidebar/composer hiding",
+      "short completion retaining input"
+    ],
+    "snapshots": [
+      "rust-transcript-multiline.txt",
+      "rust-transcript-long-input.txt",
+      "rust-transcript-composer-completion.txt"
+    ]
+  },
+  "test_harness_fixes": [
+    "account for HTTP/stats physical wrapping at the corrected pane width",
+    "wait for fresh editor output, private temporary cleanup and raw-mode restoration",
+    "clear the occupied second cell of wide characters; targeted overwrite sanity passed"
+  ],
+  "failed_first_runtime_logs": [
+    "geometry-general-pty.log",
+    "geometry-permission-pty.log",
+    "geometry-transcript-pty.log"
+  ],
+  "host_checks": {
+    "build": "PASS",
+    "all_targets_all_features_check": "PASS",
+    "warnings_denied_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "dependency_versions_changed": false,
+  "source_sha256": {
+    "crates/coded-cli/src/tui/geometry.rs": "f93058b3fe31af367be7223cd16b07fa174b1944bde1e1c95b3741e845dbb184",
+    "crates/coded-cli/src/tui/mod.rs": "5e92889d9aaf70b223dbf70486d6297e8286617062530dd9e258a819ad0b1543",
+    "crates/coded-cli/src/tui/render.rs": "16021f856611c199bbaa5932329d1da8e112e7be50fed74f671c65be80a4e2f8",
+    "crates/coded-cli/tests/geometry.rs": "daa8df770c4d2f0fdfb7f84f435ec24b20d10eb34bb2a1337930cb169c9f46b6",
+    "crates/coded-cli/tests/geometry-fixtures.json": "ad05422f6c7c8fe35332ff2e893d1066fe94f21aa790b2a1797afc0587e428f2",
+    "scripts/original-geometry-fixtures.ts": "6ad3282c8c9207eab77082e7a86fd831475bf7cd370e9706f4100883268ecc65",
+    "scripts/verify_transcript_pty.py": "0825e8cea425a1d97e179ce10ed0e429d952f1d864b1207b75d21b65185d2bfb",
+    "scripts/verify_permission_pty.py": "affff13b9ab55806b29ab193779baafe3fbfce363e16a57fd5a37e8d5fce661a",
+    "scripts/verify_tui_pty.py": "cbfaa649b9228997e5ff1606ebac1c505733edf21f8ec2b9cf934244708fdb15",
+    "scripts/pty_screen.py": "2bfb0bcf81654f7f95cc115053db4f4ff2b0bb1bd346ae7e095563c0e4e74f46",
+    "Cargo.lock": "67eed561c20d9a2bfc81e3dc2673eb65e8cc52934f0eef61b1883ef2b2a3a28e"
+  },
+  "original_source_sha256": {
+    "packages/cli/src/tui/App.tsx": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a",
+    "packages/cli/src/tui/PromptInput.tsx": "b4de82be103c591a4b26107076bbd55f4ea7b6b94f57ceec862ffe9b84c62b8c",
+    "packages/cli/src/tui/Sidebar.tsx": "1eee9832d1db7be45413016be51e7ee8d8e2748c9f0a6e1ed10db2c979030f9b"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "e14a14c863225ba933f8fb60915978d8adebbf5e1e69bfdd7c4dcfbb169787be",
+    "target/debug/coded-desktop": "d5bc0a21ac8a2180a08e9717ef221b3e02ef8a7ed6b3843cf527d973d5b1c7bd"
+  },
+  "log_sha256": {
+    "geometry-build.log": "767a1e006f8eeac598020e96eb50f4bf071fe42515e79ff4c266320702257b20",
+    "geometry-default-final.log": "4886c0e8e2ca187b4e0607597244b81e853c7b613e217af98c72b979abe40c17",
+    "geometry-all-feature-final.log": "201b3280c1463a3b672c2f6bb254bc7b29bb3bd2478ec09b4151b71aa3172264",
+    "geometry-clippy.log": "adf6763d4ac9a26613453435c67ebd5e0f82147c2ad0785564d75d5024d608bb",
+    "geometry-check.log": "3a6386dae5edc94849dabd69890afec17ee54d67418fb6fb573e1a62c2ba3a5f",
+    "geometry-general-final.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609",
+    "geometry-permission-final.log": "df8c8fa33e94fcfd3523eb3927070e59bd5d90f5ea3127a65c12599381993335",
+    "geometry-transcript-final.log": "2fc8ea5c26fb48551599ec5c96f6a2f93f9bcafab38a20b2636e221f292286e6"
+  },
+  "remaining": [
+    "Full original Ink frames/overflow and eight-line buildDisplay",
+    "All soft-wrap/grapheme/input/focus/tone/hint states",
+    "Sidebar content/priority and project data fidelity",
+    "Other OS/runtime and syntax language/color gaps",
+    "Native gate, data/security/performance",
+    "Current release/platform/installers/licenses/minimum-OS requirements"
+  ]
+}

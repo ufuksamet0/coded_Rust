@@ -1,0 +1,811 @@
+[
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "description": "Claude Opus, Sonnet ve Haiku",
+    "type": "anthropic",
+    "env": "ANTHROPIC_API_KEY",
+    "baseURL": "https://api.anthropic.com",
+    "console": "https://console.anthropic.com/settings/keys",
+    "defaultModel": "claude-sonnet-4-5",
+    "models": [
+      {
+        "id": "claude-opus-4-1",
+        "label": "Claude Opus 4.1",
+        "contextWindow": 200000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "claude-sonnet-4-5",
+        "label": "Claude Sonnet 4.5",
+        "contextWindow": 200000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "claude-haiku-4-5",
+        "label": "Claude Haiku 4.5",
+        "contextWindow": 200000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "claude-3-7-sonnet-latest",
+        "label": "Claude 3.7 Sonnet",
+        "contextWindow": 200000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "claude-3-5-haiku-latest",
+        "label": "Claude 3.5 Haiku",
+        "contextWindow": 200000,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "description": "GPT-5, GPT-4.1 ve o-serisi",
+    "type": "openai",
+    "env": "OPENAI_API_KEY",
+    "baseURL": "https://api.openai.com/v1",
+    "console": "https://platform.openai.com/api-keys",
+    "defaultModel": "gpt-5",
+    "models": [
+      {
+        "id": "gpt-5",
+        "label": "GPT-5",
+        "contextWindow": 400000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "gpt-5-codex",
+        "label": "GPT-5 Codex",
+        "contextWindow": 400000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "gpt-5-mini",
+        "label": "GPT-5 mini",
+        "contextWindow": 400000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "gpt-4.1",
+        "label": "GPT-4.1",
+        "contextWindow": 1000000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "gpt-4.1-mini",
+        "label": "GPT-4.1 mini",
+        "contextWindow": 1000000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "o4-mini",
+        "label": "o4-mini",
+        "contextWindow": 200000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "gpt-4o",
+        "label": "GPT-4o",
+        "contextWindow": 128000,
+        "maxOutput": 16384
+      }
+    ]
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "description": "Gemini 2.5 Pro ve Flash",
+    "type": "google",
+    "env": "GEMINI_API_KEY",
+    "baseURL": "https://generativelanguage.googleapis.com/v1beta",
+    "console": "https://aistudio.google.com/apikey",
+    "defaultModel": "gemini-2.5-pro",
+    "models": [
+      {
+        "id": "gemini-2.5-pro",
+        "label": "Gemini 2.5 Pro",
+        "contextWindow": 1000000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash",
+        "contextWindow": 1000000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "gemini-2.0-flash",
+        "label": "Gemini 2.0 Flash",
+        "contextWindow": 1000000,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "description": "Tek anahtarla Claude, GPT, Gemini, DeepSeek ve daha fazlası",
+    "type": "openai",
+    "env": "OPENROUTER_API_KEY",
+    "baseURL": "https://openrouter.ai/api/v1",
+    "console": "https://openrouter.ai/keys",
+    "defaultModel": "anthropic/claude-sonnet-4.5",
+    "models": [
+      {
+        "id": "anthropic/claude-sonnet-4.5",
+        "label": "Claude Sonnet 4.5",
+        "contextWindow": 200000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "anthropic/claude-opus-4.1",
+        "label": "Claude Opus 4.1",
+        "contextWindow": 200000,
+        "maxOutput": 32000
+      },
+      {
+        "id": "openai/gpt-5",
+        "label": "GPT-5",
+        "contextWindow": 400000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "openai/gpt-4.1",
+        "label": "GPT-4.1",
+        "contextWindow": 1000000,
+        "maxOutput": 32000
+      },
+      {
+        "id": "google/gemini-2.5-pro",
+        "label": "Gemini 2.5 Pro",
+        "contextWindow": 1000000,
+        "maxOutput": 32000
+      },
+      {
+        "id": "deepseek/deepseek-chat-v3.1",
+        "label": "DeepSeek V3.1",
+        "contextWindow": 128000,
+        "maxOutput": 16000
+      },
+      {
+        "id": "qwen/qwen3-coder",
+        "label": "Qwen3 Coder",
+        "contextWindow": 262144,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "x-ai/grok-code-fast-1",
+        "label": "Grok Code Fast 1",
+        "contextWindow": 256000,
+        "maxOutput": 32000
+      },
+      {
+        "id": "moonshotai/kimi-k2",
+        "label": "Kimi K2",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "description": "Muse Spark, Ember ve Wonder",
+    "type": "openai",
+    "env": "META_API_KEY",
+    "baseURL": "https://api.meta.ai/v1",
+    "defaultModel": "muse-spark-1.2-contributor",
+    "models": [
+      {
+        "id": "muse-spark-1.3-contributor",
+        "label": "Muse Spark 1.3 Contributor",
+        "contextWindow": 128000,
+        "recommended": true
+      },
+      {
+        "id": "muse-spark-1.3",
+        "label": "Muse Spark 1.3",
+        "contextWindow": 128000
+      },
+      {
+        "id": "muse-spark-1.2-contributor",
+        "label": "Muse Spark 1.2 Contributor",
+        "contextWindow": 128000
+      },
+      {
+        "id": "muse-spark-1.2",
+        "label": "Muse Spark 1.2",
+        "contextWindow": 128000
+      },
+      {
+        "id": "muse-spark-1.1",
+        "label": "Muse Spark 1.1",
+        "contextWindow": 128000
+      },
+      {
+        "id": "muse-ember-1.0",
+        "label": "Muse Ember 1.0",
+        "contextWindow": 128000
+      },
+      {
+        "id": "muse-wonder-1.0",
+        "label": "Muse Wonder 1.0",
+        "contextWindow": 128000
+      }
+    ]
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "description": "DeepSeek Chat ve Reasoner",
+    "type": "openai",
+    "env": "DEEPSEEK_API_KEY",
+    "baseURL": "https://api.deepseek.com/v1",
+    "console": "https://platform.deepseek.com/api_keys",
+    "defaultModel": "deepseek-chat",
+    "models": [
+      {
+        "id": "deepseek-chat",
+        "label": "DeepSeek Chat",
+        "contextWindow": 128000,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "deepseek-reasoner",
+        "label": "DeepSeek Reasoner",
+        "contextWindow": 128000,
+        "maxOutput": 32000
+      }
+    ]
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "description": "Grok 4, Grok 3 ve Grok Code",
+    "type": "openai",
+    "env": "XAI_API_KEY",
+    "baseURL": "https://api.x.ai/v1",
+    "console": "https://console.x.ai",
+    "defaultModel": "grok-code-fast-1",
+    "models": [
+      {
+        "id": "grok-4",
+        "label": "Grok 4",
+        "contextWindow": 256000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "grok-3",
+        "label": "Grok 3",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      },
+      {
+        "id": "grok-code-fast-1",
+        "label": "Grok Code Fast 1",
+        "contextWindow": 256000,
+        "maxOutput": 32000,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "description": "LPU üzerinde hızlı Llama, Qwen ve Kimi",
+    "type": "openai",
+    "env": "GROQ_API_KEY",
+    "baseURL": "https://api.groq.com/openai/v1",
+    "console": "https://console.groq.com/keys",
+    "defaultModel": "llama-3.3-70b-versatile",
+    "models": [
+      {
+        "id": "llama-3.3-70b-versatile",
+        "label": "Llama 3.3 70B",
+        "contextWindow": 131072,
+        "maxOutput": 32768,
+        "recommended": true
+      },
+      {
+        "id": "llama-3.1-8b-instant",
+        "label": "Llama 3.1 8B",
+        "contextWindow": 131072,
+        "maxOutput": 8192
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "label": "GPT-OSS 120B",
+        "contextWindow": 131072,
+        "maxOutput": 32768,
+        "recommended": true
+      },
+      {
+        "id": "moonshotai/kimi-k2-instruct",
+        "label": "Kimi K2 Instruct",
+        "contextWindow": 131072,
+        "maxOutput": 16384
+      },
+      {
+        "id": "qwen/qwen3-32b",
+        "label": "Qwen3 32B",
+        "contextWindow": 131072,
+        "maxOutput": 16384
+      }
+    ]
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "description": "Mistral Large, Codestral ve Devstral",
+    "type": "openai",
+    "env": "MISTRAL_API_KEY",
+    "baseURL": "https://api.mistral.ai/v1",
+    "console": "https://console.mistral.ai/api-keys",
+    "defaultModel": "devstral-medium-latest",
+    "models": [
+      {
+        "id": "mistral-large-latest",
+        "label": "Mistral Large",
+        "contextWindow": 131072,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "mistral-medium-latest",
+        "label": "Mistral Medium",
+        "contextWindow": 131072,
+        "maxOutput": 32000
+      },
+      {
+        "id": "codestral-latest",
+        "label": "Codestral",
+        "contextWindow": 256000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "devstral-medium-latest",
+        "label": "Devstral Medium",
+        "contextWindow": 131072,
+        "maxOutput": 32000,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "together",
+    "name": "Together AI",
+    "description": "Açık modeller için barındırılan uç nokta",
+    "type": "openai",
+    "env": "TOGETHER_API_KEY",
+    "baseURL": "https://api.together.xyz/v1",
+    "console": "https://api.together.ai/settings/api-keys",
+    "defaultModel": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "models": [
+      {
+        "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+        "label": "Qwen3 Coder 480B",
+        "contextWindow": 262144,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3",
+        "label": "DeepSeek V3",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      },
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+        "label": "Llama 3.3 70B Turbo",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "description": "Wafer ölçeğinde hızlı çıkarım",
+    "type": "openai",
+    "env": "CEREBRAS_API_KEY",
+    "baseURL": "https://api.cerebras.ai/v1",
+    "console": "https://cloud.cerebras.ai",
+    "defaultModel": "llama-3.3-70b",
+    "models": [
+      {
+        "id": "llama-3.3-70b",
+        "label": "Llama 3.3 70B",
+        "contextWindow": 131072,
+        "maxOutput": 32768,
+        "recommended": true
+      },
+      {
+        "id": "qwen-3-32b",
+        "label": "Qwen3 32B",
+        "contextWindow": 131072,
+        "maxOutput": 32768
+      },
+      {
+        "id": "gpt-oss-120b",
+        "label": "GPT-OSS 120B",
+        "contextWindow": 131072,
+        "maxOutput": 32768,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "fireworks",
+    "name": "Fireworks",
+    "description": "Açık modeller için hızlı çıkarım",
+    "type": "openai",
+    "env": "FIREWORKS_API_KEY",
+    "baseURL": "https://api.fireworks.ai/inference/v1",
+    "console": "https://fireworks.ai/account/api-keys",
+    "defaultModel": "accounts/fireworks/models/deepseek-v3",
+    "models": [
+      {
+        "id": "accounts/fireworks/models/deepseek-v3",
+        "label": "DeepSeek V3",
+        "contextWindow": 131072,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+        "label": "Llama 3.3 70B",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "description": "Web araması destekli Sonar modelleri",
+    "type": "openai",
+    "env": "PERPLEXITY_API_KEY",
+    "baseURL": "https://api.perplexity.ai",
+    "console": "https://www.perplexity.ai/settings/api",
+    "defaultModel": "sonar-pro",
+    "models": [
+      {
+        "id": "sonar-pro",
+        "label": "Sonar Pro",
+        "contextWindow": 200000,
+        "maxOutput": 8192,
+        "recommended": true
+      },
+      {
+        "id": "sonar-reasoning-pro",
+        "label": "Sonar Reasoning Pro",
+        "contextWindow": 128000,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "description": "Command A ve Command R+",
+    "type": "openai",
+    "env": "COHERE_API_KEY",
+    "baseURL": "https://api.cohere.ai/compatibility/v1",
+    "console": "https://dashboard.cohere.com/api-keys",
+    "defaultModel": "command-a-03-2025",
+    "models": [
+      {
+        "id": "command-a-03-2025",
+        "label": "Command A",
+        "contextWindow": 256000,
+        "maxOutput": 8192,
+        "recommended": true
+      },
+      {
+        "id": "command-r-plus-08-2024",
+        "label": "Command R+",
+        "contextWindow": 128000,
+        "maxOutput": 4096
+      }
+    ]
+  },
+  {
+    "id": "moonshot",
+    "name": "Moonshot",
+    "description": "Kimi K2 ve uzun bağlam modelleri",
+    "type": "openai",
+    "env": "MOONSHOT_API_KEY",
+    "baseURL": "https://api.moonshot.ai/v1",
+    "console": "https://platform.moonshot.ai/console/api-keys",
+    "defaultModel": "kimi-k2-0711-preview",
+    "models": [
+      {
+        "id": "kimi-k2-0711-preview",
+        "label": "Kimi K2",
+        "contextWindow": 131072,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "moonshot-v1-128k",
+        "label": "Moonshot 128K",
+        "contextWindow": 131072,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "zai",
+    "name": "Z.ai",
+    "description": "GLM-4.6 ve GLM-4.5",
+    "type": "openai",
+    "env": "ZAI_API_KEY",
+    "baseURL": "https://api.z.ai/api/paas/v4",
+    "console": "https://z.ai/manage-apikey/apikey-list",
+    "defaultModel": "glm-4.6",
+    "models": [
+      {
+        "id": "glm-4.6",
+        "label": "GLM-4.6",
+        "contextWindow": 200000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "glm-4.5",
+        "label": "GLM-4.5",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "dashscope",
+    "name": "Alibaba / Qwen",
+    "description": "DashScope üzerinde Qwen3 Coder ve Qwen Max",
+    "type": "openai",
+    "env": "DASHSCOPE_API_KEY",
+    "baseURL": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "console": "https://bailian.console.alibabacloud.com",
+    "defaultModel": "qwen3-coder-plus",
+    "models": [
+      {
+        "id": "qwen3-coder-plus",
+        "label": "Qwen3 Coder Plus",
+        "contextWindow": 262144,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "qwen-max",
+        "label": "Qwen Max",
+        "contextWindow": 131072,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "ai21",
+    "name": "AI21",
+    "description": "Jamba uzun bağlam modelleri",
+    "type": "openai",
+    "env": "AI21_API_KEY",
+    "baseURL": "https://api.ai21.com/studio/v1",
+    "console": "https://studio.ai21.com/account/api-key",
+    "defaultModel": "jamba-large-1.7",
+    "models": [
+      {
+        "id": "jamba-large-1.7",
+        "label": "Jamba Large 1.7",
+        "contextWindow": 256000,
+        "maxOutput": 8192,
+        "recommended": true
+      },
+      {
+        "id": "jamba-mini-1.7",
+        "label": "Jamba Mini 1.7",
+        "contextWindow": 256000,
+        "maxOutput": 8192
+      }
+    ]
+  },
+  {
+    "id": "sambanova",
+    "name": "SambaNova",
+    "description": "Llama ve DeepSeek için hızlı uç nokta",
+    "type": "openai",
+    "env": "SAMBANOVA_API_KEY",
+    "baseURL": "https://api.sambanova.ai/v1",
+    "console": "https://cloud.sambanova.ai/apis",
+    "defaultModel": "Meta-Llama-3.3-70B-Instruct",
+    "models": [
+      {
+        "id": "Meta-Llama-3.3-70B-Instruct",
+        "label": "Llama 3.3 70B",
+        "contextWindow": 131072,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "DeepSeek-R1",
+        "label": "DeepSeek R1",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius",
+    "description": "Qwen3 ve DeepSeek için Avrupa uç noktası",
+    "type": "openai",
+    "env": "NEBIUS_API_KEY",
+    "baseURL": "https://api.studio.nebius.ai/v1",
+    "console": "https://studio.nebius.ai/settings/api-keys",
+    "defaultModel": "Qwen/Qwen3-235B-A22B",
+    "models": [
+      {
+        "id": "Qwen/Qwen3-235B-A22B",
+        "label": "Qwen3 235B",
+        "contextWindow": 262144,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3-0324",
+        "label": "DeepSeek V3",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "novita",
+    "name": "Novita",
+    "description": "DeepSeek ve Qwen için barındırılan uç nokta",
+    "type": "openai",
+    "env": "NOVITA_API_KEY",
+    "baseURL": "https://api.novita.ai/v3/openai",
+    "console": "https://novita.ai/settings/key-management",
+    "defaultModel": "deepseek/deepseek-v3.1",
+    "models": [
+      {
+        "id": "deepseek/deepseek-v3.1",
+        "label": "DeepSeek V3.1",
+        "contextWindow": 128000,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "qwen/qwen3-coder-480b-a35b-instruct",
+        "label": "Qwen3 Coder 480B",
+        "contextWindow": 262144,
+        "maxOutput": 32000
+      }
+    ]
+  },
+  {
+    "id": "hyperbolic",
+    "name": "Hyperbolic",
+    "description": "Açık modeller için dağıtık çıkarım",
+    "type": "openai",
+    "env": "HYPERBOLIC_API_KEY",
+    "baseURL": "https://api.hyperbolic.xyz/v1",
+    "console": "https://app.hyperbolic.xyz/settings",
+    "defaultModel": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "models": [
+      {
+        "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+        "label": "Qwen3 Coder 480B",
+        "contextWindow": 262144,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3",
+        "label": "DeepSeek V3",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "description": "NIM üzerinde Nemotron ve DeepSeek",
+    "type": "openai",
+    "env": "NVIDIA_API_KEY",
+    "baseURL": "https://integrate.api.nvidia.com/v1",
+    "console": "https://build.nvidia.com",
+    "defaultModel": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "models": [
+      {
+        "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+        "label": "Nemotron Super 49B",
+        "contextWindow": 131072,
+        "maxOutput": 16000,
+        "recommended": true
+      },
+      {
+        "id": "deepseek-ai/deepseek-r1",
+        "label": "DeepSeek R1",
+        "contextWindow": 131072,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "github",
+    "name": "GitHub Models",
+    "description": "GitHub tokenı ile GPT, Llama ve daha fazlası",
+    "type": "openai",
+    "env": "GITHUB_TOKEN",
+    "baseURL": "https://models.github.ai/inference",
+    "console": "https://github.com/settings/tokens",
+    "defaultModel": "openai/gpt-4.1",
+    "models": [
+      {
+        "id": "openai/gpt-4.1",
+        "label": "GPT-4.1",
+        "contextWindow": 1000000,
+        "maxOutput": 32000,
+        "recommended": true
+      },
+      {
+        "id": "meta/Llama-4-Maverick-17B-128E-Instruct-FP8",
+        "label": "Llama 4 Maverick",
+        "contextWindow": 128000,
+        "maxOutput": 16000
+      }
+    ]
+  },
+  {
+    "id": "local",
+    "name": "Yerel / Ollama",
+    "description": "Makinenizdeki OpenAI uyumlu sunucu",
+    "type": "openai",
+    "env": "OLLAMA_HOST",
+    "baseURL": "http://127.0.0.1:11434/v1",
+    "defaultModel": "qwen2.5-coder:7b",
+    "local": true,
+    "models": [
+      {
+        "id": "qwen2.5-coder:32b",
+        "label": "Qwen2.5 Coder 32B",
+        "contextWindow": 32768,
+        "recommended": true
+      },
+      {
+        "id": "qwen2.5-coder:7b",
+        "label": "Qwen2.5 Coder 7B",
+        "contextWindow": 32768
+      },
+      {
+        "id": "llama3.3:70b",
+        "label": "Llama 3.3 70B",
+        "contextWindow": 131072
+      },
+      {
+        "id": "deepseek-coder-v2:16b",
+        "label": "DeepSeek Coder V2 16B",
+        "contextWindow": 131072
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "platform": "macOS arm64",
+  "renderer": "eframe 0.38 Glow",
+  "build_features": [
+    "capture"
+  ],
+  "scope": "isolated local HTTP fixture and native CUA interaction",
+  "checks": {
+    "preswap_viewport_capture": "PASS",
+    "welcome_visible": "PASS",
+    "native_folder_dialog": "PASS",
+    "accessibility_main_controls": "PASS",
+    "settings_open_escape_composer_focus": "PASS",
+    "real_http_sse_unicode_response": "PASS",
+    "real_write_file_result": "PASS",
+    "ctrl_c_partial_stream_cancel": "PASS",
+    "run_command_permission_dialog": "PASS",
+    "allow_once_shell_result_exit_zero": "PASS",
+    "autosave_json_messages_and_usage": "PASS",
+    "clear_then_native_session_resume": "PASS",
+    "text_selection_copy": "NOT_VERIFIED",
+    "complete_original_visual_comparison": "NOT_VERIFIED",
+    "light_theme_interaction": "NOT_VERIFIED",
+    "all_screen_parity": "NOT_VERIFIED"
+  },
+  "saved_message_count": 14,
+  "usage": {
+    "inputTokens": 80,
+    "outputTokens": 60
+  },
+  "observations": [
+    "Use an actual executable path in the native .app harness; symlink-target launch timed out in CUA AX lookup. Hardlink worked.",
+    "LaunchServices cached LSEnvironment changes: this run actually saved to isolated test-data/desktop-home; the provider config was explicitly placed under the isolated workspace .coded/config.json.",
+    "Native AX selectText on a transcript label rejected selected-text-range support. Coordinate dragging did not establish visible selection; selection/copy remains a gate item.",
+    "CUA typeText of /clear first produced clear in the editor; setting the AX editor value to /clear showed completion, first Return completed it and second Return invoked the local command. No parser fix inferred from the initial input delivery."
+  ],
+  "full_early_ui_gate": "NOT_PASSED"
+}

@@ -1,4 +1,6 @@
 import type { ProviderConfig } from './config.js';
+import { PROVIDER_PRESETS, isProviderConnected } from './providers/presets.js';
+import { fetchOpenRouterModels, mapOpenRouterModel } from './providers/openrouter.js';
 
 export interface ModelInfo {
   id: string;
@@ -14,55 +16,20 @@ export interface ModelInfo {
 
 /**
  * A curated catalog for the picker. Arbitrary model ids are still accepted —
- * this only powers discovery and context-budget defaults.
+ * this only powers discovery and context-budget defaults. Entries come from the
+ * provider presets so the CLI, the desktop app and `coded models` never drift.
  */
-export const MODEL_CATALOG: ModelInfo[] = [
-  // Anthropic
-  { id: 'claude-opus-4-1', provider: 'anthropic', label: 'Claude Opus 4.1', contextWindow: 200_000, maxOutput: 32_000, recommended: true },
-  { id: 'claude-sonnet-4-5', provider: 'anthropic', label: 'Claude Sonnet 4.5', contextWindow: 200_000, maxOutput: 32_000, recommended: true },
-  { id: 'claude-haiku-4-5', provider: 'anthropic', label: 'Claude Haiku 4.5', contextWindow: 200_000, maxOutput: 16_000 },
-  { id: 'claude-3-7-sonnet-latest', provider: 'anthropic', label: 'Claude 3.7 Sonnet', contextWindow: 200_000, maxOutput: 16_000 },
-  { id: 'claude-3-5-haiku-latest', provider: 'anthropic', label: 'Claude 3.5 Haiku', contextWindow: 200_000, maxOutput: 8_192 },
-
-  // OpenAI
-  { id: 'gpt-5', provider: 'openai', label: 'GPT-5', contextWindow: 400_000, maxOutput: 32_000, recommended: true },
-  { id: 'gpt-5-mini', provider: 'openai', label: 'GPT-5 mini', contextWindow: 400_000, maxOutput: 16_000 },
-  { id: 'gpt-4.1', provider: 'openai', label: 'GPT-4.1', contextWindow: 1_000_000, maxOutput: 32_000, recommended: true },
-  { id: 'gpt-4.1-mini', provider: 'openai', label: 'GPT-4.1 mini', contextWindow: 1_000_000, maxOutput: 16_000 },
-  { id: 'o4-mini', provider: 'openai', label: 'o4-mini', contextWindow: 200_000, maxOutput: 16_000 },
-  { id: 'gpt-4o', provider: 'openai', label: 'GPT-4o', contextWindow: 128_000, maxOutput: 16_384 },
-
-  // Google
-  { id: 'gemini-2.5-pro', provider: 'google', label: 'Gemini 2.5 Pro', contextWindow: 1_000_000, maxOutput: 32_000, recommended: true },
-  { id: 'gemini-2.5-flash', provider: 'google', label: 'Gemini 2.5 Flash', contextWindow: 1_000_000, maxOutput: 16_000 },
-  { id: 'gemini-2.0-flash', provider: 'google', label: 'Gemini 2.0 Flash', contextWindow: 1_000_000, maxOutput: 8_192 },
-
-  // Meta (OpenAI-compatible endpoint)
-  { id: 'muse-spark-1.3-contributor', provider: 'meta', label: 'Muse Spark 1.3 Contributor', contextWindow: 128_000, recommended: true },
-  { id: 'muse-spark-1.3', provider: 'meta', label: 'Muse Spark 1.3', contextWindow: 128_000 },
-  { id: 'muse-spark-1.2-contributor', provider: 'meta', label: 'Muse Spark 1.2 Contributor', contextWindow: 128_000 },
-  { id: 'muse-spark-1.2', provider: 'meta', label: 'Muse Spark 1.2', contextWindow: 128_000 },
-  { id: 'muse-spark-1.1', provider: 'meta', label: 'Muse Spark 1.1', contextWindow: 128_000 },
-  { id: 'muse-ember-1.0', provider: 'meta', label: 'Muse Ember 1.0', contextWindow: 128_000 },
-  { id: 'muse-wonder-1.0', provider: 'meta', label: 'Muse Wonder 1.0', contextWindow: 128_000 },
-
-  // OpenRouter (one key, many vendors — ids keep the vendor prefix)
-  { id: 'anthropic/claude-sonnet-4.5', provider: 'openrouter', label: 'Claude Sonnet 4.5', contextWindow: 200_000, maxOutput: 32_000, recommended: true },
-  { id: 'anthropic/claude-opus-4.1', provider: 'openrouter', label: 'Claude Opus 4.1', contextWindow: 200_000, maxOutput: 32_000 },
-  { id: 'openai/gpt-5', provider: 'openrouter', label: 'GPT-5', contextWindow: 400_000, maxOutput: 32_000, recommended: true },
-  { id: 'openai/gpt-4.1', provider: 'openrouter', label: 'GPT-4.1', contextWindow: 1_000_000, maxOutput: 32_000 },
-  { id: 'google/gemini-2.5-pro', provider: 'openrouter', label: 'Gemini 2.5 Pro', contextWindow: 1_000_000, maxOutput: 32_000 },
-  { id: 'deepseek/deepseek-chat-v3.1', provider: 'openrouter', label: 'DeepSeek V3.1', contextWindow: 128_000, maxOutput: 16_000 },
-  { id: 'qwen/qwen3-coder', provider: 'openrouter', label: 'Qwen3 Coder', contextWindow: 262_144, maxOutput: 32_000, recommended: true },
-  { id: 'x-ai/grok-code-fast-1', provider: 'openrouter', label: 'Grok Code Fast 1', contextWindow: 256_000, maxOutput: 32_000 },
-  { id: 'moonshotai/kimi-k2', provider: 'openrouter', label: 'Kimi K2', contextWindow: 131_072, maxOutput: 16_000 },
-
-  // Local (served through an OpenAI-compatible endpoint such as Ollama)
-  { id: 'qwen2.5-coder:32b', provider: 'local', label: 'Qwen2.5 Coder 32B', contextWindow: 32_768, local: true },
-  { id: 'qwen2.5-coder:7b', provider: 'local', label: 'Qwen2.5 Coder 7B', contextWindow: 32_768, local: true },
-  { id: 'llama3.3:70b', provider: 'local', label: 'Llama 3.3 70B', contextWindow: 131_072, local: true },
-  { id: 'deepseek-coder-v2:16b', provider: 'local', label: 'DeepSeek Coder V2 16B', contextWindow: 131_072, local: true },
-];
+export const MODEL_CATALOG: ModelInfo[] = PROVIDER_PRESETS.flatMap((preset) =>
+  preset.models.map((entry) => ({
+    id: entry.id,
+    provider: preset.id,
+    label: entry.label,
+    contextWindow: entry.contextWindow,
+    ...(entry.maxOutput ? { maxOutput: entry.maxOutput } : {}),
+    ...(entry.recommended ? { recommended: true } : {}),
+    ...(preset.local ? { local: true } : {}),
+  })),
+);
 
 export interface ParsedModelRef {
   provider: string;
@@ -93,7 +60,18 @@ export function contextWindowFor(provider: string, model: string, configured: Re
   return findModel(provider, model)?.contextWindow ?? (configured[provider]?.contextWindow as number | undefined) ?? 128_000;
 }
 
-export function listModels(providers: Record<string, ProviderConfig>): ModelInfo[] {
+export interface ListModelsOptions {
+  /**
+   * Only return models from providers that are actually connected. The model
+   * picker uses this so an unconnected provider's catalog stays hidden.
+   */
+  connectedOnly?: boolean;
+}
+
+export function listModels(
+  providers: Record<string, ProviderConfig>,
+  options: ListModelsOptions = {},
+): ModelInfo[] {
   const extra: ModelInfo[] = [];
   for (const [provider, config] of Object.entries(providers)) {
     for (const id of config.models ?? []) {
@@ -102,5 +80,41 @@ export function listModels(providers: Record<string, ProviderConfig>): ModelInfo
       }
     }
   }
-  return [...MODEL_CATALOG, ...extra];
+  const all = [...MODEL_CATALOG, ...extra];
+  if (!options.connectedOnly) return all;
+  return all.filter((entry) => isProviderConnected(entry.provider, providers[entry.provider]));
+}
+
+export interface ListModelsAsyncOptions extends ListModelsOptions {
+  /** Fetch live model list from OpenRouter API when available. */
+  fetchOpenRouter?: boolean;
+  /** fetch implementation for testing. */
+  fetchImpl?: typeof fetch;
+}
+
+/**
+ * Async version that can fetch live model catalog from providers like OpenRouter.
+ * Falls back to synchronous catalog on error.
+ */
+export async function listModelsAsync(
+  providers: Record<string, ProviderConfig>,
+  options: ListModelsAsyncOptions = {},
+): Promise<ModelInfo[]> {
+  const base = listModels(providers, options);
+  const { fetchOpenRouter = true, fetchImpl = fetch } = options;
+
+  // Fetch live OpenRouter models if connected and requested
+  if (fetchOpenRouter && providers.openrouter && isProviderConnected('openrouter', providers.openrouter)) {
+    try {
+      const apiModels = await fetchOpenRouterModels(providers.openrouter, fetchImpl);
+      const mapped = apiModels
+        .filter((m) => !base.some((b) => b.provider === 'openrouter' && b.id === m.id))
+        .map(mapOpenRouterModel)
+        .map((m) => ({ ...m, provider: 'openrouter' as const }));
+      return [...base, ...mapped];
+    } catch {
+      // Silently fall back to static catalog
+    }
+  }
+  return base;
 }

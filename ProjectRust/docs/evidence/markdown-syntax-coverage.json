@@ -1,0 +1,887 @@
+{
+  "date": "2026-12-05",
+  "original_languages": 191,
+  "supported": 79,
+  "unsupported": [
+    "1c",
+    "abnf",
+    "accesslog",
+    "angelscript",
+    "apache",
+    "arcade",
+    "arduino",
+    "armasm",
+    "aspectj",
+    "autohotkey",
+    "autoit",
+    "avrasm",
+    "axapta",
+    "basic",
+    "bnf",
+    "brainfuck",
+    "c-like",
+    "cal",
+    "capnproto",
+    "ceylon",
+    "clean",
+    "clojure-repl",
+    "coq",
+    "cos",
+    "crmsh",
+    "csp",
+    "delphi",
+    "django",
+    "dns",
+    "dsconfig",
+    "dts",
+    "dust",
+    "ebnf",
+    "erlang-repl",
+    "excel",
+    "fix",
+    "flix",
+    "fortran",
+    "gams",
+    "gauss",
+    "gcode",
+    "gherkin",
+    "gml",
+    "golo",
+    "handlebars",
+    "haxe",
+    "hsp",
+    "htmlbars",
+    "hy",
+    "inform7",
+    "irpf90",
+    "isbl",
+    "jboss-cli",
+    "julia-repl",
+    "lasso",
+    "ldif",
+    "leaf",
+    "livecodeserver",
+    "lsl",
+    "mathematica",
+    "maxima",
+    "mel",
+    "mercury",
+    "mipsasm",
+    "mizar",
+    "mojolicious",
+    "monkey",
+    "moonscript",
+    "n1ql",
+    "node-repl",
+    "openscad",
+    "oxygene",
+    "parser3",
+    "pf",
+    "pgsql",
+    "php-template",
+    "pony",
+    "powershell",
+    "processing",
+    "profile",
+    "prolog",
+    "purebasic",
+    "python-repl",
+    "q",
+    "reasonml",
+    "rib",
+    "roboconf",
+    "routeros",
+    "rsl",
+    "ruleslanguage",
+    "sas",
+    "scheme",
+    "scilab",
+    "smali",
+    "smalltalk",
+    "sqf",
+    "sql_more",
+    "stan",
+    "stata",
+    "step21",
+    "subunit",
+    "taggerscript",
+    "tap",
+    "thrift",
+    "tp",
+    "vala",
+    "vbnet",
+    "vbscript",
+    "vbscript-html",
+    "xl",
+    "xquery",
+    "zephir"
+  ],
+  "rows": [
+    {
+      "supported": false,
+      "language": "1c"
+    },
+    {
+      "supported": false,
+      "language": "abnf"
+    },
+    {
+      "supported": false,
+      "language": "accesslog"
+    },
+    {
+      "supported": true,
+      "language": "actionscript"
+    },
+    {
+      "supported": true,
+      "language": "ada"
+    },
+    {
+      "supported": false,
+      "language": "angelscript"
+    },
+    {
+      "supported": false,
+      "language": "apache"
+    },
+    {
+      "supported": true,
+      "language": "applescript"
+    },
+    {
+      "supported": false,
+      "language": "arcade"
+    },
+    {
+      "supported": false,
+      "language": "arduino"
+    },
+    {
+      "supported": false,
+      "language": "armasm"
+    },
+    {
+      "supported": true,
+      "language": "xml"
+    },
+    {
+      "supported": true,
+      "language": "asciidoc"
+    },
+    {
+      "supported": false,
+      "language": "aspectj"
+    },
+    {
+      "supported": false,
+      "language": "autohotkey"
+    },
+    {
+      "supported": false,
+      "language": "autoit"
+    },
+    {
+      "supported": false,
+      "language": "avrasm"
+    },
+    {
+      "supported": true,
+      "language": "awk"
+    },
+    {
+      "supported": false,
+      "language": "axapta"
+    },
+    {
+      "supported": true,
+      "language": "bash"
+    },
+    {
+      "supported": false,
+      "language": "basic"
+    },
+    {
+      "supported": false,
+      "language": "bnf"
+    },
+    {
+      "supported": false,
+      "language": "brainfuck"
+    },
+    {
+      "supported": false,
+      "language": "c-like"
+    },
+    {
+      "supported": true,
+      "language": "c"
+    },
+    {
+      "supported": false,
+      "language": "cal"
+    },
+    {
+      "supported": false,
+      "language": "capnproto"
+    },
+    {
+      "supported": false,
+      "language": "ceylon"
+    },
+    {
+      "supported": false,
+      "language": "clean"
+    },
+    {
+      "supported": true,
+      "language": "clojure"
+    },
+    {
+      "supported": false,
+      "language": "clojure-repl"
+    },
+    {
+      "supported": true,
+      "language": "cmake"
+    },
+    {
+      "supported": true,
+      "language": "coffeescript"
+    },
+    {
+      "supported": false,
+      "language": "coq"
+    },
+    {
+      "supported": false,
+      "language": "cos"
+    },
+    {
+      "supported": true,
+      "language": "cpp"
+    },
+    {
+      "supported": false,
+      "language": "crmsh"
+    },
+    {
+      "supported": true,
+      "language": "crystal"
+    },
+    {
+      "supported": true,
+      "language": "csharp"
+    },
+    {
+      "supported": false,
+      "language": "csp"
+    },
+    {
+      "supported": true,
+      "language": "css"
+    },
+    {
+      "supported": true,
+      "language": "d"
+    },
+    {
+      "supported": true,
+      "language": "markdown"
+    },
+    {
+      "supported": true,
+      "language": "dart"
+    },
+    {
+      "supported": false,
+      "language": "delphi"
+    },
+    {
+      "supported": true,
+      "language": "diff"
+    },
+    {
+      "supported": false,
+      "language": "django"
+    },
+    {
+      "supported": false,
+      "language": "dns"
+    },
+    {
+      "supported": true,
+      "language": "dockerfile"
+    },
+    {
+      "supported": true,
+      "language": "dos"
+    },
+    {
+      "supported": false,
+      "language": "dsconfig"
+    },
+    {
+      "supported": false,
+      "language": "dts"
+    },
+    {
+      "supported": false,
+      "language": "dust"
+    },
+    {
+      "supported": false,
+      "language": "ebnf"
+    },
+    {
+      "supported": true,
+      "language": "elixir"
+    },
+    {
+      "supported": true,
+      "language": "elm"
+    },
+    {
+      "supported": true,
+      "language": "ruby"
+    },
+    {
+      "supported": true,
+      "language": "erb"
+    },
+    {
+      "supported": false,
+      "language": "erlang-repl"
+    },
+    {
+      "supported": true,
+      "language": "erlang"
+    },
+    {
+      "supported": false,
+      "language": "excel"
+    },
+    {
+      "supported": false,
+      "language": "fix"
+    },
+    {
+      "supported": false,
+      "language": "flix"
+    },
+    {
+      "supported": false,
+      "language": "fortran"
+    },
+    {
+      "supported": true,
+      "language": "fsharp"
+    },
+    {
+      "supported": false,
+      "language": "gams"
+    },
+    {
+      "supported": false,
+      "language": "gauss"
+    },
+    {
+      "supported": false,
+      "language": "gcode"
+    },
+    {
+      "supported": false,
+      "language": "gherkin"
+    },
+    {
+      "supported": true,
+      "language": "glsl"
+    },
+    {
+      "supported": false,
+      "language": "gml"
+    },
+    {
+      "supported": true,
+      "language": "go"
+    },
+    {
+      "supported": false,
+      "language": "golo"
+    },
+    {
+      "supported": true,
+      "language": "gradle"
+    },
+    {
+      "supported": true,
+      "language": "groovy"
+    },
+    {
+      "supported": true,
+      "language": "haml"
+    },
+    {
+      "supported": false,
+      "language": "handlebars"
+    },
+    {
+      "supported": true,
+      "language": "haskell"
+    },
+    {
+      "supported": false,
+      "language": "haxe"
+    },
+    {
+      "supported": false,
+      "language": "hsp"
+    },
+    {
+      "supported": false,
+      "language": "htmlbars"
+    },
+    {
+      "supported": true,
+      "language": "http"
+    },
+    {
+      "supported": false,
+      "language": "hy"
+    },
+    {
+      "supported": false,
+      "language": "inform7"
+    },
+    {
+      "supported": true,
+      "language": "ini"
+    },
+    {
+      "supported": false,
+      "language": "irpf90"
+    },
+    {
+      "supported": false,
+      "language": "isbl"
+    },
+    {
+      "supported": true,
+      "language": "java"
+    },
+    {
+      "supported": true,
+      "language": "javascript"
+    },
+    {
+      "supported": false,
+      "language": "jboss-cli"
+    },
+    {
+      "supported": true,
+      "language": "json"
+    },
+    {
+      "supported": true,
+      "language": "julia"
+    },
+    {
+      "supported": false,
+      "language": "julia-repl"
+    },
+    {
+      "supported": true,
+      "language": "kotlin"
+    },
+    {
+      "supported": false,
+      "language": "lasso"
+    },
+    {
+      "supported": true,
+      "language": "latex"
+    },
+    {
+      "supported": false,
+      "language": "ldif"
+    },
+    {
+      "supported": false,
+      "language": "leaf"
+    },
+    {
+      "supported": true,
+      "language": "less"
+    },
+    {
+      "supported": true,
+      "language": "lisp"
+    },
+    {
+      "supported": false,
+      "language": "livecodeserver"
+    },
+    {
+      "supported": true,
+      "language": "livescript"
+    },
+    {
+      "supported": true,
+      "language": "llvm"
+    },
+    {
+      "supported": false,
+      "language": "lsl"
+    },
+    {
+      "supported": true,
+      "language": "lua"
+    },
+    {
+      "supported": true,
+      "language": "makefile"
+    },
+    {
+      "supported": false,
+      "language": "mathematica"
+    },
+    {
+      "supported": true,
+      "language": "matlab"
+    },
+    {
+      "supported": false,
+      "language": "maxima"
+    },
+    {
+      "supported": false,
+      "language": "mel"
+    },
+    {
+      "supported": false,
+      "language": "mercury"
+    },
+    {
+      "supported": false,
+      "language": "mipsasm"
+    },
+    {
+      "supported": false,
+      "language": "mizar"
+    },
+    {
+      "supported": true,
+      "language": "perl"
+    },
+    {
+      "supported": false,
+      "language": "mojolicious"
+    },
+    {
+      "supported": false,
+      "language": "monkey"
+    },
+    {
+      "supported": false,
+      "language": "moonscript"
+    },
+    {
+      "supported": false,
+      "language": "n1ql"
+    },
+    {
+      "supported": true,
+      "language": "nginx"
+    },
+    {
+      "supported": true,
+      "language": "nim"
+    },
+    {
+      "supported": true,
+      "language": "nix"
+    },
+    {
+      "supported": false,
+      "language": "node-repl"
+    },
+    {
+      "supported": true,
+      "language": "nsis"
+    },
+    {
+      "supported": true,
+      "language": "objectivec"
+    },
+    {
+      "supported": true,
+      "language": "ocaml"
+    },
+    {
+      "supported": false,
+      "language": "openscad"
+    },
+    {
+      "supported": false,
+      "language": "oxygene"
+    },
+    {
+      "supported": false,
+      "language": "parser3"
+    },
+    {
+      "supported": false,
+      "language": "pf"
+    },
+    {
+      "supported": false,
+      "language": "pgsql"
+    },
+    {
+      "supported": true,
+      "language": "php"
+    },
+    {
+      "supported": false,
+      "language": "php-template"
+    },
+    {
+      "supported": true,
+      "language": "plaintext"
+    },
+    {
+      "supported": false,
+      "language": "pony"
+    },
+    {
+      "supported": false,
+      "language": "powershell"
+    },
+    {
+      "supported": false,
+      "language": "processing"
+    },
+    {
+      "supported": false,
+      "language": "profile"
+    },
+    {
+      "supported": false,
+      "language": "prolog"
+    },
+    {
+      "supported": true,
+      "language": "properties"
+    },
+    {
+      "supported": true,
+      "language": "protobuf"
+    },
+    {
+      "supported": true,
+      "language": "puppet"
+    },
+    {
+      "supported": false,
+      "language": "purebasic"
+    },
+    {
+      "supported": true,
+      "language": "python"
+    },
+    {
+      "supported": false,
+      "language": "python-repl"
+    },
+    {
+      "supported": false,
+      "language": "q"
+    },
+    {
+      "supported": true,
+      "language": "qml"
+    },
+    {
+      "supported": true,
+      "language": "r"
+    },
+    {
+      "supported": false,
+      "language": "reasonml"
+    },
+    {
+      "supported": false,
+      "language": "rib"
+    },
+    {
+      "supported": false,
+      "language": "roboconf"
+    },
+    {
+      "supported": false,
+      "language": "routeros"
+    },
+    {
+      "supported": false,
+      "language": "rsl"
+    },
+    {
+      "supported": false,
+      "language": "ruleslanguage"
+    },
+    {
+      "supported": true,
+      "language": "rust"
+    },
+    {
+      "supported": false,
+      "language": "sas"
+    },
+    {
+      "supported": true,
+      "language": "scala"
+    },
+    {
+      "supported": false,
+      "language": "scheme"
+    },
+    {
+      "supported": false,
+      "language": "scilab"
+    },
+    {
+      "supported": true,
+      "language": "scss"
+    },
+    {
+      "supported": true,
+      "language": "shell"
+    },
+    {
+      "supported": false,
+      "language": "smali"
+    },
+    {
+      "supported": false,
+      "language": "smalltalk"
+    },
+    {
+      "supported": true,
+      "language": "sml"
+    },
+    {
+      "supported": false,
+      "language": "sqf"
+    },
+    {
+      "supported": false,
+      "language": "sql_more"
+    },
+    {
+      "supported": true,
+      "language": "sql"
+    },
+    {
+      "supported": false,
+      "language": "stan"
+    },
+    {
+      "supported": false,
+      "language": "stata"
+    },
+    {
+      "supported": false,
+      "language": "step21"
+    },
+    {
+      "supported": true,
+      "language": "stylus"
+    },
+    {
+      "supported": false,
+      "language": "subunit"
+    },
+    {
+      "supported": true,
+      "language": "swift"
+    },
+    {
+      "supported": false,
+      "language": "taggerscript"
+    },
+    {
+      "supported": true,
+      "language": "yaml"
+    },
+    {
+      "supported": false,
+      "language": "tap"
+    },
+    {
+      "supported": true,
+      "language": "tcl"
+    },
+    {
+      "supported": false,
+      "language": "thrift"
+    },
+    {
+      "supported": false,
+      "language": "tp"
+    },
+    {
+      "supported": true,
+      "language": "twig"
+    },
+    {
+      "supported": true,
+      "language": "typescript"
+    },
+    {
+      "supported": false,
+      "language": "vala"
+    },
+    {
+      "supported": false,
+      "language": "vbnet"
+    },
+    {
+      "supported": false,
+      "language": "vbscript"
+    },
+    {
+      "supported": false,
+      "language": "vbscript-html"
+    },
+    {
+      "supported": true,
+      "language": "verilog"
+    },
+    {
+      "supported": true,
+      "language": "vhdl"
+    },
+    {
+      "supported": true,
+      "language": "vim"
+    },
+    {
+      "supported": true,
+      "language": "x86asm"
+    },
+    {
+      "supported": false,
+      "language": "xl"
+    },
+    {
+      "supported": false,
+      "language": "xquery"
+    },
+    {
+      "supported": false,
+      "language": "zephir"
+    }
+  ],
+  "helper_sha256": "06c8c32331fc17407177b6194ba14414be62f741783ffc1ff2085c9062b1d024",
+  "scope": "name/alias availability, not token/color equality with highlight.js"
+}

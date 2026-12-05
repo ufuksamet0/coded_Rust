@@ -1,0 +1,42 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Coded v0.1.0   Sohbet  Modeller  Oturumlar  Yardım    ● fixture/test · build                                       │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭ Sohbet ─────────────────────────────────────────────────────────────────────────╮ ╭ Dashboard ───────────────────────╮
+│↑ 4 önceki mesaj · PgUp                                                          │ │ARAÇLAR                           │
+│                                                                                 │ │● read_file                       │
+│▣ Sen 04:35                                                                      │ │● write_file                      │
+│╭───────────────────────────────────────────────────────────────────────────────╮│ │● edit_file                       │
+││ transcript tool fixture                                                       ││ │● list_dir                        │
+│╰───────────────────────────────────────────────────────────────────────────────╯│ │● glob                            │
+│                                                                                 │ │● grep                            │
+│✓ $ printf 'Transcript line 1\nTranscript line 2\nTranscript line 3\nTr… · çıkış │ │● run_command                     │
+│0 · 11ms 04:35                                                                   │ │                                  │
+│  Transcript line 1                                                              │ │PROJE                             │
+│  Transcript line 2                                                              │ │workspace                         │
+│  Transcript line 3                                                              │ │main                              │
+│  Transcript line 4                                                              │ │                                  │
+│  … 4 satır daha · alt+d                                                         │ │KAYNAKLAR                         │
+│                                                                                 │ │CPU 48% · 8 çekirdek              │
+│◈ Coded 04:35                                                                    │ │RAM 7.8/8.0 GiB                   │
+│The isolated fixture tool completed. Session history is retained.                │ │RSS 15 MiB                        │
+│                                                                                 │ │                                  │
+│▣ Sen 04:35                                                                      │ │BAĞLAM 0%                         │
+│╭───────────────────────────────────────────────────────────────────────────────╮│ │▱▱▱▱▱▱▱▱▱▱▱▱                      │
+││ transcript error fixture                                                      ││ │105 / 128k                        │
+│╰───────────────────────────────────────────────────────────────────────────────╯│ │                                  │
+│                                                                                 │ │                                  │
+│✗ $ printf 'Transcript error line\n'; exit 7 · çıkış 7 · 7ms 04:35               │ │                                  │
+│  $ printf 'Transcript error line\n'; exit 7                                     │ │                                  │
+│  exit code: 7 (7ms)                                                             │ │                                  │
+│                                                                                 │ │                                  │
+│  Transcript error line                                                          │ │                                  │
+│                                                                                 │ │                                  │
+│◈ Coded 04:35                                                                    │ │                                  │
+│The isolated fixture tool completed. Session history is retained.                │ │                                  │
+│                                                                                 │ │                                  │
+╰─────────────────────────────────────────────────────────────────────────────────╯ ╰──────────────────────────────────╯
+╭ › Mesaj ─────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│/ komutlar · @ dosya · ctrl+j satır                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+● Hazır │ workspace │ build │ ctx 105/128k ▱▱▱▱▱▱ │ / komutlar · @ dosya · Shift+Tab mod

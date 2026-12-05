@@ -1,0 +1,31 @@
+{
+  "binary_sha256": "c0f821c77959a71980ba0d43efc9d9a135c06f682573930b6c3541569fffeb9e",
+  "checks": [
+    {
+      "name": "integral floats and unknown nested nulls",
+      "exit_code": 0,
+      "source_path_retained": true,
+      "input_unchanged": true
+    },
+    {
+      "name": "invalid known boolean",
+      "exit_code": 1,
+      "source_path_retained": true,
+      "input_unchanged": true
+    },
+    {
+      "name": "known null rejected",
+      "exit_code": 1,
+      "source_path_retained": true,
+      "input_unchanged": true
+    },
+    {
+      "name": "oversized counter rejected",
+      "exit_code": 1,
+      "source_path_retained": true,
+      "input_unchanged": true
+    }
+  ],
+  "result": "PASS",
+  "scope": "Actual host CLI doctor subprocesses; only isolated data and no provider requests."
+}

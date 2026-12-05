@@ -1,0 +1,26 @@
+[
+  {
+    "file": "notices-i686-pc-windows-msvc.txt.gz",
+    "uncompressed_sha256": "0079ac1334a02527c1d08d2f50d3b828acd3f38a5bb39d5fe25460554cd2b947",
+    "uncompressed_bytes": 2947281,
+    "compressed_sha256": "c6258cec59a7915bb7da6b1b6c45393912b6a3454dcf1182a68ba33c2ee60cf0"
+  },
+  {
+    "file": "notices-x86_64-pc-windows-msvc.txt.gz",
+    "uncompressed_sha256": "71b4cb069320f87b1392fc584bb98832b636dc432c77fd7ef8e84162889e4e20",
+    "uncompressed_bytes": 2947285,
+    "compressed_sha256": "5786afc34f40284a0d342546e889a5abb5472acd242afaa71a215991a9e0671b"
+  },
+  {
+    "file": "notices-x86_64-unknown-linux-gnu.txt.gz",
+    "uncompressed_sha256": "2d25b326ae14cdb8c2df1fb4d0ba7d2bb10b6f49c698adf37ec51c48fe80655c",
+    "uncompressed_bytes": 3573859,
+    "compressed_sha256": "4d01b709cd2f0526ec6572499c8f19ffb4c3c7e74e7f62d5665a3228656fff6b"
+  },
+  {
+    "file": "notices-aarch64-unknown-linux-gnu.txt.gz",
+    "uncompressed_sha256": "47fc7765ba139e09a8954173274a291a6bf2e3782e53c7b46356b568627e9000",
+    "uncompressed_bytes": 3561757,
+    "compressed_sha256": "1de12b17bffbe04ad2fad111c5562376df5d5d6026a16f09b40384d835ed00fe"
+  }
+]

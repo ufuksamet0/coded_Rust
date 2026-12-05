@@ -1,0 +1,958 @@
+{
+  "scope": "owned completed target artifacts only; no live builds/test/PTY processes; root binaries retained",
+  "recovered_bytes": 309298694,
+  "files": [
+    {
+      "path": "target/debug/deps/librustls-02b9f961eea82a64.rmeta",
+      "bytes": 3784876,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/file_completion-025db554dbe4932f",
+      "bytes": 2175760,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libwant-d83596baba1eae85.rmeta",
+      "bytes": 25499,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libindexmap-fbfe4d23d670e604.rmeta",
+      "bytes": 948125,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtinystr-e29befc79036123f.rmeta",
+      "bytes": 253727,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/permission-ec7ba89651d1b7b9",
+      "bytes": 3329384,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libminiz_oxide-f77bb2d05815e9e0.rmeta",
+      "bytes": 353672,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsubtle-5be11147f61f0f34.rmeta",
+      "bytes": 70880,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhttp_body-d07bfd92a8afe4bc.rmeta",
+      "bytes": 35839,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libequivalent-7e8358de1028844d.rmeta",
+      "bytes": 7928,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libform_urlencoded-22e8ba5ccc32b6ad.rmeta",
+      "bytes": 27128,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook-bceccc0d9fc59348.rmeta",
+      "bytes": 199794,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_provider-7b79b034541091c5.rmeta",
+      "bytes": 349018,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libglobset-f83c4808d3d41fb1.rmeta",
+      "bytes": 137750,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libserde-44906c5bb262f10d.rmeta",
+      "bytes": 514864,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-678f8e3b85e2a935",
+      "bytes": 22150560,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libline_clipping-475af6c788a25077.rmeta",
+      "bytes": 96427,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libonce_cell-1b721fa17cc456e5.rmeta",
+      "bytes": 138388,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcastaway-657f086fae9d6a50.rmeta",
+      "bytes": 58348,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsystem_configuration_sys-615b3a357b1237ec.rmeta",
+      "bytes": 92682,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liberrno-841a8c90814e62eb.rmeta",
+      "bytes": 14702,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/compatibility-e4d3a19180bf41c4",
+      "bytes": 2934768,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libtwo_face-5fc9d014e4559f86.rmeta",
+      "bytes": 164912,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libzeroize-064d925454c0ffdb.rmeta",
+      "bytes": 490670,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtokio_rustls-8dc27489a21f460e.rmeta",
+      "bytes": 126561,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhttparse-9da53a69703509f0.rmeta",
+      "bytes": 490798,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcompact_str-66a33dbdf65ee046.rmeta",
+      "bytes": 472225,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsystem_configuration-bec016fca063212d.rmeta",
+      "bytes": 218421,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libitoa-58d7776b2f076885.rmeta",
+      "bytes": 49521,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libidna_adapter-8767cf01e6e3c7ca.rmeta",
+      "bytes": 27290,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libwebpki-3bf81204c61b68d8.rmeta",
+      "bytes": 521739,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libratatui_core-531ee720d4bcc8bc.rmeta",
+      "bytes": 1481007,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsame_file-569c3ac32ac8c849.rmeta",
+      "bytes": 26841,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook_registry-5c8a9e3e00e642ec.rmeta",
+      "bytes": 64990,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liblru-4662194f71310e60.rmeta",
+      "bytes": 89187,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libstable_deref_trait-f056b2ef146179ab.rmeta",
+      "bytes": 10289,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liblog-e62f21b5488094e2.rmeta",
+      "bytes": 162973,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libatomic_waker-0dcac39b5484c0c4.rmeta",
+      "bytes": 13923,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhttp-5f2ed7959137c079.rmeta",
+      "bytes": 1090841,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcoded_cli-44305b46c7338b29.rmeta",
+      "bytes": 484438,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/librustls_platform_verifier-5d2a1e8024cba44d.rmeta",
+      "bytes": 48056,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtower_layer-a2059c0ae5ccefa8.rmeta",
+      "bytes": 60008,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfutures_core-f00d27d9431c0ba7.rmeta",
+      "bytes": 55527,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libaho_corasick-87cb8e987384b79a.rmeta",
+      "bytes": 1367551,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libunicode_truncate-e67862750d345eea.rmeta",
+      "bytes": 18012,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libparking_lot_core-9f440df9f8a70c9f.rmeta",
+      "bytes": 89313,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/permission-ef50a7d34cab92f6",
+      "bytes": 3349800,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libwalkdir-d80413e5890e0f0b.rmeta",
+      "bytes": 86613,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/tools-576d3a527b512622",
+      "bytes": 6848856,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libnum_traits-2bd54895d31e82b8.rmeta",
+      "bytes": 1114931,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-4895e9951fbfb7f6",
+      "bytes": 22086176,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libeither-1e63b80f21f41a4b.rmeta",
+      "bytes": 168635,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libratatui_crossterm-06eed4bd16bfc593.rmeta",
+      "bytes": 53492,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libratatui-3bda4ca2f7416fb6.rmeta",
+      "bytes": 145698,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libunicode_normalization-cca0b5f67c4065bc.rmeta",
+      "bytes": 1498009,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/permissions_diff-da1017a03e03c280",
+      "bytes": 2455696,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libiana_time_zone-7342f8f15dcec11f.rmeta",
+      "bytes": 17477,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libyoke-e4d5b95b5ce4d9a7.rmeta",
+      "bytes": 189249,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libzerofrom-b532968c2874944a.rmeta",
+      "bytes": 53250,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/librustix-5867ceedb97785c8.rmeta",
+      "bytes": 2832695,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhyper_util-3c5ff5814826b412.rmeta",
+      "bytes": 1270403,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liblock_api-105315e99168a413.rmeta",
+      "bytes": 286010,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libitertools-d0b2a619051a0cb4.rmeta",
+      "bytes": 1602088,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcfg_if-64c6da4f59ee832d.rmeta",
+      "bytes": 5866,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libthiserror-08e12e79991f1ea4.rmeta",
+      "bytes": 29005,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtinyvec-d607b4f4cbd38f81.rmeta",
+      "bytes": 270500,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libslab-e994d35ac3152430.rmeta",
+      "bytes": 79087,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation-35af94055ff6adf2.rmeta",
+      "bytes": 421220,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/librustls_pki_types-4787789318882e11.rmeta",
+      "bytes": 332637,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcoded-6978d9a29833e76d.rmeta",
+      "bytes": 0,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbitflags-58dd6f672c58c662.rmeta",
+      "bytes": 175512,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcrc32fast-d1f9f5f09076cf47.rmeta",
+      "bytes": 65649,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfnv-4d9072069d1fe413.rmeta",
+      "bytes": 9557,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfutures_sink-60828950cd133088.rmeta",
+      "bytes": 24018,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhyper-b3e27fe515c176b1.rmeta",
+      "bytes": 1225993,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liburl-56ef64d09cfc09af.rmeta",
+      "bytes": 292712,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsecurity_framework-2ee25d37c79c4844.rmeta",
+      "bytes": 1463710,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libuntrusted-58d9528cc84a2e28.rmeta",
+      "bytes": 30395,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/markdown-c7c77847f4150da9",
+      "bytes": 7498728,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libobjc2_core_foundation-b22522bbb51f4019.rmeta",
+      "bytes": 2078998,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbincode-6d25dd7c1e697a32.rmeta",
+      "bytes": 381481,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbytes-253d3a537507c5af.rmeta",
+      "bytes": 592112,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhttp_body_util-7ac922b30522e4bc.rmeta",
+      "bytes": 311199,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/usage-88b1f1461bc33d7a",
+      "bytes": 2135784,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libicu_normalizer_data-8255c72320e1c7a6.rmeta",
+      "bytes": 442192,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libratatui_widgets-caef190dfad006a6.rmeta",
+      "bytes": 1255698,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libstatic_assertions-12f7133788e153c5.rmeta",
+      "bytes": 52585,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtower_service-75ad9f6c88fe4315.rmeta",
+      "bytes": 21920,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded_core-7a31c58ecadcc590",
+      "bytes": 1171896,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libfastrand-02dea15b967bc471.rmeta",
+      "bytes": 63402,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libunicode_width-153d22f9242477dc.rmeta",
+      "bytes": 85930,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhyper_rustls-bd062b6b206a1261.rmeta",
+      "bytes": 73574,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfutures_task-f94e4f3511398630.rmeta",
+      "bytes": 72790,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/cli_process-1fbeadc2b1a80494",
+      "bytes": 2195376,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libtower-5cf7bfd11872eb09.rmeta",
+      "bytes": 732804,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded-41019a7ac03613e5",
+      "bytes": 17667912,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation_sys-b979db46deca750d.rmeta",
+      "bytes": 637654,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcritical_section-b96a52e54c60ee40.rmeta",
+      "bytes": 43792,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfutures_channel-c55e42c89bff9d73.rmeta",
+      "bytes": 129921,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded-32c2c181cc59c612",
+      "bytes": 17803528,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libpotential_utf-3c5e70a840638a4c.rmeta",
+      "bytes": 37244,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libutf8_iter-a876cf2d6c08ca9e.rmeta",
+      "bytes": 90658,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libidna-436eed69ec8aac66.rmeta",
+      "bytes": 141386,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libipnet-07da44d0ffdbbdaa.rmeta",
+      "bytes": 225841,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liblitemap-9e649d56e705b855.rmeta",
+      "bytes": 205679,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_normalizer-90ffae0376480566.rmeta",
+      "bytes": 437216,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libchrono-2576ec59ebe8584b.rmeta",
+      "bytes": 1584571,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfoldhash-faf7252c6b1bf72d.rmeta",
+      "bytes": 65305,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libserde_json-85f76a1b238f0bea.rmeta",
+      "bytes": 952514,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libmio-5d802b5337dcbd87.rmeta",
+      "bytes": 413751,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/editor_routing-7d80044bb3667034",
+      "bytes": 1828672,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libregress-257c236b6f1cb21d.rmeta",
+      "bytes": 3769191,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_properties-1b28d1d201fb27e1.rmeta",
+      "bytes": 2832863,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libhashbrown-f791df9c9dde749c.rmeta",
+      "bytes": 1007288,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libh2-29759f1b312de810.rmeta",
+      "bytes": 2365465,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsimd_adler32-52cca69006667dc8.rmeta",
+      "bytes": 465189,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbstr-9880acc125c1afe3.rmeta",
+      "bytes": 536731,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libpercent_encoding-758bfc87c05c2071.rmeta",
+      "bytes": 45094,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded_cli-fc0e2e0777911907",
+      "bytes": 1002360,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libzerovec-43ab261e893b4bb4.rmeta",
+      "bytes": 818301,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/command_palette-8b6f387bb59577b8",
+      "bytes": 2664256,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libcrossterm-648345608c1d863a.rmeta",
+      "bytes": 1071663,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libfancy_regex-ff2d4591a9119d17.rmeta",
+      "bytes": 322037,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/discovery-7d54d54885f7692a",
+      "bytes": 9596584,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libzmij-c1457191c03ecbe8.rmeta",
+      "bytes": 139347,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_collections-fe6b2ade3c99a40a.rmeta",
+      "bytes": 309223,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsysinfo-90a0380b71cc11b1.rmeta",
+      "bytes": 420024,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libflate2-c2e19f96c61a25c4.rmeta",
+      "bytes": 430237,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libadler2-b53b1e35316467da.rmeta",
+      "bytes": 16056,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtower_http-9d5483876b53e8f2.rmeta",
+      "bytes": 390329,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbit_vec-2d2cb882c0c03734.rmeta",
+      "bytes": 90215,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtokio-adce3715e7ee2b82.rmeta",
+      "bytes": 7873445,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libwriteable-96fe5c90db922154.rmeta",
+      "bytes": 177838,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsync_wrapper-fe7c484f6ba2cc4f.rmeta",
+      "bytes": 19516,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsignal_hook_mio-ab516c95b2db3538.rmeta",
+      "bytes": 17686,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libmemchr-9f4fbef312fea7f6.rmeta",
+      "bytes": 830795,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liblibc-ba509b63855020f5.rmeta",
+      "bytes": 2805767,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libpin_project_lite-eb595bdeb631e114.rmeta",
+      "bytes": 102642,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded-d1c236e5ed4e695f",
+      "bytes": 1002344,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libtokio_util-0a11107e99fe735e.rmeta",
+      "bytes": 955103,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libserde_core-7112a2611d366b03.rmeta",
+      "bytes": 2649927,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libaws_lc_sys-a8ddfeee632448cc.rmeta",
+      "bytes": 2003870,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-fff5e974144e61c3",
+      "bytes": 26072656,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libstrum-6023d011d2064107.rmeta",
+      "bytes": 27618,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_properties_data-dda23596277359c5.rmeta",
+      "bytes": 1999646,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtempfile-d9c441692d135ab3.rmeta",
+      "bytes": 187719,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libgetrandom-040a1939a9197a1e.rmeta",
+      "bytes": 52078,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libscopeguard-2d50197cd1c98efc.rmeta",
+      "bytes": 21894,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/agent-87544dda45371a08",
+      "bytes": 7289080,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libcore_foundation-f28c78db75351c65.rmeta",
+      "bytes": 451861,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libbase64-2a7870d1c7fccb31.rmeta",
+      "bytes": 677091,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/command_search-f2d4f81d58432f3f",
+      "bytes": 2440576,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libtry_lock-ab71e6fd300f23ec.rmeta",
+      "bytes": 16695,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libasync_stream-ffe82e173820e509.rmeta",
+      "bytes": 44765,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libkasuari-bae2db6e8eed9aa8.rmeta",
+      "bytes": 210797,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libcoded_core-68085d4c3304cbc6.rmeta",
+      "bytes": 1380287,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/session_recovery-babe14cc0b583150",
+      "bytes": 2000560,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libbit_set-391c69196068729a.rmeta",
+      "bytes": 60335,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libregex_automata-bd193df736d472a2.rmeta",
+      "bytes": 3163563,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/provider_streams-6f4d72b3f6265dc5",
+      "bytes": 9431328,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libfutures_util-c1796b20c767b2af.rmeta",
+      "bytes": 3378989,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsecurity_framework_sys-2613383c9e753bf9.rmeta",
+      "bytes": 411984,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libutf_types-3cdd03ea6d101982.rmeta",
+      "bytes": 514627,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/coded-1410f0ee240f0907",
+      "bytes": 17646376,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libunicode_segmentation-8c37a6ba85adf13b.rmeta",
+      "bytes": 977360,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libtracing_core-8896812f613906dc.rmeta",
+      "bytes": 492097,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsmallvec-bdb1389f2c8d0de4.rmeta",
+      "bytes": 118136,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libregex_syntax-1aa882bb3d29877a.rmeta",
+      "bytes": 4182277,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libnix-f10f98e2c26c57c7.rmeta",
+      "bytes": 758417,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libryu-d994bd40c031cf14.rmeta",
+      "bytes": 52025,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsocket2-1d78e8e307c2f04c.rmeta",
+      "bytes": 325103,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/args-56985f363746851f",
+      "bytes": 1945816,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libaws_lc_rs-d1f0f84bd33bf74d.rmeta",
+      "bytes": 1752593,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/client-382bdf0990363b63",
+      "bytes": 14032616,
+      "links": 1,
+      "kind": "completed test/binary dependency executable"
+    },
+    {
+      "path": "target/debug/deps/libtracing-907da0313d45071b.rmeta",
+      "bytes": 552593,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libicu_locale_core-737ce4f4ba516aa3.rmeta",
+      "bytes": 1348394,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libsyntect-aa6bc3bd6b2eb6bc.rmeta",
+      "bytes": 682190,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/liballocator_api2-94c0661b66141f1c.rmeta",
+      "bytes": 476718,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libparking_lot-4242bc0bcb4c9101.rmeta",
+      "bytes": 151297,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libreqwest-bd07214cb0536a1e.rmeta",
+      "bytes": 820838,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libobjc2_io_kit-be8b66c9905e9d59.rmeta",
+      "bytes": 818094,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libzerotrie-5d905b5256f42145.rmeta",
+      "bytes": 345565,
+      "kind": "check-only metadata"
+    },
+    {
+      "path": "target/debug/deps/libderive_more-f988bf0e354e0346.rmeta",
+      "bytes": 12390,
+      "kind": "check-only metadata"
+    }
+  ],
+  "second_completed_metadata_cleanup": {
+    "files": 298,
+    "bytes": 238455377,
+    "scope": "after all preceding build/test handles terminal; current source frozen for final verification"
+  },
+  "after_final_validation": {
+    "files": 298,
+    "bytes": 238460511,
+    "scope": "completed owned check-only metadata; all build/test/PTy processes terminal, root binaries retained"
+  }
+}

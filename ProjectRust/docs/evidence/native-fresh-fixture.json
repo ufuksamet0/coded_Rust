@@ -1,0 +1,26 @@
+{
+  "bundle": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded Fresh Gate 21432365.app",
+  "bundle_id": "dev.coded.rust.fresh-gate-21432365",
+  "name": "Coded Fresh Gate 21432365",
+  "home": "/private/tmp/coded-native-gate-w1t6xkfp/home",
+  "workspace": "/private/tmp/coded-native-gate-w1t6xkfp/workspace",
+  "isolated_root": "/private/tmp/coded-native-gate-w1t6xkfp",
+  "loopback_port": 53081,
+  "source_binary_sha256": "d5bc0a21ac8a2180a08e9717ef221b3e02ef8a7ed6b3843cf527d973d5b1c7bd",
+  "signed_bundle_binary_sha256": "cb6b85d59fe31c66d040a2e30311cd78a50d958ee8cf4317ad496102f2f76130",
+  "initial_preferences": {
+    "windowState": {
+      "x": 80,
+      "y": 60,
+      "width": 1000,
+      "height": 700,
+      "maximized": false
+    },
+    "recentWorkspaces": [],
+    "config": {},
+    "legacySetting": {
+      "keep": true
+    }
+  },
+  "scope": "isolated local debug bundle, ad-hoc integrity only; no installer/distribution or trust claim"
+}

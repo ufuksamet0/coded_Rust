@@ -396,10 +396,10 @@ export function App() {
           onClose={() => setOverlay(null)}
         />
       )}
-      {overlay === 'models' && (
+      {overlay === 'models' && workspace && (
         <ModelPickerModal
-          config={config}
           current={modelRef}
+          workspace={workspace}
           onSelect={(ref) => {
             setModelRef(ref);
             setOverlay(null);

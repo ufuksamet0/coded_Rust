@@ -1,0 +1,48 @@
+{
+  "source_file": "crates/coded-desktop/src/app.rs",
+  "source_sha256": "ac5f972e23e21333f1723bc013656d604b17b29a17dcfa25b327559ad8669e30",
+  "source_handler": "original-desktop-enter.json",
+  "default_desktop_binary_sha256": "ba2ab4260b741e845a2e315fb6565419ee53b05efd1b78e40f7f745444331b39",
+  "fixture": "native-keyboard-fixture.json",
+  "tests": {
+    "default": 95,
+    "all_features": 96
+  },
+  "desktop_tests": 9,
+  "regressions_added": 5,
+  "original_handler_cases": 6,
+  "build": "PASS default desktop",
+  "fmt": "PASS",
+  "clippy": {
+    "status": "BLOCKED_ENVIRONMENT",
+    "reason": "No space left on device writing dependency metadata; all-feature/default/serial attempts exited 101 before application checking completed",
+    "logs": [
+      "desktop-composer-clippy.log",
+      "desktop-composer-clippy-final.log",
+      "desktop-composer-clippy-serial.log"
+    ],
+    "passed": false
+  },
+  "native_observations": [
+    "Native folder picker opened isolated test home",
+    "Interior caret /usage + Enter displayed 0 input / 0 output tokens; command was not split",
+    "Shift+Enter at Unicode caret changed ab\u0130\ud83d\ude00cd into ab\u0130\\n\ud83d\ude00cd",
+    "Cmd+Enter at interior caret appended one newline",
+    "Ctrl+Enter at interior caret appended one newline",
+    "/he + Enter inserted /help followed by space; did not open Help or submit",
+    "Final input cleared and native Quit; owned process absence verified"
+  ],
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "remaining": [
+    "Full composer source completion/caret/history/resize/platform behavior",
+    "Full native frame and accessibility gate",
+    "Current all-target check and warnings-denied Clippy with sufficient disk",
+    "Current release/package/platform/security/performance requirements"
+  ],
+  "scope": "Narrow keyboard repair with actual egui widget and native macOS evidence; full migration remains incomplete."
+}

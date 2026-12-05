@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "host": "aarch64-apple-darwin",
+  "rust_tests": {
+    "passed": 37,
+    "failed": 0,
+    "suites": {
+      "agent": 7,
+      "compatibility": 10,
+      "permissions_diff": 6,
+      "provider_streams": 7,
+      "tools": 7
+    }
+  },
+  "original_tests": {
+    "passed": 44,
+    "failed": 0,
+    "report": "original-tests.json"
+  },
+  "cargo_test_workspace": "PASS",
+  "cargo_clippy_workspace_all_targets_D_warnings": "PASS",
+  "source_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "release_build": "NOT_RUN",
+  "native_ui": "NOT_IMPLEMENTED",
+  "live_providers": "NOT_VERIFIED",
+  "performance": "NOT_MEASURED"
+}

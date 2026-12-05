@@ -1,0 +1,124 @@
+{
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_status": "active; full migration incomplete",
+  "previous_goal_turn_classification": "progress: complete prompt compatibility checkpoint",
+  "feature": "F029 glob implemented; full platform/dialect/security verification remains open",
+  "initial_before_corpus": {
+    "cases": 48,
+    "output_differences": 30,
+    "scope": "Initial corpus before subsequent expansion; raw complete differences retained in glob-before.log"
+  },
+  "source_cases": 112,
+  "host_fixture_comparisons": 224,
+  "source_slash_normalization_cases": 8,
+  "intentional_difference": "Repeated leading ./ components normalize to the same source output as the normalized pattern; one explicit counterfactual per fixture dataset and actual CLI. Escaping static roots/links are rejected.",
+  "portable_scope": "Windows-safe fixture names/no links executed on this macOS host; no actual Windows filesystem proof.",
+  "compile_limits": {
+    "utf16_units": 65536,
+    "nesting": 128,
+    "per_range_values": 1000,
+    "expanded_patterns": 4096,
+    "combined_expanded_utf16_units": 65536,
+    "fancy_regex_default_backtracks": 1000000
+  },
+  "tests": {
+    "default": 115,
+    "all_features": 116
+  },
+  "routine_ignored_memory_workload": 1,
+  "checks": {
+    "workspace_build": {
+      "result": "PASS",
+      "log": "glob-build-final.log"
+    },
+    "all_target_all_feature_check": {
+      "result": "PASS",
+      "log": "glob-check.log"
+    },
+    "all_target_all_feature_clippy": {
+      "result": "PASS",
+      "log": "glob-clippy.log"
+    }
+  },
+  "fmt": "PASS",
+  "original_preservation": "93 unchanged files",
+  "cli_binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+  "desktop_binary_sha256": "41662fe70190df210b64002057f5f5a5860ebd8c9daf9ba16a80476f45471786",
+  "rust_sources_sha256": {
+    "Cargo.toml": "e526ef62f5da6fe51ac38ecc4d358749b612d4a912fdb5826d1445298d12da70",
+    "Cargo.lock": "c1aa85d0e62b3b57c235abada2403df0583c81889da401f2814c231527a6a6af",
+    "crates/coded-core/Cargo.toml": "2849271df89478abf5b44276589e64354f34e31b5de4789ad4ad5c4684b9dcd7",
+    "crates/coded-core/src/lib.rs": "18438d085340c77aace992dd4471e79ffbae6027baa1a4e2fdb2b1f1285bff60",
+    "crates/coded-core/src/tools.rs": "281e60efef9368d9fd726f953290fbe306941d7337cbb4dfa9c316fef1fa9e2a",
+    "crates/coded-core/src/glob_pattern.rs": "0f41ff7b3f29bc054af7e6c53920203abfbc0e54a21e5a5e7533d4fe068ffd74",
+    "crates/coded-core/tests/glob.rs": "ce637c9329c5a8035ed980f936bea16ded846f5dcdca5cec874136a12fe4d73a",
+    "scripts/original-glob-fixtures.ts": "65746c56b99d0b65474638229b737af23afc21b41d3fcb60ce9cead959cfb355",
+    "scripts/verify_glob_cli.py": "5a7c08a250b74e861c00de07866dd3638f0ad0e4ae337fcb8cd73d74c12e2505"
+  },
+  "original_sources_sha256": {
+    "packages/core/src/tools/fs.ts": "ec4ab8301f4863792f00efa3244e46d469097bf45b54005515077811f90d7405"
+  },
+  "node_reference_sha256": {
+    "packages/core/node_modules/fast-glob/package.json": "be3e54394e824554b06a85529804f11c59b9f2fa7ca6d579fefe71a5d5cf78ee",
+    "packages/core/node_modules/fast-glob/out/utils/pattern.js": "ada4ff0cfdfa804247dd1a8dc9fc00ec537b591c7ef7ded1ff602d2e3d0cd571"
+  },
+  "pty_checks": {
+    "rust-tui-pty.json": 37,
+    "permission-pty.json": 20,
+    "transcript-pty.json": 31
+  },
+  "resume": {
+    "assertions": 132,
+    "runs": 20
+  },
+  "actual_cli_glob": {
+    "cases": 112,
+    "http_requests": 224,
+    "report": "glob-cli-results.json"
+  },
+  "reports": [
+    "original-glob.json",
+    "glob-pty-results.json",
+    "glob-cli-resume-results.json",
+    "glob-cli-results.json",
+    "glob-platform-notices.json"
+  ],
+  "cleanup": [
+    "glob-owned-check-cache-cleanup.json",
+    "glob-obsolete-test-cache-cleanup.json",
+    "glob-unused-cache-inventory.json"
+  ],
+  "failed_logs": [
+    "glob-before.log",
+    "glob-candidate.log",
+    "glob-candidate-targeted.log",
+    "glob-picomatch-targeted.log",
+    "glob-expanded.log",
+    "glob-broad.log",
+    "glob-clippy-style-failure.log"
+  ],
+  "dependencies": "picomatch-rs 0.1.0 and fancy-regex 0.14.0 replace direct globset; full pinned upstream license cached with URL/SHA provenance",
+  "scope": "Current macOS core/CLI/egui-widget validation and desktop compilation; no new native rendered, release or other-platform execution proof.",
+  "remaining": [
+    "Directory list locale collation and broader grep source/resource behavior",
+    "Native visual/focus/accessibility and complete TUI parity",
+    "Windows/Linux execution and current releases/installers",
+    "Authenticated live providers",
+    "Filesystem check/open races and full data compatibility",
+    "Original/Rust full-application performance",
+    "macOS dispatch full license notice"
+  ],
+  "evidence_sha256": {
+    "glob-original-preservation.json": "5ab7bf2eeee30ec2719310da35f5655677d9af4076a8fdbf91e3e2e1a4eeab73",
+    "glob-platform-notices.json": "194de9d644909c9460cff668c839e2c0a112f8a1afe437e1b5f11f8d20efebb0",
+    "original-glob.json": "a010824b9cba811ef756b3b21fac654b6e582e52ed12e64ad0f54df46aadcee0",
+    "glob-cli-results.json": "c2ab465ee05ec902f820f906454bf421908b902ff0c177f1e2968890d3311959",
+    "glob-workspace-final.log": "f31ae0f9d82a9e86ea592af021cfe72ff7d0096925bf2ec19edf4012fd1efa3d",
+    "glob-check.log": "860ab735d3318c0215a38d9230beb67c471831f5cba732eb3f4fb351c9fc2c44",
+    "glob-all-features-final.log": "b21480c25d9e842358a7e537715331322d3c6784a2b93fb3c47cd88b28098c1e",
+    "glob-pty-results.json": "ec7b1ff7ebc07ead492457f32a2ea40393df2038dc621514d2a13f2737fed388",
+    "glob-cli-resume-results.json": "627421c28ffc304db9bd12edc9ad2a7526440e6b401eb88b1ca15845348b6edb",
+    "glob-build-final.log": "58b25097a78ca341d325dac13066f366e0d9049857ca5aff9802310d8aee019e",
+    "glob-clippy.log": "caebc9f6bfe0bc71fec4dbb86d5d22b8bdfd8f059cf927b537d52bc2b5058905"
+  }
+}

@@ -9,15 +9,19 @@ import {
   DEFAULT_MODEL,
   ProviderRegistry,
   SessionStore,
+  connectedProviderIds,
   errorMessage,
   getMode,
+  isProviderConnected,
   listModels,
+  listModelsAsync,
   listModes,
   loadConfig,
   parseModelRef,
   sessionsDir,
   stripAnsi,
   type CodedConfig,
+  type ProviderConfig,
   type SessionData,
 } from '@coded/core';
 import { HELP, parseArgs, type CliOptions } from './args.js';
@@ -56,33 +60,45 @@ function printHelp(): void {
 }
 
 function providerStatus(config: CodedConfig): Array<{ id: string; ready: boolean; detail: string }> {
+  const connected = new Set(connectedProviderIds(config.providers));
   return Object.entries(config.providers).map(([id, provider]) => {
-    const local = id === 'local' || /127\.0\.0\.1|localhost/.test(provider.baseURL ?? '');
-    const ready = Boolean(provider.apiKey) || local;
-    const detail = provider.apiKey
-      ? maskKey(provider.apiKey)
-      : local
-        ? provider.baseURL ?? 'local endpoint'
-        : 'no API key';
+    const ready = connected.has(id);
+    let detail: string;
+    if (ready) {
+      detail = provider.apiKey ? maskKey(provider.apiKey) : (provider.baseURL ?? 'local endpoint');
+    } else {
+      detail = provider.apiKey
+        ? maskKey(provider.apiKey)
+        : provider.baseURL
+          ? provider.baseURL
+          : 'API anahtarı yok';
+    }
     return { id, ready, detail };
   });
 }
 
-function commandModels(config: CodedConfig): number {
-  const models = listModels(config.providers);
+async function commandModels(config: CodedConfig): Promise<number> {
+  const models = await listModelsAsync(config.providers, { connectedOnly: true, fetchOpenRouter: true });
   const status = new Map(providerStatus(config).map((entry) => [entry.id, entry]));
+
+  if (models.length === 0) {
+    process.stdout.write(`${yellow('Bağlı sağlayıcı yok.')}\n\n`);
+    process.stdout.write(dim('Sağlayıcı bağlamak için: /providers veya `coded doctor`\n'));
+    return 0;
+  }
+
   const providers = [...new Set(models.map((model) => model.provider))];
 
-  process.stdout.write(`${bold('Models')} ${dim('— provider/model')}\n\n`);
+  process.stdout.write(`${bold('Models')} ${dim('— provider/model (yalnızca bağlı sağlayıcılar)')}\n\n`);
   for (const provider of providers) {
     const entry = status.get(provider);
-    const marker = entry ? (entry.ready ? green('●') : yellow('○')) : yellow('○');
-    const note = entry ? dim(`  ${entry.ready ? 'ready' : 'no key'} · ${entry.detail}`) : dim('  not configured');
+    const marker = entry && entry.ready ? green('●') : yellow('○');
+    const note = entry ? dim(`  ${entry.ready ? 'bağlı' : 'bağlı değil'} · ${entry.detail}`) : dim('  yapılandırılmamış');
     process.stdout.write(`${marker} ${bold(provider)}${note}\n`);
     for (const model of models.filter((candidate) => candidate.provider === provider)) {
       const tags = [
-        model.recommended ? green('recommended') : '',
-        model.local ? dim('local') : '',
+        model.recommended ? green('önerilen') : '',
+        model.local ? dim('yerel') : '',
         dim(`${Math.round(model.contextWindow / 1000)}k ctx`),
       ].filter(Boolean);
       process.stdout.write(`   ${model.id}  ${dim(model.label)}  ${tags.join(' · ')}\n`);
@@ -90,7 +106,10 @@ function commandModels(config: CodedConfig): number {
     process.stdout.write('\n');
   }
   process.stdout.write(
-    dim(`Use -m provider/model, or set "model" in ${globalConfigPath()}.\n`),
+    dim(`Model değiştir: -m provider/model veya /model\n`),
+  );
+  process.stdout.write(
+    dim(`Sağlayıcı yönetimi: /providers\n`),
   );
   return 0;
 }
@@ -138,17 +157,22 @@ function commandDoctor(workspace: string, config: CodedConfig, modelRef: string)
     warn('Config', `no config files yet (${globalConfigPath()})`);
   }
 
-  for (const provider of providerStatus(config)) {
-    if (provider.ready) ok(`Provider ${provider.id}`, provider.detail);
-    else warn(`Provider ${provider.id}`, 'no API key — run `coded` and use /keys');
+  const connected = connectedProviderIds(config.providers);
+  if (connected.length > 0) {
+    for (const id of connected) {
+      const p = config.providers[id] as ProviderConfig;
+      ok(`Provider ${id}`, p.apiKey ? maskKey(p.apiKey) : (p.baseURL ?? 'yerel uç nokta'));
+    }
+  } else {
+    warn('Sağlayıcılar', 'hiçbiri bağlı değil — /providers ile bağlayın');
   }
 
   const parsed = parseModelRef(modelRef);
-  const modelProvider = providerStatus(config).find((entry) => entry.id === parsed.provider);
-  if (!config.providers[parsed.provider]) {
-    bad('Model', `${modelRef} — provider "${parsed.provider}" is not configured`);
-  } else if (modelProvider && !modelProvider.ready) {
-    bad('Model', `${modelRef} — provider "${parsed.provider}" has no API key`);
+  const providerConfig = config.providers[parsed.provider];
+  if (!providerConfig) {
+    bad('Model', `${modelRef} — sağlayıcı "${parsed.provider}" yapılandırılmamış`);
+  } else if (!isProviderConnected(parsed.provider, providerConfig)) {
+    bad('Model', `${modelRef} — sağlayıcı "${parsed.provider}" bağlı değil`);
   } else {
     ok('Model', modelRef);
   }

@@ -1,0 +1,7 @@
+# Tool use
+- Paths are relative to the workspace root. Use `read_file` before editing a file you have not seen.
+- `edit_file` replaces an exact `old_string`. Include enough surrounding context to make it unique. If it fails, re-read the file and retry.
+- `write_file` replaces the whole file. Use it for new files or deliberate rewrites.
+- `run_command` runs in the workspace with a timeout. Prefer non-interactive commands. Never start long-running servers unless asked.
+- You may call multiple independent read-only tools in one turn.
+- Tool output may be truncated. Use offsets or narrower searches instead of re-reading huge files.

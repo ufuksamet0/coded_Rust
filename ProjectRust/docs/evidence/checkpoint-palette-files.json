@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 72,
+    "log": "palette-files-default-tests-final.log"
+  },
+  "all_features_tests": {
+    "passed": 73,
+    "log": "palette-files-all-features-tests.log"
+  },
+  "source_oracles": {
+    "ordered_command_results": 2025,
+    "executed_layout_statement_cases": 800,
+    "executed_routing_statement_cases": 13,
+    "actual_fast_glob_catalog_entries": 12,
+    "executed_mention_regex_cases": 13,
+    "matching_queries": 8,
+    "Node_UTF8_previews": 5,
+    "scope": "original Fuse function, extracted original layout/routing statements, original fast-glob ignore/regex and Node preview semantics; no complete Ink frame rendering claim"
+  },
+  "regressions": [
+    "source .lock-directory traversal mismatch detected in palette-files-workspace-tests.log and corrected",
+    "4000 lexically first entries retained after scanning a larger catalog",
+    "preview cache refreshes on candidate/query/workspace changes and memoizes unchanged dependencies",
+    "preview rejects known escape/symlink/missing/directory and caps bytes",
+    "tiny palette buffer, responsive argument/category/empty-state and selected category color checks"
+  ],
+  "actual_pty": {
+    "result": "PASS",
+    "checks": 28,
+    "report": "rust-tui-pty.json",
+    "dimensions": {
+      "wide": [
+        120,
+        36
+      ],
+      "narrow": [
+        78,
+        24
+      ],
+      "palette_narrow": [
+        73,
+        24
+      ],
+      "SIGTERM": [
+        73,
+        24
+      ]
+    },
+    "binary_sha256": "7cc1cc4b3614d59ab2b52f659e455330db3549284a5075f090af33d71f699cec",
+    "snapshots": [
+      "rust-tui-palette-wide.txt",
+      "rust-tui-palette-empty.txt",
+      "rust-tui-palette-narrow.txt",
+      "rust-tui-file-preview.txt",
+      "rust-tui-file-eighth.txt"
+    ]
+  },
+  "check": {
+    "result": "PASS",
+    "log": "palette-files-check.log",
+    "scope": "host all Cargo targets/all features"
+  },
+  "clippy": {
+    "result": "PASS",
+    "log": "palette-files-clippy.log",
+    "warnings": "denied"
+  },
+  "fmt": "PASS",
+  "python_syntax": "PASS",
+  "default_build": {
+    "result": "PASS",
+    "log": "palette-files-build-final.log"
+  },
+  "source_sha256": {
+    "crates/coded-cli/src/tui/commands.rs": "8f2ddeca1de9b766f73ed95b0842017df7117d43480a030afbcbd4b5ce86d7b7",
+    "crates/coded-cli/src/tui/palette.rs": "52272e24d3b58b166f464f31704f0ece950976f61fdfa1705d80d2e7bc86b82b",
+    "crates/coded-cli/src/tui/files.rs": "02851c0674d63a12a872cb0a808be5144c33b409374e299517a17c90f50eca78",
+    "crates/coded-cli/src/tui/mod.rs": "915a79105588f0c7f72f7865fef2055479d3aa27956d471cc007d457cde99191",
+    "crates/coded-cli/src/tui/render.rs": "7c48ab1e1fd667ebd4b597798f2980f289b3151ba5eec6a56cb176238d2cce9c",
+    "crates/coded-cli/tests/command_search.rs": "bf1168622c36635b89074ea567cfebeac2a7bbb901988797106a895d30b7e061",
+    "crates/coded-cli/tests/command_palette.rs": "171f0f2bc648828984a9c2a027721db800681a58e83b1cdfb30a3e62dbdb156c",
+    "crates/coded-cli/tests/file_completion.rs": "569810aebcc4c31820ac8c055b766cb60d07cb6ed121d4d3aa660ba23ecfda9f",
+    "crates/coded-cli/tests/command-fixtures.json": "b5c0574b61434be896836234e2f4b4d2c0304d1a1aebbce011e2ade5ff5a7ac7",
+    "crates/coded-cli/tests/file-fixtures.json": "f767589d24e81268a73ebf2366076ffa8ab2b92fa93bad899c38d018098433dc",
+    "scripts/original-command-fixtures.ts": "ace6b9f7346422de59c2f2b34555637b655c20993939ce07d831653118fa5be5",
+    "scripts/original-file-fixtures.ts": "1f0a197fdaaf4a3505f9ed26c08ba098ee576798018a683eb4ab8d212b9b6d58",
+    "scripts/verify_tui_pty.py": "de352bb45e96f62c037d47519a1e806458f863a709b03f6cbb9aec84d2c1acbc"
+  },
+  "original_sources_sha256": {
+    "packages/cli/src/tui/App.tsx": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a",
+    "packages/cli/src/tui/PromptInput.tsx": "b4de82be103c591a4b26107076bbd55f4ea7b6b94f57ceec862ffe9b84c62b8c",
+    "packages/cli/src/tui/CommandPalette.tsx": "3600d8eccb91f94ceb1efbd9eed2e238f6e74938f72ec75425f844b9e14cbc0d",
+    "packages/cli/src/tui/commands.ts": "c0f3e0fa746e1fc80c281370176e3cef73314af5b61195897ebc4f4354f6f18b"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "7cc1cc4b3614d59ab2b52f659e455330db3549284a5075f090af33d71f699cec",
+    "target/debug/coded-desktop": "089537c63fecedc780c92a7b0bdf4f134b0f859b0f6a923a48046559347597d4"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "intentional_differences": [
+    "64 KiB preview read cap with truncation indication",
+    "safe control-character display and four-space tab expansion",
+    "six-row file list scrolls to keep selected seventh/eighth result visible (original hides them)"
+  ],
+  "remaining": [
+    "complete original Ink frame/interaction comparison and filesystem permission/error edges",
+    "Windows/Linux filesystem and terminal behavior",
+    "shared path check/open races and slow filesystem IO",
+    "remaining TUI Markdown/layout/metrics/key/permission requirements",
+    "native startup obstruction and complete desktop gate",
+    "data/security/performance and package/platform/license requirements"
+  ],
+  "live_owned_handles": "none after completed test/PTY/build handles and final ps inspection"
+}

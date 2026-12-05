@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "scope": "coded-core and coded-cli on macOS arm64",
+  "test_command": "cargo test -p coded-core -p coded-cli",
+  "tests": {
+    "core": 39,
+    "cli": 11,
+    "passed": 50,
+    "failed": 0
+  },
+  "cli_tests_after_latest_tui_change": "PASS",
+  "build_coded": "PASS",
+  "check_cli_all_targets": "PASS",
+  "clippy_core_cli_all_targets_deny_warnings": "PASS",
+  "fmt": "PASS",
+  "source_hashes": {
+    "files": 93,
+    "changed": 0,
+    "missing": 0,
+    "added": 0
+  },
+  "actual_pty_evidence": "rust-tui-pty.json",
+  "full_tui_parity": "IN_PROGRESS",
+  "early_desktop_gate": "IN_PROGRESS",
+  "release_build": "NOT_RUN",
+  "cross_platform": "NOT_VERIFIED",
+  "complete_goal": false
+}

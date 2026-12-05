@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 76,
+    "log": "markdown-default-current.log"
+  },
+  "all_features_tests": {
+    "passed": 77,
+    "log": "markdown-all-features-recovered.log"
+  },
+  "source_oracles": {
+    "block_cases": 51,
+    "normalized_inline_cases": 24,
+    "actual_Ink_wrap_cases": 77,
+    "scope": "extracted unchanged original parser/inline functions and installed Ink wrapping; not full Ink frame or lexer equivalence"
+  },
+  "actual_pty": {
+    "result": "PASS",
+    "checks": 31,
+    "report": "rust-tui-pty.json",
+    "binary_sha256": "22abb4808c27bb68d68c2bfb6f053455ff6b3883977e3e58cec88f2c33cff089",
+    "snapshots": [
+      "rust-tui-markdown-top.txt",
+      "rust-tui-markdown-bottom.txt"
+    ]
+  },
+  "host_checks": {
+    "all_targets_all_features": "PASS",
+    "warnings_denied_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS",
+    "default_build": "PASS"
+  },
+  "syntax_coverage": {
+    "supported": 79,
+    "total": 191,
+    "missing": 112,
+    "scope": "name/alias availability, not token/color equality with highlight.js",
+    "report": "markdown-syntax-coverage.json"
+  },
+  "notices": "markdown-platform-notices-artifacts.json",
+  "resource_recovery": {
+    "failed_log": "markdown-all-features-final.log",
+    "reason": "ENOSPC writing isolated large-file fixture; no product assertion failure",
+    "owned_metadata_and_partial_notice_bytes_removed": 238322571,
+    "successful_full_rerun": "markdown-all-features-recovered.log"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "source_sha256": {
+    "crates/coded-cli/src/tui/markdown/mod.rs": "3db798da69e4fab9aa319b486709d652a13590f75e75239b63672bae03393afa",
+    "crates/coded-cli/src/tui/markdown/parse.rs": "157aa9a8729dc40851f54c61d558f3da7465e8f5a52e877b84b2d4df81791e55",
+    "crates/coded-cli/src/tui/markdown/syntax.rs": "bd3940943f779f3c02465ef2e077742fbcae384dc4853a3b8b790f9721120c29",
+    "Cargo.lock": "15ad5cc1f78a230a0d8d0957f3f4c6c5201d3c724aad90a0ec6a6351c5671c42",
+    "crates/coded-cli/Cargo.toml": "1581d65b8a3d14e2adc0b645b4e09e0acc4b605356f63a7d01b6fb4cafe8a410",
+    "crates/coded-cli/src/tui/mod.rs": "2c72d93d1c7d1cdc261ab34afda8d5c0b6460c347475442e13a4a6bcde8d49fb",
+    "crates/coded-cli/src/tui/render.rs": "9503739762c705f3843436025fff48dffa348f5f67e818e858e32c1a3af679c5",
+    "crates/coded-cli/tests/markdown.rs": "316f04ed0a438fee29ac371811046d2c6712900f2cea2afaf123749858f89e8c",
+    "crates/coded-cli/tests/markdown-fixtures.json": "8c70bd84697cb9562988961813ac1701bd48ae5a1df4aa644844179b6e908919",
+    "crates/coded-cli/examples/syntax_assets.rs": "2659c9e2b13f6b91654c1ae04b8b148bc449f256df84fec0f02a2102f5bb1c34",
+    "scripts/original-markdown-fixtures.ts": "721b67d6f71975012f89f3318c8ad19741832963f0c58f67c4d77eed70200f8a",
+    "scripts/verify_tui_pty.py": "c0e360e1ec5648625fca8cb37a9f75843f8c9701d8324debe155268766c741ad",
+    "scripts/native_smoke_server.py": "29f45e79fa0d4f35511c48efc0d4ec20f088189d60a4928266a95588d7984442",
+    "scripts/collect_licenses.py": "ca8532db901bd2c189dbddbd567a22673ff2e308c41f94a617b1ca325fa4b0a4",
+    "scripts/restore_fixture_binaries.py": "25232ca3698d51f776297d9f0243bbb6ad25585064cb5f9ed10233f6b04db7ca"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "22abb4808c27bb68d68c2bfb6f053455ff6b3883977e3e58cec88f2c33cff089",
+    "target/debug/coded-desktop": "a7f2c2474da4f917932020b901bc27a0b885d996d61dfc6e461c36cc38d651ed"
+  },
+  "log_sha256": {
+    "markdown-default-current.log": "c91598abe29857c7c6549d9b7e31e02ff89d5c9561372cd7d91a20d2a89a8ae6",
+    "markdown-all-features-recovered.log": "c381d25ff77b174712a0c66156863ad48a1b0421e9bbfabe43e035d729d470ce",
+    "markdown-check-final.log": "ef2c1d8c7796d65399eb7e91823a0a41009025bf708ccde8e3c3054a7e5bc464",
+    "markdown-clippy.log": "8aebb76707ddddcf586987f4c15eb1d0546f9da6717d0fecc9ccc87785ccc9de",
+    "markdown-current-build-final.log": "33616d9fd38fb5754cf61f7223382c5110c8586d9090efac565479f37314baad",
+    "markdown-pty-final.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609"
+  },
+  "remaining": [
+    "112 original syntax languages unsupported; token/color parity and complete original Ink frames unverified",
+    "Full TUI cards, usage panels, keys and permission/editor/dangerous confirmation",
+    "Current native startup and complete native visual/interaction/accessibility gate",
+    "Data edge cases, filesystem race and regex resource security, comparable performance",
+    "Current release builds/tests and native Intel/Windows/Linux runtime/installers",
+    "Authoritative dispatch license notice and full distribution/license gates"
+  ]
+}

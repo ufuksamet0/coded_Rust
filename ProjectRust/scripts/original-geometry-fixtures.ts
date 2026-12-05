@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(new URL('../../packages/cli/package.json',import.meta.url));const ts=require('typescript');
+const source=fs.readFileSync(new URL('../../packages/cli/src/tui/App.tsx',import.meta.url),'utf8');
+const statements=source.slice(source.indexOf('  const sidebarVisible ='),source.indexOf('  const transcriptWindow ='));
+const code=ts.transpileModule(statements,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
+const calculate=new Function('dims','inputValue','permission','overlay','showSidebar',code+'\nreturn {sidebarVisible,composerLines,mentionActive,composerHeight,reserved,mainHeight,paneWidth,innerWidth};');
+const inputs=['','one','one\ntwo','a\n'.repeat(12),'/','/model','/model value','@','hello @path','a\u00a0@file','@not a mention','/@x\n'];
+const cases=[];
+for(const columns of [0,1,73,79,80,103,104,120,200])for(const rows of [0,1,12,18,24,25,26,36,48,80])for(const input of inputs)for(const modal of [false,true])cases.push({columns,rows,input,modal,output:calculate({columns,rows},input,modal?{}:null,null,columns>=104&&rows>=26)});
+fs.writeFileSync(new URL('../crates/coded-cli/tests/geometry-fixtures.json',import.meta.url),JSON.stringify(cases,null,2)+'\n');console.log({cases:cases.length});

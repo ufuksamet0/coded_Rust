@@ -4,6 +4,10 @@ contextBridge.exposeInMainWorld('api', {
   getVersion: () => ipcRenderer.invoke('app:get-version'),
   getConfigDir: () => ipcRenderer.invoke('app:get-config-dir'),
   loadConfig: (workspace: string) => ipcRenderer.invoke('app:load-config', workspace),
+  listModels: (workspace: string) => ipcRenderer.invoke('app:list-models', workspace),
+  saveProvider: (providerId: string, setup: { apiKey?: string; baseURL?: string; enabled?: boolean }) =>
+    ipcRenderer.invoke('app:save-provider', providerId, setup),
+  saveTheme: (theme: 'dark' | 'light') => ipcRenderer.invoke('app:save-theme', theme),
   getRecentWorkspaces: () => ipcRenderer.invoke('app:get-recent-workspaces'),
   addRecentWorkspace: (workspace: string) => ipcRenderer.invoke('app:add-recent-workspace', workspace),
   pickWorkspace: () => ipcRenderer.invoke('app:pick-workspace'),

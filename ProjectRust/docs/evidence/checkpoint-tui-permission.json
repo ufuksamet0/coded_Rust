@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 82,
+    "log": "permission-default-final.log"
+  },
+  "all_features_tests": {
+    "passed": 83,
+    "log": "permission-all-feature-tests.log"
+  },
+  "source_oracles": {
+    "permission_cases": 120,
+    "traced_states": 653,
+    "diff_cases": 9,
+    "localization_inputs": 23,
+    "scope": "unchanged original callback, parser/pairing/localization functions; selected domain examples, not arbitrary Unicode or full Ink frame equivalence"
+  },
+  "actual_pty": {
+    "general_checks": 37,
+    "permission_checks": 20,
+    "reports": [
+      "permission-pty.json",
+      "rust-tui-pty.json"
+    ],
+    "snapshots": [
+      "rust-permission-diff.txt",
+      "rust-permission-dangerous.txt",
+      "rust-permission-short.txt"
+    ],
+    "test_only_removal": "rm -rf review-victim in the temporary isolated workspace; all other user data untouched",
+    "editor": "actual subprocess; failed launch, canonical IO, private cleanup, payload and unchanged pending arguments checked"
+  },
+  "regression_fixed": {
+    "failure": "editor return attempted cursor-position query and exited on timeout",
+    "evidence": "permission-pty-diagnostic.log",
+    "implementation": "fullscreen resize/repaint from actual terminal dimensions, avoiding cursor query",
+    "passing_rerun": "permission-pty-final.log"
+  },
+  "host_checks": {
+    "all_targets_all_features_check": "PASS",
+    "warnings_denied_all_targets_all_features_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS",
+    "default_build": "PASS"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "dependencies_changed": false,
+  "source_sha256": {
+    "crates/coded-cli/src/tui/permission.rs": "ced67585835587519c9bce5ff4551e0d1e91fc68b8ca3ad9ca8f71d7b112e32b",
+    "crates/coded-cli/src/tui/diff.rs": "edbb87719a3cf93ae4fd3b5116154d478b0c39bcace5f6d35d3d6be2783d913d",
+    "crates/coded-cli/src/tui/mod.rs": "6cd39eccf5ff20b245c1e80d08b33aeb40e70d6f1eab95f6ea24af4243928b54",
+    "crates/coded-cli/src/tui/render.rs": "bc7cb3e6c6c9cd595e2c97df796e8180bdebdabba0eff08a8fefe95129fe6f9d",
+    "crates/coded-cli/tests/permission.rs": "030bdff5a01a86e3dcbecec6ec85124808c4adfdb0439475332572c500a4e5bd",
+    "crates/coded-cli/tests/permission-fixtures.json": "663924769c55d017edc1a882c57042fb09c5fe5bdba2c55915e0c5d092e7d6ae",
+    "scripts/original-permission-fixtures.ts": "ca76bf29969f98829efd1cd43d6c70b765d3a3e797b38c541c27824888d9b592",
+    "scripts/verify_permission_pty.py": "8f95410a82151064dac9e1002864f20b990b7cb435c0c8d19ea9534ce25397e8",
+    "scripts/verify_tui_pty.py": "4e17da21268ea6e0837dd9b1ad9d35d5696895d06c3aeda8ff74f288fa4a6ed8",
+    "scripts/pty_screen.py": "34a92c0b9b9ed157121695c290db20941888f2a409768af50ca9a73420d4ce83",
+    "scripts/native_smoke_server.py": "b309b73b87c01eabf193c98cdeb39ac6e6de0b0f72f851a750ccdbb10fdcc652",
+    "Cargo.lock": "15ad5cc1f78a230a0d8d0957f3f4c6c5201d3c724aad90a0ec6a6351c5671c42"
+  },
+  "original_sources_sha256": {
+    "packages/cli/src/tui/PermissionPrompt.tsx": "e7d20ceb2a62a6ca61447cbd92f347cd67767d66e1a110c2910a16422116d526",
+    "packages/cli/src/tui/DiffView.tsx": "81d216061cde483494ce00cce98e5f685e28de10f7c029b0d1ed0f0a623b85d0",
+    "packages/cli/src/tui/format.ts": "59888b2f6cd3321e76c6295d76b63c8145ce03689d8f623562609d4328bb9239"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "4b64fbedb95bda889e35d3595187d4aa8e14529e5de35e0114d53324ae9fb2c9",
+    "target/debug/coded-desktop": "a7f2c2474da4f917932020b901bc27a0b885d996d61dfc6e461c36cc38d651ed"
+  },
+  "log_sha256": {
+    "permission-default-final.log": "cad05cac128f2f8774bb39b75382b8fb3a3c31c6c1c8703f16d84064e1377a4d",
+    "permission-all-feature-tests.log": "a5da3ee6424ecf898f2adc93d5184200e79e1fe2b5b1e02b352efaaa3efe701e",
+    "permission-clippy.log": "43f6942d2cca3a85d08360298e08b26e3377de7353f7b0c6defe30beb92b5aa1",
+    "permission-final-check.log": "9e6ee85e1f9b10c54e6b851bc81b6c7fe8c0f70490ab72e22037b8b656d142c2",
+    "permission-final-build.log": "f192551d382f69ed8edb9e204830d1293132922d1565a8b97f349d45696a36df",
+    "permission-pty-final.log": "f041d785ee66032a5ec4a825f13801ca4bd9165c22b8d54bdb126b0487031c29",
+    "permission-general-pty.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609"
+  },
+  "remaining": [
+    "Full original Ink frame/color and long expanded diff interaction",
+    "Lone UTF-16, arbitrary paste/modifier, malformed huge hunk edge cases",
+    "Windows editor shell/process handling and other OS runtime checks",
+    "Full TUI cards/keyboard/onboarding, syntax language gap and native gate",
+    "Data/security/performance and release/platform/package/license requirements"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "platform": "Darwin arm64",
+  "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+  "checks": {
+    "diff_request_is_pending": "PASS",
+    "diff_arrows_and_page_window": "PASS",
+    "expanded_diff_restarts_at_first_row": "PASS",
+    "failed_editor_returns_to_raw_prompt": "PASS",
+    "VISUAL_editor_receives_actual_diff": "PASS",
+    "editor_runs_in_canonical_terminal": "PASS",
+    "review_temp_private_and_removed": "PASS",
+    "editor_does_not_apply_or_approve_changes": "PASS",
+    "normal_enter_allows_original_action": "PASS",
+    "dangerous_single_y_does_not_allow": "PASS",
+    "dangerous_always_shortcut_does_not_allow": "PASS",
+    "dangerous_ctrl_e_reviews_JSON": "PASS",
+    "dangerous_ctrl_c_denies": "PASS",
+    "new_request_resets_diff_expansion": "PASS",
+    "typed_confirmation_runs_only_isolated_action": "PASS",
+    "session_always_approval": "PASS",
+    "session_approval_reused": "PASS",
+    "short_terminal_keeps_approval_controls": "PASS",
+    "escape_denies_write": "PASS",
+    "terminal_restored": "PASS"
+  },
+  "exit_code": 0,
+  "scope": "real isolated PTY, loopback SSE, core tools and test-only editor; no production user data or user terminal"
+}

@@ -1,0 +1,50 @@
+{
+  "windows_notices": [
+    {
+      "target": "x64",
+      "packages": 324,
+      "artifact": "docs/evidence/prompt-windows-x64-notices.txt.gz",
+      "sha256": "c3bd72b34b7200212a31178b2b0999b2e23b7cc816bebb788b4151152d96843d",
+      "uncompressed_sha256": "9bc537f71711c85a06419c445021bc144d0225dd2d5d0b13a4f3865c322ac041",
+      "bytes": 3219659
+    },
+    {
+      "target": "ia32",
+      "packages": 324,
+      "artifact": "docs/evidence/prompt-windows-ia32-notices.txt.gz",
+      "sha256": "8400344ed7d3faf475353c705388810ad17cd7c1ef8dd039209e58ca210c3e35",
+      "uncompressed_sha256": "10eb2dd367d2716bfd4cca7ebf2607735db6b902760bb0d82f30bb40d3b59208",
+      "bytes": 3219655
+    }
+  ],
+  "added_target_only_packages": [
+    {
+      "name": "windows-version",
+      "version": "0.101.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "rust_version": "1.85",
+      "files": {
+        "license-mit": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+        "license-apache-2.0": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+      }
+    },
+    {
+      "name": "windows-link",
+      "version": "0.101.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "rust_version": "1.85",
+      "files": {
+        "license-mit": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+        "license-apache-2.0": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+      }
+    }
+  ],
+  "source_references": [
+    "https://nodejs.org/api/os.html#osrelease",
+    "https://github.com/libuv/libuv/blob/v1.x/src/win/util.c",
+    "https://github.com/microsoft/windows-rs"
+  ],
+  "verification": "Published package source uses safe OsVersion::current over RtlGetVersion; own unsafe code remains forbidden. Host tests cover formatting only; actual Windows target/runtime remains unverified."
+}

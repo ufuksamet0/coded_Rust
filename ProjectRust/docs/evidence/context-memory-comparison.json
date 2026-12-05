@@ -1,0 +1,15 @@
+{
+  "before": "context-memory-before.json",
+  "after": "context-memory-after.json",
+  "before_agent_sha256": "b26a54a55cb4bdb8e0c36cf69a8cc11731246042bc56da9a94bf10294684c09d",
+  "after_agent_sha256": "66ae65822e8f3aa1f8769dcf5399b548080f9e742836280e2f0c11fd978341ad",
+  "median_rss_raw_before": 101531648,
+  "median_rss_raw_after": 39452672,
+  "reduction_percent": 61.142488300790696,
+  "samples_per_state": 3,
+  "scope": "Same isolated 60x512KiB core workload, same test profile, fresh process per sample; application-level original/Rust and release performance remain NOT_MEASURED.",
+  "source_cases": 200,
+  "retention_cases": 120,
+  "original_zero_count_defects": 18,
+  "original_leading_orphan_defects": 6
+}

@@ -1,0 +1,2587 @@
+{
+  "blocks": [
+    {
+      "input": "",
+      "output": [
+        {
+          "kind": "blank"
+        }
+      ]
+    },
+    {
+      "input": "hello\nworld",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "hello",
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "a\n\nb\n",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "a"
+          ]
+        },
+        {
+          "kind": "blank"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "b"
+          ]
+        },
+        {
+          "kind": "blank"
+        }
+      ]
+    },
+    {
+      "input": "# H1\n## H2\n### H3\n#### H4\n##### H5\n###### H6\n####### plain",
+      "output": [
+        {
+          "kind": "heading",
+          "level": 1,
+          "text": "H1"
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "H2"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "text": "H3"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "text": "H4"
+        },
+        {
+          "kind": "heading",
+          "level": 5,
+          "text": "H5"
+        },
+        {
+          "kind": "heading",
+          "level": 6,
+          "text": "H6"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "####### plain"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "## **literal heading**",
+      "output": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "text": "**literal heading**"
+        }
+      ]
+    },
+    {
+      "input": "heading\r\n\r\ntext\r\n",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "blank"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "text"
+          ]
+        },
+        {
+          "kind": "blank"
+        }
+      ]
+    },
+    {
+      "input": "```rust\nfn main() {}\n```",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "rust",
+          "lines": [
+            "fn main() {}"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  ```ts\nconst x = 1;\n  ```\nnext",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "ts",
+          "lines": [
+            "const x = 1;"
+          ]
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "```\nunterminated\n",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "",
+          "lines": [
+            "unterminated",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "input": "````js\nx\n```",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "`js",
+          "lines": [
+            "x"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "```unknown language\n\n```",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "unknown language",
+          "lines": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "input": "- one\n  + two\n\t* tab\n23. ordered\n4) other",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "one"
+        },
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 1,
+          "text": "two"
+        },
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "tab"
+        },
+        {
+          "kind": "bullet",
+          "marker": "23.",
+          "depth": 0,
+          "text": "ordered"
+        },
+        {
+          "kind": "bullet",
+          "marker": "4)",
+          "depth": 0,
+          "text": "other"
+        }
+      ]
+    },
+    {
+      "input": "- [ ] todo\n- [x] done\n- [X] DONE\n- [x]literal\n- [ ]\n- [x]  spaced",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "todo",
+          "task": "todo"
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "done",
+          "task": "done"
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "DONE",
+          "task": "done"
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "[x]literal"
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "[ ]"
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "spaced",
+          "task": "done"
+        }
+      ]
+    },
+    {
+      "input": "> quoted\n> **bold**\n>\n> tail\nplain",
+      "output": [
+        {
+          "kind": "quote",
+          "text": "quoted\n**bold**\n\ntail"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "plain"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "---\n***\n___\n--\n* * *",
+      "output": [
+        {
+          "kind": "rule"
+        },
+        {
+          "kind": "rule"
+        },
+        {
+          "kind": "rule"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "--"
+          ]
+        },
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "* *"
+        }
+      ]
+    },
+    {
+      "input": "| a | b |\n| :-- | --: |\n| one | two |\n| short |\n| extra | cells | ignored |",
+      "output": [
+        {
+          "kind": "table",
+          "headers": [
+            "a",
+            "b"
+          ],
+          "rows": [
+            [
+              "one",
+              "two"
+            ],
+            [
+              "short"
+            ],
+            [
+              "extra",
+              "cells",
+              "ignored"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "input": "| not | a table |\n| missing delimiter |\nparagraph",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "| not | a table |"
+          ]
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "| missing delimiter |",
+            "paragraph"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "| |\n|-|\n||",
+      "output": [
+        {
+          "kind": "table",
+          "headers": [
+            ""
+          ],
+          "rows": [
+            [
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "input": "paragraph\n- x\nnext\n# heading",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "paragraph"
+          ]
+        },
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "x"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        },
+        {
+          "kind": "heading",
+          "level": 1,
+          "text": "heading"
+        }
+      ]
+    },
+    {
+      "input": "a\n- x y\nz",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "a"
+          ]
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "- x y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "> a\n> x y\n> z",
+      "output": [
+        {
+          "kind": "quote",
+          "text": "a\nx y\nz"
+        }
+      ]
+    },
+    {
+      "input": "﻿```text\nx\n```",
+      "output": [
+        {
+          "kind": "code",
+          "lang": "text",
+          "lines": [
+            "x"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "```not a fence",
+      "output": [
+        {
+          "kind": "para",
+          "lines": [
+            "```not a fence"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " \n",
+      "output": [
+        {
+          "kind": "blank"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "input": "| escaped\\|pipe | b |\n|--|--|\n| x | y |",
+      "output": [
+        {
+          "kind": "table",
+          "headers": [
+            "escaped\\",
+            "pipe",
+            "b"
+          ],
+          "rows": [
+            [
+              "x",
+              "y"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "input": "| Column | Value |\n|--|--|\n| 0 | value |\n| 1 | value |\n| 2 | value |\n| 3 | value |\n| 4 | value |\n| 5 | value |\n| 6 | value |\n| 7 | value |\n| 8 | value |\n| 9 | value |\n| 10 | value |\n| 11 | value |\n| 12 | value |\n| 13 | value |\n| 14 | value |\n| 15 | value |\n| 16 | value |\n| 17 | value |\n| 18 | value |\n| 19 | value |\n| 20 | value |\n| 21 | value |\n| 22 | value |",
+      "output": [
+        {
+          "kind": "table",
+          "headers": [
+            "Column",
+            "Value"
+          ],
+          "rows": [
+            [
+              "0",
+              "value"
+            ],
+            [
+              "1",
+              "value"
+            ],
+            [
+              "2",
+              "value"
+            ],
+            [
+              "3",
+              "value"
+            ],
+            [
+              "4",
+              "value"
+            ],
+            [
+              "5",
+              "value"
+            ],
+            [
+              "6",
+              "value"
+            ],
+            [
+              "7",
+              "value"
+            ],
+            [
+              "8",
+              "value"
+            ],
+            [
+              "9",
+              "value"
+            ],
+            [
+              "10",
+              "value"
+            ],
+            [
+              "11",
+              "value"
+            ],
+            [
+              "12",
+              "value"
+            ],
+            [
+              "13",
+              "value"
+            ],
+            [
+              "14",
+              "value"
+            ],
+            [
+              "15",
+              "value"
+            ],
+            [
+              "16",
+              "value"
+            ],
+            [
+              "17",
+              "value"
+            ],
+            [
+              "18",
+              "value"
+            ],
+            [
+              "19",
+              "value"
+            ],
+            [
+              "20",
+              "value"
+            ],
+            [
+              "21",
+              "value"
+            ],
+            [
+              "22",
+              "value"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "input": "- item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "+ item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "* item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "12. item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12.",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "12) item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12)",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " - item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " + item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " * item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " 12. item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12.",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " 12) item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12)",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  - item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 1,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  + item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 1,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  * item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 1,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  12. item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12.",
+          "depth": 1,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "  12) item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12)",
+          "depth": 1,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "\t- item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "\t+ item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "\t* item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "\t12. item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12.",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "\t12) item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12)",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " - item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "-",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " + item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "+",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " * item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "*",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " 12. item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12.",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "input": " 12) item\nnext",
+      "output": [
+        {
+          "kind": "bullet",
+          "marker": "12)",
+          "depth": 0,
+          "text": "item"
+        },
+        {
+          "kind": "para",
+          "lines": [
+            "next"
+          ]
+        }
+      ]
+    }
+  ],
+  "inlines": [
+    {
+      "theme": "dark",
+      "input": "plain",
+      "output": [
+        {
+          "text": "plain",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "a `code` **bold** __strong__ *italic* _other_",
+      "output": [
+        {
+          "text": "a ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "code",
+          "color": "#67e8f9",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "bold",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "strong",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "italic",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "other",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "[label](https://example.test/a)",
+      "output": [
+        {
+          "text": "label",
+          "color": "#8ab4ff",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (https://example.test/a)",
+          "color": "#6f6788",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "**a_b** and _b*c_",
+      "output": [
+        {
+          "text": "a_b",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " and ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "b*c",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "***nested***",
+      "output": [
+        {
+          "text": "*",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "nested",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "*",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "malformed ` **x * _a",
+      "output": [
+        {
+          "text": "malformed ` *",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "x ",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        },
+        {
+          "text": " _a",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "code `**raw**` after",
+      "output": [
+        {
+          "text": "code ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "**raw**",
+          "color": "#67e8f9",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " after",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "[İstanbul 😀](path/to/file)",
+      "output": [
+        {
+          "text": "İstanbul 😀",
+          "color": "#8ab4ff",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (path/to/file)",
+          "color": "#6f6788",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "line\n**next**",
+      "output": [
+        {
+          "text": "line\n",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "next",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "**bad\nline**",
+      "output": [
+        {
+          "text": "**bad\nline**",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "__a__**b**_c_*d*",
+      "output": [
+        {
+          "text": "ab",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "cd",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "input": "[label](url(with-parenthesis))",
+      "output": [
+        {
+          "text": "label",
+          "color": "#8ab4ff",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (url(with-parenthesis)",
+          "color": "#6f6788",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": ")",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "plain",
+      "output": [
+        {
+          "text": "plain",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "a `code` **bold** __strong__ *italic* _other_",
+      "output": [
+        {
+          "text": "a ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "code",
+          "color": "#0e7490",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "bold",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "strong",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "italic",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        },
+        {
+          "text": " ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "other",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "[label](https://example.test/a)",
+      "output": [
+        {
+          "text": "label",
+          "color": "#1d4ed8",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (https://example.test/a)",
+          "color": "#8b849e",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "**a_b** and _b*c_",
+      "output": [
+        {
+          "text": "a_b",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " and ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "b*c",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "***nested***",
+      "output": [
+        {
+          "text": "*",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "nested",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "*",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "malformed ` **x * _a",
+      "output": [
+        {
+          "text": "malformed ` *",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "x ",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        },
+        {
+          "text": " _a",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "code `**raw**` after",
+      "output": [
+        {
+          "text": "code ",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "**raw**",
+          "color": "#0e7490",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": " after",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "[İstanbul 😀](path/to/file)",
+      "output": [
+        {
+          "text": "İstanbul 😀",
+          "color": "#1d4ed8",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (path/to/file)",
+          "color": "#8b849e",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "line\n**next**",
+      "output": [
+        {
+          "text": "line\n",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "next",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "**bad\nline**",
+      "output": [
+        {
+          "text": "**bad\nline**",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "__a__**b**_c_*d*",
+      "output": [
+        {
+          "text": "ab",
+          "color": null,
+          "bold": true,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": "cd",
+          "color": null,
+          "bold": false,
+          "italic": true,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "input": "[label](url(with-parenthesis))",
+      "output": [
+        {
+          "text": "label",
+          "color": "#1d4ed8",
+          "bold": false,
+          "italic": false,
+          "underline": true
+        },
+        {
+          "text": " (url(with-parenthesis)",
+          "color": "#8b849e",
+          "bold": false,
+          "italic": false,
+          "underline": false
+        },
+        {
+          "text": ")",
+          "color": null,
+          "bold": false,
+          "italic": false,
+          "underline": false
+        }
+      ]
+    }
+  ],
+  "wrapping": [
+    {
+      "input": "hello world",
+      "width": 1,
+      "output": [
+        "h",
+        "e",
+        "l",
+        "l",
+        "o",
+        " ",
+        "w",
+        "o",
+        "r",
+        "l",
+        "d"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 2,
+      "output": [
+        "he",
+        "ll",
+        "o ",
+        "wo",
+        "rl",
+        "d"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 5,
+      "output": [
+        "hello",
+        " ",
+        "world"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 8,
+      "output": [
+        "hello ",
+        "world"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 12,
+      "output": [
+        "hello world"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 20,
+      "output": [
+        "hello world"
+      ]
+    },
+    {
+      "input": "hello world",
+      "width": 40,
+      "output": [
+        "hello world"
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 1,
+      "output": [
+        " ",
+        "a",
+        " ",
+        " ",
+        " ",
+        "b",
+        " "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 2,
+      "output": [
+        " a",
+        "  ",
+        " b",
+        " "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 5,
+      "output": [
+        " a   ",
+        "b "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 8,
+      "output": [
+        " a   b "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 12,
+      "output": [
+        " a   b "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 20,
+      "output": [
+        " a   b "
+      ]
+    },
+    {
+      "input": " a   b ",
+      "width": 40,
+      "output": [
+        " a   b "
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 1,
+      "output": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        " ",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 2,
+      "output": [
+        "ab",
+        "cd",
+        "ef",
+        "gh",
+        "i ",
+        "xy"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 5,
+      "output": [
+        "abcde",
+        "fghi ",
+        "xy"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 8,
+      "output": [
+        "abcdefgh",
+        "i xy"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 12,
+      "output": [
+        "abcdefghi xy"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 20,
+      "output": [
+        "abcdefghi xy"
+      ]
+    },
+    {
+      "input": "abcdefghi xy",
+      "width": 40,
+      "output": [
+        "abcdefghi xy"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 1,
+      "output": [
+        "a",
+        "b",
+        " ",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 2,
+      "output": [
+        "ab",
+        " a",
+        "bc",
+        "de",
+        "fg",
+        "hi",
+        "jk"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 5,
+      "output": [
+        "ab ab",
+        "cdefg",
+        "hijk"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 8,
+      "output": [
+        "ab abcde",
+        "fghijk"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 12,
+      "output": [
+        "ab ",
+        "abcdefghijk"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 20,
+      "output": [
+        "ab abcdefghijk"
+      ]
+    },
+    {
+      "input": "ab abcdefghijk",
+      "width": 40,
+      "output": [
+        "ab abcdefghijk"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 1,
+      "output": [
+        "İ",
+        "s",
+        "t",
+        "a",
+        "n",
+        "b",
+        "u",
+        "l",
+        " ",
+        "😀",
+        " ",
+        "中",
+        "文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 2,
+      "output": [
+        "İs",
+        "ta",
+        "nb",
+        "ul",
+        " ",
+        "😀",
+        " ",
+        "中",
+        "文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 5,
+      "output": [
+        "İstan",
+        "bul ",
+        "😀 ",
+        "中文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 8,
+      "output": [
+        "İstanbul",
+        " 😀 中文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 12,
+      "output": [
+        "İstanbul 😀 ",
+        "中文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 20,
+      "output": [
+        "İstanbul 😀 中文"
+      ]
+    },
+    {
+      "input": "İstanbul 😀 中文",
+      "width": 40,
+      "output": [
+        "İstanbul 😀 中文"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 1,
+      "output": [
+        "c",
+        "a",
+        "f",
+        "é",
+        " ",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 2,
+      "output": [
+        "ca",
+        "fé",
+        " x",
+        "yz"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 5,
+      "output": [
+        "café ",
+        "xyz"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 8,
+      "output": [
+        "café xyz"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 12,
+      "output": [
+        "café xyz"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 20,
+      "output": [
+        "café xyz"
+      ]
+    },
+    {
+      "input": "café xyz",
+      "width": 40,
+      "output": [
+        "café xyz"
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 1,
+      "output": [
+        "o",
+        "n",
+        "e",
+        "t",
+        "w",
+        "o",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 2,
+      "output": [
+        "on",
+        "e",
+        "tw",
+        "o",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 5,
+      "output": [
+        "one",
+        "two",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 8,
+      "output": [
+        "one",
+        "two",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 12,
+      "output": [
+        "one",
+        "two",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 20,
+      "output": [
+        "one",
+        "two",
+        ""
+      ]
+    },
+    {
+      "input": "one\ntwo\n",
+      "width": 40,
+      "output": [
+        "one",
+        "two",
+        ""
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 1,
+      "output": [
+        "a",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        "b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 2,
+      "output": [
+        "a ",
+        "  ",
+        "  ",
+        "  ",
+        "b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 5,
+      "output": [
+        "a    ",
+        "   b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 8,
+      "output": [
+        "a       ",
+        "b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 12,
+      "output": [
+        "a       b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 20,
+      "output": [
+        "a       b"
+      ]
+    },
+    {
+      "input": "a\tb",
+      "width": 40,
+      "output": [
+        "a       b"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 1,
+      "output": [
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        " ",
+        "l",
+        "e",
+        "t",
+        " ",
+        "x",
+        " ",
+        "=",
+        " ",
+        "1",
+        ";"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 2,
+      "output": [
+        "  ",
+        "  ",
+        "  ",
+        "  ",
+        "le",
+        "t ",
+        "x ",
+        "= ",
+        "1;"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 5,
+      "output": [
+        "     ",
+        "   ",
+        "let x",
+        " = 1;"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 8,
+      "output": [
+        "        ",
+        "let x = ",
+        "1;"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 12,
+      "output": [
+        "        let ",
+        "x = 1;"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 20,
+      "output": [
+        "        let x = 1;"
+      ]
+    },
+    {
+      "input": "\tlet x = 1;",
+      "width": 40,
+      "output": [
+        "        let x = 1;"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 1,
+      "output": [
+        "👨‍👩‍👧‍👦",
+        " ",
+        "🇹🇷",
+        " ",
+        "z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 2,
+      "output": [
+        "👨‍👩‍👧‍👦",
+        " ",
+        "🇹🇷",
+        " z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 5,
+      "output": [
+        "👨‍👩‍👧‍👦 🇹🇷",
+        " z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 8,
+      "output": [
+        "👨‍👩‍👧‍👦 🇹🇷 z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 12,
+      "output": [
+        "👨‍👩‍👧‍👦 🇹🇷 z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 20,
+      "output": [
+        "👨‍👩‍👧‍👦 🇹🇷 z"
+      ]
+    },
+    {
+      "input": "👨‍👩‍👧‍👦 🇹🇷 z",
+      "width": 40,
+      "output": [
+        "👨‍👩‍👧‍👦 🇹🇷 z"
+      ]
+    },
+    {
+      "input": "",
+      "width": 1,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 2,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 5,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 8,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 12,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 20,
+      "output": [
+        ""
+      ]
+    },
+    {
+      "input": "",
+      "width": 40,
+      "output": [
+        ""
+      ]
+    }
+  ],
+  "languages": [
+    "1c",
+    "abnf",
+    "accesslog",
+    "actionscript",
+    "ada",
+    "angelscript",
+    "apache",
+    "applescript",
+    "arcade",
+    "arduino",
+    "armasm",
+    "xml",
+    "asciidoc",
+    "aspectj",
+    "autohotkey",
+    "autoit",
+    "avrasm",
+    "awk",
+    "axapta",
+    "bash",
+    "basic",
+    "bnf",
+    "brainfuck",
+    "c-like",
+    "c",
+    "cal",
+    "capnproto",
+    "ceylon",
+    "clean",
+    "clojure",
+    "clojure-repl",
+    "cmake",
+    "coffeescript",
+    "coq",
+    "cos",
+    "cpp",
+    "crmsh",
+    "crystal",
+    "csharp",
+    "csp",
+    "css",
+    "d",
+    "markdown",
+    "dart",
+    "delphi",
+    "diff",
+    "django",
+    "dns",
+    "dockerfile",
+    "dos",
+    "dsconfig",
+    "dts",
+    "dust",
+    "ebnf",
+    "elixir",
+    "elm",
+    "ruby",
+    "erb",
+    "erlang-repl",
+    "erlang",
+    "excel",
+    "fix",
+    "flix",
+    "fortran",
+    "fsharp",
+    "gams",
+    "gauss",
+    "gcode",
+    "gherkin",
+    "glsl",
+    "gml",
+    "go",
+    "golo",
+    "gradle",
+    "groovy",
+    "haml",
+    "handlebars",
+    "haskell",
+    "haxe",
+    "hsp",
+    "htmlbars",
+    "http",
+    "hy",
+    "inform7",
+    "ini",
+    "irpf90",
+    "isbl",
+    "java",
+    "javascript",
+    "jboss-cli",
+    "json",
+    "julia",
+    "julia-repl",
+    "kotlin",
+    "lasso",
+    "latex",
+    "ldif",
+    "leaf",
+    "less",
+    "lisp",
+    "livecodeserver",
+    "livescript",
+    "llvm",
+    "lsl",
+    "lua",
+    "makefile",
+    "mathematica",
+    "matlab",
+    "maxima",
+    "mel",
+    "mercury",
+    "mipsasm",
+    "mizar",
+    "perl",
+    "mojolicious",
+    "monkey",
+    "moonscript",
+    "n1ql",
+    "nginx",
+    "nim",
+    "nix",
+    "node-repl",
+    "nsis",
+    "objectivec",
+    "ocaml",
+    "openscad",
+    "oxygene",
+    "parser3",
+    "pf",
+    "pgsql",
+    "php",
+    "php-template",
+    "plaintext",
+    "pony",
+    "powershell",
+    "processing",
+    "profile",
+    "prolog",
+    "properties",
+    "protobuf",
+    "puppet",
+    "purebasic",
+    "python",
+    "python-repl",
+    "q",
+    "qml",
+    "r",
+    "reasonml",
+    "rib",
+    "roboconf",
+    "routeros",
+    "rsl",
+    "ruleslanguage",
+    "rust",
+    "sas",
+    "scala",
+    "scheme",
+    "scilab",
+    "scss",
+    "shell",
+    "smali",
+    "smalltalk",
+    "sml",
+    "sqf",
+    "sql_more",
+    "sql",
+    "stan",
+    "stata",
+    "step21",
+    "stylus",
+    "subunit",
+    "swift",
+    "taggerscript",
+    "yaml",
+    "tap",
+    "tcl",
+    "thrift",
+    "tp",
+    "twig",
+    "typescript",
+    "vala",
+    "vbnet",
+    "vbscript",
+    "vbscript-html",
+    "verilog",
+    "vhdl",
+    "vim",
+    "x86asm",
+    "xl",
+    "xquery",
+    "zephir"
+  ],
+  "highlighting": [
+    {
+      "lang": "rust",
+      "source": "fn main() { let n = 42; println!(\"hello\"); } // comment",
+      "ansi": "\u001b[33m\u001b[34mfn\u001b[39m\u001b[33m main\u001b[39m() { \u001b[34mlet\u001b[39m n = \u001b[32m42\u001b[39m; \u001b[36mprintln!\u001b[39m(\u001b[31m\"hello\"\u001b[39m); } \u001b[32m// comment\u001b[39m"
+    },
+    {
+      "lang": "typescript",
+      "source": "const answer: number = 42; // comment",
+      "ansi": "\u001b[34mconst\u001b[39m answer: \u001b[36mnumber\u001b[39m = \u001b[32m42\u001b[39m; \u001b[32m// comment\u001b[39m"
+    },
+    {
+      "lang": "json",
+      "source": "{\"key\": true, \"n\": 42}",
+      "ansi": "{\u001b[36m\"key\"\u001b[39m: \u001b[34mtrue\u001b[39m, \u001b[36m\"n\"\u001b[39m: \u001b[32m42\u001b[39m}"
+    },
+    {
+      "lang": "python",
+      "source": "def hello():\n    return \"world\"",
+      "ansi": "\u001b[33m\u001b[34mdef\u001b[39m\u001b[33m hello():\u001b[39m\n    \u001b[34mreturn\u001b[39m \u001b[31m\"world\"\u001b[39m"
+    },
+    {
+      "lang": "unknown-lang",
+      "source": "plain <text> stays",
+      "ansi": "plain <text> stays"
+    }
+  ]
+}

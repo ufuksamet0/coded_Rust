@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
 import { CodedError } from './errors.js';
+import { PROVIDER_PRESETS, connectedProviderIds, providerDefaultConfig } from './providers/presets.js';
 import { configDir, expandHome, normalizeWorkspace } from './utils/paths.js';
 
 export const DEFAULT_MODEL = 'anthropic/claude-sonnet-4-5';
@@ -31,6 +32,17 @@ const OPENAI_COMPATIBLE_TYPES = new Set([
   'perplexity',
   'fireworks',
   'cerebras',
+  'cohere',
+  'ai21',
+  'sambanova',
+  'nebius',
+  'novita',
+  'hyperbolic',
+  'nvidia',
+  'github',
+  'moonshot',
+  'zai',
+  'dashscope',
 ]);
 
 export const providerConfigSchema = z.object({
@@ -47,6 +59,11 @@ export const providerConfigSchema = z.object({
   contextWindow: z.number().int().positive().optional(),
   /** Disable native tool calling for servers that do not implement it. */
   tools: z.boolean().optional(),
+  /**
+   * Explicit opt-in/out. Needed for local servers (no key) and to disconnect a
+   * provider whose key comes from the environment.
+   */
+  enabled: z.boolean().optional(),
 });
 
 export type ProviderConfig = z.infer<typeof providerConfigSchema>;
@@ -115,38 +132,14 @@ export interface CodedConfig {
   sources: string[];
 }
 
-export const DEFAULT_PROVIDERS: Record<string, ProviderConfig> = {
-  openai: {
-    type: 'openai',
-    apiKey: 'env:OPENAI_API_KEY',
-    baseURL: 'env:OPENAI_BASE_URL',
-  },
-  anthropic: {
-    type: 'anthropic',
-    apiKey: 'env:ANTHROPIC_API_KEY',
-    baseURL: 'env:ANTHROPIC_BASE_URL',
-  },
-  google: {
-    type: 'google',
-    apiKey: 'env:GEMINI_API_KEY',
-    baseURL: 'env:GOOGLE_GENERATIVE_AI_BASE_URL',
-  },
-  meta: {
-    type: 'openai',
-    apiKey: 'env:META_API_KEY',
-    baseURL: 'https://api.meta.ai/v1',
-  },
-  openrouter: {
-    type: 'openai',
-    apiKey: 'env:OPENROUTER_API_KEY',
-    baseURL: 'https://openrouter.ai/api/v1',
-  },
-  local: {
-    type: 'openai',
-    apiKey: 'local',
-    baseURL: 'env:OLLAMA_HOST',
-  },
-};
+/**
+ * Every catalog provider is registered up front, but only the ones with a
+ * usable key (or an explicitly enabled local endpoint) are considered
+ * connected. See `isProviderConnected` in providers/presets.ts.
+ */
+export const DEFAULT_PROVIDERS: Record<string, ProviderConfig> = Object.fromEntries(
+  PROVIDER_PRESETS.map((preset) => [preset.id, providerDefaultConfig(preset)]),
+);
 
 const DEFAULT_LIMITS = {
   maxSteps: 40,
@@ -330,15 +323,13 @@ function defaultBaseUrl(type: string | undefined): string | undefined {
   }
 }
 
-/** Providers that have a usable key (or are local). */
+/** Providers that have a usable key (or are explicitly enabled local servers). */
 export function configuredProviders(config: CodedConfig): string[] {
-  return Object.entries(config.providers)
-    .filter(([id, p]) => Boolean(p.apiKey) || id === 'local')
-    .map(([id]) => id);
+  return connectedProviderIds(config.providers);
 }
 
 export function hasAnyProvider(config: CodedConfig): boolean {
-  return configuredProviders(config).some((id) => id !== 'local') || Boolean(config.providers.local?.baseURL);
+  return configuredProviders(config).length > 0;
 }
 
 /** Where keys are stored by the desktop app (encrypted with safeStorage). */

@@ -1,0 +1,400 @@
+{
+  "result": "PASS",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "passed": 132,
+  "checks": [
+    "original/explicit: successful fallback or resume",
+    "original/explicit: NDJSON final done and streamed answer",
+    "original/explicit: selected model and mode tool set",
+    "original/explicit: observed source defect discards headless history",
+    "original/explicit: usage contract",
+    "original/explicit: diagnostics stay on stderr",
+    "rust/explicit: successful fallback or resume",
+    "rust/explicit: NDJSON final done and streamed answer",
+    "rust/explicit: selected model and mode tool set",
+    "rust/explicit: stored history plus new prompt reaches provider",
+    "rust/explicit: prior Unicode user/assistant content retained",
+    "rust/explicit: historical tool call and result retained",
+    "rust/explicit: usage contract",
+    "rust/explicit: diagnostics stay on stderr",
+    "original/latest: successful fallback or resume",
+    "original/latest: NDJSON final done and streamed answer",
+    "original/latest: selected model and mode tool set",
+    "original/latest: observed source defect discards headless history",
+    "original/latest: usage contract",
+    "original/latest: diagnostics stay on stderr",
+    "rust/latest: successful fallback or resume",
+    "rust/latest: NDJSON final done and streamed answer",
+    "rust/latest: selected model and mode tool set",
+    "rust/latest: stored history plus new prompt reaches provider",
+    "rust/latest: prior Unicode user/assistant content retained",
+    "rust/latest: usage contract",
+    "rust/latest: diagnostics stay on stderr",
+    "original/continue: successful fallback or resume",
+    "original/continue: NDJSON final done and streamed answer",
+    "original/continue: selected model and mode tool set",
+    "original/continue: observed source defect discards headless history",
+    "original/continue: usage contract",
+    "original/continue: diagnostics stay on stderr",
+    "rust/continue: successful fallback or resume",
+    "rust/continue: NDJSON final done and streamed answer",
+    "rust/continue: selected model and mode tool set",
+    "rust/continue: stored history plus new prompt reaches provider",
+    "rust/continue: prior Unicode user/assistant content retained",
+    "rust/continue: usage contract",
+    "rust/continue: diagnostics stay on stderr",
+    "original/empty-id: successful fallback or resume",
+    "original/empty-id: NDJSON final done and streamed answer",
+    "original/empty-id: selected model and mode tool set",
+    "original/empty-id: observed source defect discards headless history",
+    "original/empty-id: usage contract",
+    "original/empty-id: diagnostics stay on stderr",
+    "rust/empty-id: successful fallback or resume",
+    "rust/empty-id: NDJSON final done and streamed answer",
+    "rust/empty-id: selected model and mode tool set",
+    "rust/empty-id: stored history plus new prompt reaches provider",
+    "rust/empty-id: prior Unicode user/assistant content retained",
+    "rust/empty-id: usage contract",
+    "rust/empty-id: diagnostics stay on stderr",
+    "original/explicit-wins: successful fallback or resume",
+    "original/explicit-wins: NDJSON final done and streamed answer",
+    "original/explicit-wins: selected model and mode tool set",
+    "original/explicit-wins: observed source defect discards headless history",
+    "original/explicit-wins: usage contract",
+    "original/explicit-wins: diagnostics stay on stderr",
+    "rust/explicit-wins: successful fallback or resume",
+    "rust/explicit-wins: NDJSON final done and streamed answer",
+    "rust/explicit-wins: selected model and mode tool set",
+    "rust/explicit-wins: stored history plus new prompt reaches provider",
+    "rust/explicit-wins: prior Unicode user/assistant content retained",
+    "rust/explicit-wins: historical tool call and result retained",
+    "rust/explicit-wins: usage contract",
+    "rust/explicit-wins: diagnostics stay on stderr",
+    "original/override: successful fallback or resume",
+    "original/override: NDJSON final done and streamed answer",
+    "original/override: selected model and mode tool set",
+    "original/override: observed source defect discards headless history",
+    "original/override: usage contract",
+    "original/override: diagnostics stay on stderr",
+    "rust/override: successful fallback or resume",
+    "rust/override: NDJSON final done and streamed answer",
+    "rust/override: selected model and mode tool set",
+    "rust/override: stored history plus new prompt reaches provider",
+    "rust/override: prior Unicode user/assistant content retained",
+    "rust/override: historical tool call and result retained",
+    "rust/override: usage contract",
+    "rust/override: diagnostics stay on stderr",
+    "original/missing: successful fallback or resume",
+    "original/missing: NDJSON final done and streamed answer",
+    "original/missing: selected model and mode tool set",
+    "original/missing: observed source defect discards headless history",
+    "original/missing: usage contract",
+    "original/missing: diagnostics stay on stderr",
+    "rust/missing: successful fallback or resume",
+    "rust/missing: NDJSON final done and streamed answer",
+    "rust/missing: selected model and mode tool set",
+    "rust/missing: stored history plus new prompt reaches provider",
+    "rust/missing: usage contract",
+    "rust/missing: diagnostics stay on stderr",
+    "original/corrupt: successful fallback or resume",
+    "original/corrupt: NDJSON final done and streamed answer",
+    "original/corrupt: selected model and mode tool set",
+    "original/corrupt: observed source defect discards headless history",
+    "original/corrupt: usage contract",
+    "original/corrupt: diagnostics stay on stderr",
+    "rust/corrupt: successful fallback or resume",
+    "rust/corrupt: NDJSON final done and streamed answer",
+    "rust/corrupt: selected model and mode tool set",
+    "rust/corrupt: stored history plus new prompt reaches provider",
+    "rust/corrupt: usage contract",
+    "rust/corrupt: diagnostics stay on stderr",
+    "original/invalid-id: successful fallback or resume",
+    "original/invalid-id: NDJSON final done and streamed answer",
+    "original/invalid-id: selected model and mode tool set",
+    "original/invalid-id: observed source defect discards headless history",
+    "original/invalid-id: usage contract",
+    "original/invalid-id: diagnostics stay on stderr",
+    "rust/invalid-id: successful fallback or resume",
+    "rust/invalid-id: NDJSON final done and streamed answer",
+    "rust/invalid-id: selected model and mode tool set",
+    "rust/invalid-id: stored history plus new prompt reaches provider",
+    "rust/invalid-id: usage contract",
+    "rust/invalid-id: diagnostics stay on stderr",
+    "original/empty-project: successful fallback or resume",
+    "original/empty-project: NDJSON final done and streamed answer",
+    "original/empty-project: selected model and mode tool set",
+    "original/empty-project: observed source defect discards headless history",
+    "original/empty-project: usage contract",
+    "original/empty-project: diagnostics stay on stderr",
+    "rust/empty-project: successful fallback or resume",
+    "rust/empty-project: NDJSON final done and streamed answer",
+    "rust/empty-project: selected model and mode tool set",
+    "rust/empty-project: stored history plus new prompt reaches provider",
+    "rust/empty-project: usage contract",
+    "rust/empty-project: diagnostics stay on stderr",
+    "Headless runs preserve saved files exactly",
+    "Exactly one provider request per successful CLI run",
+    "Loopback fixture stopped"
+  ],
+  "scope": "actual original TypeScript CLI source and Rust CLI subprocesses; original-written isolated sessions; loopback SSE",
+  "observations": [
+    {
+      "implementation": "original",
+      "case": "explicit",
+      "model": "saved",
+      "mode": "plan",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "explicit",
+      "model": "saved",
+      "mode": "plan",
+      "prior_messages_sent": 4,
+      "usage": {
+        "inputTokens": 16,
+        "outputTokens": 10
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "latest",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "latest",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 2,
+      "usage": {
+        "inputTokens": 7,
+        "outputTokens": 4
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "continue",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "continue",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 2,
+      "usage": {
+        "inputTokens": 7,
+        "outputTokens": 4
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "empty-id",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "empty-id",
+      "model": "latest",
+      "mode": "build",
+      "prior_messages_sent": 2,
+      "usage": {
+        "inputTokens": 7,
+        "outputTokens": 4
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "explicit-wins",
+      "model": "saved",
+      "mode": "plan",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "explicit-wins",
+      "model": "saved",
+      "mode": "plan",
+      "prior_messages_sent": 4,
+      "usage": {
+        "inputTokens": 16,
+        "outputTokens": 10
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "override",
+      "model": "override",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": false
+    },
+    {
+      "implementation": "rust",
+      "case": "override",
+      "model": "override",
+      "mode": "build",
+      "prior_messages_sent": 4,
+      "usage": {
+        "inputTokens": 16,
+        "outputTokens": 10
+      },
+      "warning": false
+    },
+    {
+      "implementation": "original",
+      "case": "missing",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "rust",
+      "case": "missing",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "original",
+      "case": "corrupt",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "rust",
+      "case": "corrupt",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "original",
+      "case": "invalid-id",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "rust",
+      "case": "invalid-id",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "original",
+      "case": "empty-project",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    },
+    {
+      "implementation": "rust",
+      "case": "empty-project",
+      "model": "default",
+      "mode": "build",
+      "prior_messages_sent": 0,
+      "usage": {
+        "inputTokens": 5,
+        "outputTokens": 3
+      },
+      "warning": true
+    }
+  ],
+  "binary": "target/debug/coded",
+  "binary_sha256": "d01db5cfb2a96952387824395d3656322e3406a7b606efe7be14f3dd5e8ef982",
+  "original_sources_sha256": {
+    "packages/cli/src/index.ts": "e69007c943bea6271b4d57d736f5bc654398fb5403471600720fa40ff97ffa36",
+    "packages/cli/src/headless.ts": "4e38de4ff3ecfe716e715375aa041756459336aec7449f64f3b14d40462b2960",
+    "packages/core/src/agent/session.ts": "c20145a88631ea5b803dc62edb00b238df92fd43de2d469132343640985c466b"
+  },
+  "rust_sources_sha256": {
+    "crates/coded-cli/src/main.rs": "23509b18448194a61c3b6c3a367a07a41332af829ae044fb3007f70be616f79e",
+    "crates/coded-cli/src/headless.rs": "ddc01c7f550aba22810509a63be85fc2c14134de5764f689fa7ef1038d3a39be"
+  },
+  "intentional_fix": "Original headless routing selects session model/mode but discards messages/usage; Rust retains both.",
+  "not_covered": [
+    "interactive TUI startup/resume UI",
+    "native desktop",
+    "cross-platform process/filesystem behavior",
+    "authenticated remote provider behavior"
+  ]
+}

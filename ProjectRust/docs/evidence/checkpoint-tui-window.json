@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 88,
+    "log": "window-default-tests.log"
+  },
+  "all_features_tests": {
+    "passed": 89,
+    "log": "window-all-feature-tests.log"
+  },
+  "source_oracles": {
+    "height_estimates": 80,
+    "window_ranges": 1008,
+    "tail_estimates": 168,
+    "source": "unchanged original layout.ts",
+    "scope": "UTF-16/ANSI/source-estimate selection, not complete original Ink frames"
+  },
+  "structural_bound": {
+    "synthetic_history_items": 1000000,
+    "estimated_items_visited": 5,
+    "application_speed_claim": false
+  },
+  "runtime": {
+    "general_checks": 37,
+    "permission_editor_checks": 20,
+    "transcript_window_checks": 25,
+    "reports": [
+      "rust-tui-pty.json",
+      "permission-pty.json",
+      "transcript-pty.json"
+    ],
+    "report_sha256": {
+      "rust-tui-pty.json": "8844655a00f84788b6bdcfa02a4633517041345e4f847693d5614f57fd1aa26b",
+      "permission-pty.json": "47973e3f11c5be1e5ae8a47708105c72c806788e3a4873bbc41a455a3284ca63",
+      "transcript-pty.json": "e14ab6e55bca11b0ae67d2298c1150b255db892cd7daaceb37c705011442370c"
+    },
+    "binary_sha256": "c76d1523fe0c2659d65834579ac17f20f6ded2ac6d387e29dc502e9727ba1bb4",
+    "new_scenarios": [
+      "latest pair",
+      "PageUp skips three items",
+      "Ctrl-up/down",
+      "banner and empty overscroll",
+      "resize reset",
+      "slash notice retention",
+      "new prompt reset"
+    ],
+    "snapshot": "rust-transcript-history.txt",
+    "artifact_scope": "Cargo tests replaced the first build binary; all three runtime suites rerun against final exact hash"
+  },
+  "host_checks": {
+    "build": "PASS",
+    "all_targets_all_features_check": "PASS",
+    "warnings_denied_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "source_sha256": {
+    "crates/coded-cli/src/tui/window.rs": "bb464c2521b8310a2721be0f3e4f924fd3f4c71e319d17730e85d3453534bf36",
+    "crates/coded-cli/src/tui/mod.rs": "7185038eba04bb6a6e7849ed78cacd213a47bfcbca56b45b6ff4d544f76daf83",
+    "crates/coded-cli/src/tui/render.rs": "ca69420291e0c765fb555fa1f18b93c2d330ffb657e5a21d87715b01596aae4a",
+    "crates/coded-cli/tests/window.rs": "a2686150b96902caaaf004425f0bc1616859a6342e23e7c8c786474103c323da",
+    "crates/coded-cli/tests/window-fixtures.json": "e222166c127bf2e431f2a35e86817288bddcd918b17a15b91a540790b44ff23f",
+    "scripts/original-window-fixtures.ts": "8a6c895365e405d63706f87c8da7c072492710db0903f9e84ebb6092e121d72a",
+    "scripts/verify_tui_pty.py": "91ec734d8cf113e37db2801dfe287474c7d39170a3c6e27f425fa811107da7f9",
+    "scripts/verify_permission_pty.py": "8f95410a82151064dac9e1002864f20b990b7cb435c0c8d19ea9534ce25397e8",
+    "scripts/verify_transcript_pty.py": "912a47d5b59210edcaee613ff4ad18af1881b4ed72605a2d2a47e3d189db5776",
+    "scripts/pty_screen.py": "34a92c0b9b9ed157121695c290db20941888f2a409768af50ca9a73420d4ce83",
+    "Cargo.lock": "67eed561c20d9a2bfc81e3dc2673eb65e8cc52934f0eef61b1883ef2b2a3a28e"
+  },
+  "original_source_sha256": {
+    "packages/cli/src/tui/layout.ts": "b4a3410fc50c6b57f61934aa2a72a2a3881927fa8d737dbe18a9394635d0819f",
+    "packages/cli/src/tui/App.tsx": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a"
+  },
+  "binaries_sha256": {
+    "target/debug/coded": "c76d1523fe0c2659d65834579ac17f20f6ded2ac6d387e29dc502e9727ba1bb4",
+    "target/debug/coded-desktop": "a7f2c2474da4f917932020b901bc27a0b885d996d61dfc6e461c36cc38d651ed"
+  },
+  "log_sha256": {
+    "window-build.log": "9c9a6ece4243a4b5ab9b6dc9082cb304f1cec8617b530a6fa153e3c1bf610c21",
+    "window-source-tests.log": "a2c6e17bf40d87117f830c9c0eaa8c0facb0a6ee58bbfc5d6e300ea87414a0aa",
+    "window-default-tests.log": "c55754b2f3fa5fae1604c2d7477c72726c26d02b233fec77995084a2053c8e1d",
+    "window-all-feature-tests.log": "9141560add31cd7ccadff79c6af2cb4697421886d19206d56aba4bab94650e3c",
+    "window-clippy.log": "ed9647754471b28b18c21e13774b6e774bd3528862e3b482ea83e55a8285b5e6",
+    "window-check.log": "1ac8d5c473cb40eba2c330599327ba97d8639209f6ec0ff448ae52e854ade57f",
+    "window-general-final.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609",
+    "window-permission-final.log": "47973e3f11c5be1e5ae8a47708105c72c806788e3a4873bbc41a455a3284ca63",
+    "window-transcript-final.log": "e14ab6e55bca11b0ae67d2298c1150b255db892cd7daaceb37c705011442370c"
+  },
+  "remaining": [
+    "Complete Ink frame and large-item overflow comparison",
+    "Full pane/sidebar/composer geometry and all tone/hint/focus/running/keyboard states",
+    "Syntax language/color/Unicode edges and other OS runtime checks",
+    "Native gate, data/security/performance",
+    "Current release/platform/installers/license/minimum-OS requirements"
+  ]
+}

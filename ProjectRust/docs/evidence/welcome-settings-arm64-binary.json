@@ -1,0 +1,22 @@
+{
+  "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/target/debug/coded-desktop",
+  "sha256_before_local_test_signing": "72743b4b89c64787a53571dcffee6f1c37d4424a64f950ee8554b61d989ab08f",
+  "bundle": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded Welcome ARM64.app",
+  "home": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/welcome-arm64-home",
+  "runtime": "PASS_SCOPED_WITH_ACCESSIBILITY_FAILURE",
+  "platform": "native macOS arm64",
+  "checks": {
+    "welcome_startup": "PASS",
+    "ctrl_comma_opens_rendered_settings": "PASS",
+    "escape_closes_modal": "PASS",
+    "cmd_q_process_exits": "PASS_AUTHORITATIVE_PROCESS_CHECK",
+    "first_modal_accessible_children": "FAIL_ONLY_DIALOG_NODE_EXPOSED",
+    "one_extra_repaint_fix": "DID_NOT_RESOLVE; removed from source"
+  },
+  "signed_test_binary_sha256": "d925c73b13df4b58120937a95ab2083c8307520c87d56e255190aa55ba5bcb14",
+  "limitations": [
+    "Full accessibility/focus and visual parity remain open.",
+    "This observed binary included an experimental extra repaint, subsequently removed after it failed to resolve the AX defect."
+  ],
+  "goal_complete": false
+}

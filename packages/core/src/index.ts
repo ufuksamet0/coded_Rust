@@ -2,9 +2,11 @@ export * from './types.js';
 export * from './errors.js';
 export * from './config.js';
 export * from './models.js';
+export * from './providers/openrouter.js';
 export * from './permissions.js';
 
 export * from './providers/index.js';
+export * from './providers/presets.js';
 export * from './agent/agent.js';
 export * from './agent/modes.js';
 export * from './agent/prompt.js';

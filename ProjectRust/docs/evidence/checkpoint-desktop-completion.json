@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "crates/coded-desktop/src/app.rs": "ebedb0bba492a3eed15311b845fc32ab1a29e2b690f2e8af9af5e85ad1f5656c",
+    "crates/coded-desktop/src/completion.rs": "00ab3af19d34969dcb808141c138df65fcd4d4ded87d6f41252f82918e97497a",
+    "crates/coded-desktop/src/main.rs": "e1ab209c09a38d407cfd6397b03518ea0c76cfea203c9523789a98b9caca53ab"
+  },
+  "source_oracle": "original-desktop-completion.json",
+  "original_query_cases": 86,
+  "original_apply_defect_observations": 3,
+  "desktop_tests": 13,
+  "workspace_tests": {
+    "default": 99,
+    "all_features": 100
+  },
+  "build": "PASS default desktop",
+  "default_binary_sha256": "96ffbffb8822ded8fc0a8f0682192483b46b2841bcc96a3fb4b80e533177684f",
+  "native_fixture": "native-completion-fixture.json",
+  "native_passes": [
+    "Unicode prefix and suffix preserved: \ud83d\ude00 /mo suffix -> \ud83d\ude00 /mode  suffix via Tab at interior caret",
+    "Escape hides menu while /he remains in focused composer",
+    "Typing l reopens /help menu",
+    "Enter inserts /help followed by space without submission",
+    "Accessibility tree exposes exact 11 source choices in source order"
+  ],
+  "native_unconfirmed": [
+    "Ten Down presses to last choice: computer-use tool failed with input_required MRTR limit; following AX read timed out. Application health not established by this failure. Last-choice keyboard path passes widget test only."
+  ],
+  "cleanup": "Verified exact owned fixture PID and sent SIGTERM after tool failure; process absence confirmed. No native Quit persistence assertion for this run.",
+  "clippy": "Not rerun after unchanged disk-capacity blocker from preceding checkpoint; current warnings-denied gate remains open.",
+  "differences": [
+    "Original applyCompletion appends nonempty query to whole text; Rust deliberately replaces active slash token preserving all surrounding text.",
+    "Query uses actual egui scalar caret converted to UTF-8 boundaries; source query oracle uses valid UTF-16 caret boundaries. Caret movement recalculates menu; original only updates on edit."
+  ],
+  "remaining": [
+    "Full native menu visual geometry, physical last-item navigation after tool recovery",
+    "Complete history, focus, modal and all composer/platform states",
+    "All-target check/Clippy, current release, package/platform/security/performance gates"
+  ]
+}

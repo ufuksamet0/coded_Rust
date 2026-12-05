@@ -1,0 +1,23 @@
+ M README.md
+ M packages/cli/src/index.ts
+ M packages/cli/src/setup.ts
+ M packages/cli/src/tui/App.tsx
+ M packages/cli/src/tui/Overlays.tsx
+ M packages/cli/src/tui/commands.ts
+ M packages/core/package.json
+ M packages/core/src/config.ts
+ M packages/core/src/index.ts
+ M packages/core/src/models.ts
+ M packages/core/src/providers/index.ts
+ M packages/desktop/src/main/config-store.ts
+ M packages/desktop/src/main/index.ts
+ M packages/desktop/src/preload/index.ts
+ M packages/desktop/src/renderer/App.tsx
+ M packages/desktop/src/renderer/api.ts
+ M packages/desktop/src/renderer/components/ModelPickerModal.tsx
+ M packages/desktop/src/renderer/components/SettingsModal.tsx
+ M packages/desktop/src/renderer/styles.css
+?? ProjectRust/docs/migration/ORIGINAL_FILE_MANIFEST.json
+?? packages/core/src/providers/openrouter.ts
+?? packages/core/src/providers/presets.ts
+?? packages/core/test/providers.test.ts

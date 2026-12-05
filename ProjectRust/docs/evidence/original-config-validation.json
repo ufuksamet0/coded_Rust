@@ -1,0 +1,2573 @@
+{
+  "source": "packages/core/src/config.ts",
+  "sha256": "966fb466e6d3e1a7eb14f89bdfcd9beb14f9173380ceb6596deb817f4ffadd11",
+  "cases": [
+    {
+      "raw": "{}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "null",
+      "valid": false,
+      "paths": [
+        ""
+      ]
+    },
+    {
+      "raw": "[]",
+      "valid": false,
+      "paths": [
+        ""
+      ]
+    },
+    {
+      "raw": "false",
+      "valid": false,
+      "paths": [
+        ""
+      ]
+    },
+    {
+      "raw": "1",
+      "valid": false,
+      "paths": [
+        ""
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":1.0}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 1,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":1e2}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 100,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":128.0}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "contextWindow": 128
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":4.0,\"maxOutputChars\":100.0,\"commandTimeoutMs\":12.0,\"contextTokens\":128.0}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 4,
+          "maxOutputChars": 100,
+          "commandTimeoutMs": 12,
+          "contextTokens": 128
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"temperature\":null}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":null}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":null}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":null}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":null}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":null}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":false}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":false}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":false}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":false}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":false}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":false}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":true}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":true}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":true}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":true}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":true}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":true}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":true}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":\"1\"}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":\"1\"}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":\"1\"}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":\"1\"}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":\"1\"}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":\"1\"}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":\"1\"}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":0}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "temperature": 0,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":0}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":0}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":0}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":0}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":0}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":0}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":-1}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":-1}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":-1}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":-1}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":-1}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":-1}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":-1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":0.5}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "temperature": 0.5,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":0.5}",
+      "valid": false,
+      "paths": [
+        "maxTokens"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":0.5}}",
+      "valid": false,
+      "paths": [
+        "limits.maxSteps"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":0.5}}",
+      "valid": false,
+      "paths": [
+        "limits.maxOutputChars"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":0.5}}",
+      "valid": false,
+      "paths": [
+        "limits.commandTimeoutMs"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":0.5}}",
+      "valid": false,
+      "paths": [
+        "limits.contextTokens"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":0.5}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.contextWindow"
+      ]
+    },
+    {
+      "raw": "{\"temperature\":1}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "temperature": 1,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":1}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 1,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":1}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 1,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":1}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 1,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":1}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 1,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":1}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 1
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":1}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "contextWindow": 1
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"temperature\":2}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "temperature": 2,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":2}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 2,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":2}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 2,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":2}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 2,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":2}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 2,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":2}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 2
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":2}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "contextWindow": 2
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"temperature\":9007199254740991}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":9007199254740991}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 9007199254740991,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":9007199254740991}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 9007199254740991,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":9007199254740991}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 9007199254740991,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":9007199254740991}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 9007199254740991,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":9007199254740991}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 9007199254740991
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":9007199254740991}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "contextWindow": 9007199254740991
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"temperature\":9007199254740992}",
+      "valid": false,
+      "paths": [
+        "temperature"
+      ]
+    },
+    {
+      "raw": "{\"maxTokens\":9007199254740992}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "maxTokens": 9007199254740992,
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxSteps\":9007199254740992}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 9007199254740992,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"maxOutputChars\":9007199254740992}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 9007199254740992,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"commandTimeoutMs\":9007199254740992}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 9007199254740992,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"contextTokens\":9007199254740992}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 9007199254740992
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"contextWindow\":9007199254740992}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "contextWindow": 9007199254740992
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"model\":null}",
+      "valid": false,
+      "paths": [
+        "model"
+      ]
+    },
+    {
+      "raw": "{\"model\":1}",
+      "valid": false,
+      "paths": [
+        "model"
+      ]
+    },
+    {
+      "raw": "{\"model\":false}",
+      "valid": false,
+      "paths": [
+        "model"
+      ]
+    },
+    {
+      "raw": "{\"model\":{}}",
+      "valid": false,
+      "paths": [
+        "model"
+      ]
+    },
+    {
+      "raw": "{\"model\":\"\"}",
+      "valid": true,
+      "merged": {
+        "model": "",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"$schema\":null}",
+      "valid": false,
+      "paths": [
+        "$schema"
+      ]
+    },
+    {
+      "raw": "{\"$schema\":1}",
+      "valid": false,
+      "paths": [
+        "$schema"
+      ]
+    },
+    {
+      "raw": "{\"$schema\":false}",
+      "valid": false,
+      "paths": [
+        "$schema"
+      ]
+    },
+    {
+      "raw": "{\"$schema\":{}}",
+      "valid": false,
+      "paths": [
+        "$schema"
+      ]
+    },
+    {
+      "raw": "{\"$schema\":\"\"}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.type"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.type"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.type"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.type"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.type"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"type\":\"fixture\"}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "type": "fixture"
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.apiKey"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.apiKey"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.apiKey"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.apiKey"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.apiKey"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"apiKey\":\"fixture\"}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "apiKey": "fixture"
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.baseURL"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.baseURL"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.baseURL"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.baseURL"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.baseURL"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"baseURL\":\"fixture\"}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "baseURL": "fixture"
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":{}}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "headers": {}
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":\"fixture\"}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.models"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.models"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.models"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":[]}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "models": []
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":false}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.models"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"models\":\"fixture\"}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.models"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.tools"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.tools"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.tools"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.tools"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":false}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "tools": false
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"tools\":\"fixture\"}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.tools"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":null}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.enabled"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":1}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.enabled"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":{}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.enabled"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":[]}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.enabled"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":false}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "enabled": false
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"enabled\":\"fixture\"}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.enabled"
+      ]
+    },
+    {
+      "raw": "{\"providers\":null}",
+      "valid": false,
+      "paths": [
+        "providers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":1}",
+      "valid": false,
+      "paths": [
+        "providers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":[]}",
+      "valid": false,
+      "paths": [
+        "providers"
+      ]
+    },
+    {
+      "raw": "{\"providers\":{}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"future\":{\"nested\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "future": {}
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":null}",
+      "valid": false,
+      "paths": [
+        "modes"
+      ]
+    },
+    {
+      "raw": "{\"modes\":1}",
+      "valid": false,
+      "paths": [
+        "modes"
+      ]
+    },
+    {
+      "raw": "{\"modes\":[]}",
+      "valid": false,
+      "paths": [
+        "modes"
+      ]
+    },
+    {
+      "raw": "{\"modes\":{}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"future\":{\"nested\":null}}}",
+      "valid": false,
+      "paths": [
+        "modes.future.name"
+      ]
+    },
+    {
+      "raw": "{\"limits\":null}",
+      "valid": false,
+      "paths": [
+        "limits"
+      ]
+    },
+    {
+      "raw": "{\"limits\":1}",
+      "valid": false,
+      "paths": [
+        "limits"
+      ]
+    },
+    {
+      "raw": "{\"limits\":[]}",
+      "valid": false,
+      "paths": [
+        "limits"
+      ]
+    },
+    {
+      "raw": "{\"limits\":{}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"future\":{\"nested\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"ui\":null}",
+      "valid": false,
+      "paths": [
+        "ui"
+      ]
+    },
+    {
+      "raw": "{\"ui\":1}",
+      "valid": false,
+      "paths": [
+        "ui"
+      ]
+    },
+    {
+      "raw": "{\"ui\":[]}",
+      "valid": false,
+      "paths": [
+        "ui"
+      ]
+    },
+    {
+      "raw": "{\"ui\":{}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"ui\":{\"future\":{\"nested\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"permissions\":null}",
+      "valid": false,
+      "paths": [
+        "permissions"
+      ]
+    },
+    {
+      "raw": "{\"permissions\":1}",
+      "valid": false,
+      "paths": [
+        "permissions"
+      ]
+    },
+    {
+      "raw": "{\"permissions\":[]}",
+      "valid": false,
+      "paths": [
+        "permissions"
+      ]
+    },
+    {
+      "raw": "{\"permissions\":{}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"permissions\":{\"future\":{\"nested\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\"}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"permissions\":{}}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"permissions\":{\"read\":\"deny\"}}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "deny",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"tools\":[]}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": [],
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"tools\":[\"read_file\"],\"autoAllow\":[]}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": [
+              "read_file"
+            ],
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            },
+            "autoAllow": []
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"id\":null,\"future\":{\"nested\":null}}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"permissions\":{\"read\":\"allow\",\"future\":null}}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "review": {
+            "name": "Review",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"tools\":\"bad\"}}}",
+      "valid": false,
+      "paths": [
+        "modes.review.tools"
+      ]
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":null}}}",
+      "valid": false,
+      "paths": [
+        "modes.review.name"
+      ]
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"description\":null}}}",
+      "valid": false,
+      "paths": [
+        "modes.review.description"
+      ]
+    },
+    {
+      "raw": "{\"modes\":{\"review\":{\"name\":\"Review\",\"autoAllow\":null}}}",
+      "valid": false,
+      "paths": [
+        "modes.review.autoAllow"
+      ]
+    },
+    {
+      "raw": "{\"future\":null}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"ui\":{\"future\":null}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"limits\":{\"future\":null}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"permissions\":{\"future\":null}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"future\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {}
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":{\"Authorization\":null}}}}",
+      "valid": false,
+      "paths": [
+        "providers.x.headers.Authorization"
+      ]
+    },
+    {
+      "raw": "{\"modes\":{\"x\":{\"name\":\"X\",\"future\":null}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "modes": {
+          "x": {
+            "name": "X",
+            "description": "",
+            "prompt": "",
+            "tools": "*",
+            "permissions": {
+              "read": "allow",
+              "write": "ask",
+              "shell": "ask",
+              "network": "ask"
+            }
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"ui\":{\"theme\":\"light\",\"showTokenUsage\":false}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "light",
+          "showTokenUsage": false
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"permissions\":{\"allow\":[\"read\"],\"deny\":[]}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {},
+        "permissions": {
+          "allow": [
+            "read"
+          ],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    },
+    {
+      "raw": "{\"providers\":{\"x\":{\"headers\":{\"X-Test\":\"fixture\"},\"models\":[\"one\"],\"tools\":false,\"enabled\":false}}}",
+      "valid": true,
+      "merged": {
+        "model": "anthropic/claude-sonnet-4-5",
+        "providers": {
+          "x": {
+            "headers": {
+              "X-Test": "fixture"
+            },
+            "models": [
+              "one"
+            ],
+            "tools": false,
+            "enabled": false
+          }
+        },
+        "permissions": {
+          "allow": [],
+          "deny": []
+        },
+        "limits": {
+          "maxSteps": 40,
+          "maxOutputChars": 60000,
+          "commandTimeoutMs": 120000,
+          "contextTokens": 128000
+        },
+        "ui": {
+          "theme": "dark",
+          "showTokenUsage": true
+        },
+        "sources": []
+      }
+    }
+  ],
+  "wideNumericObservations": [
+    {
+      "raw": "{\"maxTokens\":9007199254740993}",
+      "originalValid": true,
+      "parsed": {
+        "maxTokens": 9007199254740992
+      }
+    },
+    {
+      "raw": "{\"maxTokens\":100000000000000000000}",
+      "originalValid": true,
+      "parsed": {
+        "maxTokens": 100000000000000000000
+      }
+    }
+  ]
+}

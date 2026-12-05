@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "crates/coded-core/src/config.rs": "943fce95bcb6e8dbf99e0dad12adbe86468f3e29d365553d286a7caa4c01d768",
+    "crates/coded-core/src/agent.rs": "b26a54a55cb4bdb8e0c36cf69a8cc11731246042bc56da9a94bf10294684c09d",
+    "crates/coded-core/tests/config_schema.rs": "a3827d9b0ca5b06d9a21ca43abfd6cc88e5df33b73d5f680a5c4edfbe75b5279"
+  },
+  "original_oracle": "original-config-validation.json",
+  "schema_cases": 184,
+  "baseline_corrected_mismatches": 20,
+  "new_tests": 3,
+  "tests": {
+    "default": 102,
+    "all_features": 103
+  },
+  "core_all_target_clippy": "PASS warnings denied (config-schema-clippy-core-final.log)",
+  "workspace_build": "PASS default (config-schema-build-final.log)",
+  "fmt": "PASS",
+  "cli_cases": 4,
+  "cli_binary_sha256": "c0f821c77959a71980ba0d43efc9d9a135c06f682573930b6c3541569fffeb9e",
+  "desktop_binary_sha256": "83a936a91eed78c70e38b7ef077012b327e9200de929bc3b00f10df4a97c3906",
+  "pty_checks": {
+    "general": 37,
+    "permission": 20,
+    "transcript": 31
+  },
+  "immutable_pty_reports": "config-schema-pty-results.json",
+  "owned_cleanup": "config-schema-owned-cleanup.json",
+  "initial_link_failure": "config-schema-initial-link-failure.json",
+  "differences": [
+    "Positive integral binary64 config counters must be representable as u64 (strictly below 2^64); original Zod accepts larger values such as 1e20.",
+    "Recognized integer literals reproduce JavaScript binary64 rounding, including values above the safe-integer bound. Raw settings JSON remains unchanged except requested updates."
+  ],
+  "remaining": [
+    "Full diagnostic text/aggregation equivalence and wider layered edge cases",
+    "Other-target config and 32-bit runtime execution",
+    "Current full-workspace/all-feature Clippy/all-target check, current release/native/platform/package/security/performance gates"
+  ],
+  "scope": "Current host config repair with source-schema, atomic persistence, actual CLI and PTY evidence. No full migration completion claim."
+}

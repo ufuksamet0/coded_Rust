@@ -1,0 +1,46 @@
+{
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "scope": "real store methods in sequential original/Rust subprocesses; isolated temporary data only",
+  "result": "PASS",
+  "passed": 20,
+  "checks": [
+    "Unicode workspace maps to the identical session directory",
+    "Both stores start empty",
+    "Rust reads original messages, tool payloads, usage and metadata exactly",
+    "Rust update preserves original creation, title and parent",
+    "Original reads Rust update and inherited zero-valued usage exactly",
+    "Rust replacement restricts session permissions to 0600",
+    "Rust reopens original subsequent save",
+    "Original reads Rust-created fork, parent and explicit usage",
+    "Both stores agree on list order and latest after fork",
+    "Both lists ignore corrupt JSON and interrupted original temporary writes",
+    "original rejects load missing",
+    "original rejects load corrupt",
+    "original rejects load ../escape",
+    "rust rejects load missing",
+    "rust rejects load corrupt",
+    "rust rejects load ../escape",
+    "Rust deletion visible to original",
+    "Original deletion and repeated deletion leave both lists empty",
+    "Rust empty session omits absent optional fields for original",
+    "Workspace directories remain isolated in both implementations"
+  ],
+  "binary": "target/debug/examples/session_bridge",
+  "binary_sha256": "742a0d729ef69c2a2d823dd122fcf9ee8b0ca1ccc412e1fe70ce885b33a6aa59",
+  "original_sources_sha256": {
+    "packages/core/src/agent/session.ts": "c20145a88631ea5b803dc62edb00b238df92fd43de2d469132343640985c466b",
+    "packages/core/src/utils/paths.ts": "d35eae7a7f3cbc9cec074b777254940775a9a1f78ee832c86995542478ef7079"
+  },
+  "rust_sources_sha256": {
+    "crates/coded-core/src/session.rs": "e3eb96ea590808a09c8eaa420104148729946841dce0f21bf115c85b27aaf3cc",
+    "crates/coded-core/examples/session_bridge.rs": "ba6c5951147d44a275281c04a5f0587fa92f362f5eef1f49dbae6bff26726171"
+  },
+  "not_covered": [
+    "frontend resume execution",
+    "power loss/disk failure durability",
+    "Windows/Linux native filesystem behavior",
+    "concurrent original/Rust writers (outside accepted usage)",
+    "session ancestor symlink races",
+    "future/unknown schema fields"
+  ]
+}

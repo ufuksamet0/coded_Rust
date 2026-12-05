@@ -1,0 +1,140 @@
+{
+  "scope": "completed owned target/debug/deps Mach-O executables only; all test/build/PTY processes terminal; root debug binaries retained",
+  "recovered_bytes": 189344624,
+  "files": [
+    {
+      "path": "target/debug/deps/file_completion-025db554dbe4932f",
+      "bytes": 2177184,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_cli-fa22d5b2a859397d",
+      "bytes": 1002360,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-678f8e3b85e2a935",
+      "bytes": 22150560,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/compatibility-e4d3a19180bf41c4",
+      "bytes": 2934768,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/tools-576d3a527b512622",
+      "bytes": 6848856,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-4895e9951fbfb7f6",
+      "bytes": 22086176,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/permissions_diff-da1017a03e03c280",
+      "bytes": 2455696,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/markdown-c7c77847f4150da9",
+      "bytes": 7498920,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/usage-88b1f1461bc33d7a",
+      "bytes": 2135960,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_core-7a31c58ecadcc590",
+      "bytes": 1171896,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/cli_process-1fbeadc2b1a80494",
+      "bytes": 2195376,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded-41019a7ac03613e5",
+      "bytes": 17624312,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/usage-230836da94c048d1",
+      "bytes": 2133880,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/editor_routing-7d80044bb3667034",
+      "bytes": 1829152,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_cli-fc0e2e0777911907",
+      "bytes": 1002360,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/command_palette-8b6f387bb59577b8",
+      "bytes": 2664272,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/discovery-7d54d54885f7692a",
+      "bytes": 9596584,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded-d1c236e5ed4e695f",
+      "bytes": 1002344,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded_desktop-fff5e974144e61c3",
+      "bytes": 26072656,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/agent-87544dda45371a08",
+      "bytes": 7289080,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/command_search-f2d4f81d58432f3f",
+      "bytes": 2440848,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/session_recovery-babe14cc0b583150",
+      "bytes": 2000560,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/provider_streams-6f4d72b3f6265dc5",
+      "bytes": 9431328,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/coded-1410f0ee240f0907",
+      "bytes": 17621080,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/args-56985f363746851f",
+      "bytes": 1945800,
+      "links": 1
+    },
+    {
+      "path": "target/debug/deps/client-382bdf0990363b63",
+      "bytes": 14032616,
+      "links": 1
+    }
+  ],
+  "completed_check_only_metadata": {
+    "files": 294,
+    "bytes": 238339651
+  }
+}

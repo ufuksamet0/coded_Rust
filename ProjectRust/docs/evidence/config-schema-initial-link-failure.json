@@ -1,0 +1,6 @@
+{
+  "phase": "initial final workspace link before archive recovery",
+  "observed_error": "ld: write() failed, errno=28 (No space left on device)",
+  "scope": "Observed command/tool output; the original full logfile was superseded by the successful retry, not retained as a separate full log.",
+  "additional_warning": "aws-lc-sys objects built for macOS 27.0 while linking 11.0; minimum-OS runtime compatibility remains open."
+}

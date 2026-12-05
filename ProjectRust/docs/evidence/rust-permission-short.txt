@@ -1,0 +1,18 @@
+╭────────────────────────────────────────────────────────────────────╮
+│╭ Onay gerekli · write_file ───────────────────────────────────────╮│
+╰│Düzenle review.txt (+40 −40)                                      │╯
+╭│review.txt                                                        │╮
+││@@ -1,40 +1,40 @@                                                 ││
+││  1     -old row 0                                                ││
+││      1 +new row 0                                                ││
+││  2     -old row 1                                                ││
+││      2 +new row 1                                                ││
+││  3     -old row 2                                                ││
+││      3 +new row 2                                                ││
+││[+] 74 satır daha                                                 ││
+││                                                                  ││
+││y / Enter izin ver · a oturum boyunca · n reddet                  ││
+││d diff · ↑↓ kaydır · e / Ctrl+E editörde incele                   ││
+││                                                                  ││
+╰╰──────────────────────────────────────────────────────────────────╯╯
+⠋ Onay bekliyor · 0.3s · Ctrl+C durdur · Ctrl+P duraklat

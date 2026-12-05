@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "default_tests": {
+    "passed": 79,
+    "log": "usage-default-tests.log"
+  },
+  "all_features_tests": {
+    "passed": 80,
+    "log": "usage-all-feature-tests.log"
+  },
+  "source_oracles": {
+    "token_labels": 431,
+    "exact_cost_binary64_bits": 95,
+    "usage_summaries": 285,
+    "context_bars_and_percentages": 128,
+    "sparklines": 8,
+    "Unicode_UTF16_rate_cases": 35,
+    "scope": "unchanged source formatting functions and extracted usage/rate/context statements; not full original Ink frames or live pricing"
+  },
+  "actual_pty": {
+    "result": "PASS",
+    "checks": 37,
+    "report": "rust-tui-pty.json",
+    "binary_sha256": "8ad0fb91026087cc542be35c004abbe116f9ca58f545bc3e2c8cc4d535c011be",
+    "added_checks": [
+      "live_measured_token_rate",
+      "compact_usage_status",
+      "empty_usage_notice",
+      "configured_context_budget",
+      "cumulative_usage_summary",
+      "per_turn_usage_sparkline"
+    ],
+    "usage_values": {
+      "input": 60,
+      "output": 45,
+      "total": 105,
+      "budget": 64000,
+      "sparkline": "\u2588\u2588\u2581\u2588"
+    },
+    "snapshot": "rust-tui-usage.txt"
+  },
+  "host_checks": {
+    "all_targets_all_features_check": "PASS",
+    "warnings_denied_all_targets_all_features_clippy": "PASS",
+    "fmt": "PASS",
+    "python_syntax": "PASS",
+    "default_build": "PASS"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "dependencies_changed": false,
+  "source_sha256": {
+    "crates/coded-cli/src/tui/usage.rs": "15a9a71acfbb265051806996bbb1b9addc5f70dd4f9afbe9ec4f11093bc81442",
+    "crates/coded-cli/src/tui/mod.rs": "497b64eaae0303ce454d61af45978f0a19f071f8cf74ffa13556a3093e5893a8",
+    "crates/coded-cli/src/tui/render.rs": "e274a2e4202070b23bb91048a90ee1d74f04f0cf2e27118f70c4cf9e65a52d68",
+    "crates/coded-cli/tests/usage.rs": "a4cecfbcfac8fbf8c4213af7d87967843f00e06c3e1833ed24b1210bcf01481a",
+    "crates/coded-cli/tests/usage-fixtures.json": "8aea1ce42bd54534dd156732ef1e13498338676235f7ff6fdb4b51452af34664",
+    "scripts/original-usage-fixtures.ts": "1ea06a8150a959b544ef9734ca7c776dcc23be3f6d9087c695d8dd2872adba6e",
+    "scripts/verify_tui_pty.py": "51b987a71bb8e8860e88632acabeae6c611e914cb8d457b89b5d0829d4514efd",
+    "Cargo.lock": "15ad5cc1f78a230a0d8d0957f3f4c6c5201d3c724aad90a0ec6a6351c5671c42"
+  },
+  "original_sources_sha256": {
+    "packages/cli/src/tui/format.ts": "59888b2f6cd3321e76c6295d76b63c8145ce03689d8f623562609d4328bb9239",
+    "packages/cli/src/tui/App.tsx": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a",
+    "packages/cli/src/tui/StatusBar.tsx": "1bc5eabb153b52eb27742ccd5317eb8a179a853c9b761fa3ede86a383cca0248",
+    "packages/cli/src/tui/Sidebar.tsx": "1eee9832d1db7be45413016be51e7ee8d8e2748c9f0a6e1ed10db2c979030f9b"
+  },
+  "binary_sha256": {
+    "target/debug/coded": "8ad0fb91026087cc542be35c004abbe116f9ca58f545bc3e2c8cc4d535c011be",
+    "target/debug/coded-desktop": "a7f2c2474da4f917932020b901bc27a0b885d996d61dfc6e461c36cc38d651ed"
+  },
+  "log_sha256": {
+    "usage-default-tests.log": "522323c175139a2a30837e33d43c53870a18d2433eef43a485a3ed4ea68dc0c3",
+    "usage-all-feature-tests.log": "f3dd03b500dea58a31a7e2b4db14d86c551502aefff46b9083ea288804b48427",
+    "usage-source-tests-fixed.log": "b1f1f90fbc7099fabc35f2766f1634e2e8890d48f54b8c029e4eda9816e50a00",
+    "usage-clippy.log": "56bdf4538c53ed6386dd807d545e970fa48b9361b30a91682fc0114fdebe1ca4",
+    "usage-check.log": "32313562480647fd772e438dacf5a526bc289412437dec1068aadca6f880ac43",
+    "usage-build.log": "167ca009b1a1faa43e88b6d133b5383aa1e275aa119b67cddcb0aa3a6dce64d5",
+    "usage-pty-final.log": "51b2d33b833ed0a4d701ebaba5039c30e31329f391516598dcec01b6fdfe8609"
+  },
+  "remaining": [
+    "Full original Ink status/sidebar frame/color and other OS verification",
+    "TUI transcript cards, full key/permission/editor/dangerous-confirmation flows",
+    "112 syntax language gaps and exact syntax token/color equivalence",
+    "Current native startup and complete desktop gate",
+    "Data/security/performance and current release/platform/package/license requirements"
+  ]
+}

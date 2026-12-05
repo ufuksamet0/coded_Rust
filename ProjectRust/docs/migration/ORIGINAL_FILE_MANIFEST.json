@@ -1,0 +1,560 @@
+[
+  {
+    "path": ".editorconfig",
+    "bytes": 147,
+    "sha256": "3a151560c443f6fe8a734313554126e8625ff1ae0642d44115f9bd097b873390",
+    "lines": 9
+  },
+  {
+    "path": ".env.example",
+    "bytes": 941,
+    "sha256": "8ffc6f84ab57e79645abb7f7a6a590d0aa50cec4e889a90753ca823bcdfc508a",
+    "lines": 33
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 113,
+    "sha256": "80f1f706aa70b6d7a8b7cde203f734fde3f6f603cbf8611a75b0950ead447d42",
+    "lines": 12
+  },
+  {
+    "path": ".prettierrc.json",
+    "bytes": 106,
+    "sha256": "c043a3fc85f17fe1d1e4198de8387969cb1d2bc6dd921f3c16444579fc797aa4",
+    "lines": 7
+  },
+  {
+    "path": "ARCHITECTURE.md",
+    "bytes": 10298,
+    "sha256": "bb42ce0ab21a12fe82cef47cec7ec0b8bcfe75af5e7e45b3a157e865ccf7be61",
+    "lines": 301
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1074,
+    "sha256": "61b4388dd6bbb404efd1c866ad545af3254033fc73f45d15e7b1cc388ad5d74f",
+    "lines": 21
+  },
+  {
+    "path": "README.md",
+    "bytes": 11961,
+    "sha256": "de2bfcf3fcbcb175566d1454b0cbd5432211a782064bc1fc8a388b063cd687af",
+    "lines": 326
+  },
+  {
+    "path": "package.json",
+    "bytes": 727,
+    "sha256": "93795a7a7d54f0791c981a0faba7a18547710058f5c122bf34c2d8dd82663883",
+    "lines": 26
+  },
+  {
+    "path": "packages/cli/package.json",
+    "bytes": 725,
+    "sha256": "e2256a30ec5361a517707313fdd010d3d0e3dc093eae069cb080d4b8b382c9ba",
+    "lines": 32
+  },
+  {
+    "path": "packages/cli/src/args.ts",
+    "bytes": 4545,
+    "sha256": "c8699d92c0b23d537d0d4dfd98aec17ac584469aed5ac2d201b670871007ad58",
+    "lines": 133
+  },
+  {
+    "path": "packages/cli/src/headless.ts",
+    "bytes": 7131,
+    "sha256": "4e38de4ff3ecfe716e715375aa041756459336aec7449f64f3b14d40462b2960",
+    "lines": 252
+  },
+  {
+    "path": "packages/cli/src/index.ts",
+    "bytes": 12110,
+    "sha256": "e69007c943bea6271b4d57d736f5bc654398fb5403471600720fa40ff97ffa36",
+    "lines": 352
+  },
+  {
+    "path": "packages/cli/src/setup.ts",
+    "bytes": 3673,
+    "sha256": "cf47fe4c2f8a7f93ed283028bb30c15a43a810f15e8e0f4c5de92fafa4dc76a5",
+    "lines": 113
+  },
+  {
+    "path": "packages/cli/src/tui/App.tsx",
+    "bytes": 37481,
+    "sha256": "59725bf8054486f8f8551e1a9a76ba3c5bde4a0d9415f22c3b5e2e04d9701e1a",
+    "lines": 1105
+  },
+  {
+    "path": "packages/cli/src/tui/CommandPalette.tsx",
+    "bytes": 4649,
+    "sha256": "3600d8eccb91f94ceb1efbd9eed2e238f6e74938f72ec75425f844b9e14cbc0d",
+    "lines": 150
+  },
+  {
+    "path": "packages/cli/src/tui/DiffView.tsx",
+    "bytes": 5493,
+    "sha256": "81d216061cde483494ce00cce98e5f685e28de10f7c029b0d1ed0f0a623b85d0",
+    "lines": 176
+  },
+  {
+    "path": "packages/cli/src/tui/Header.tsx",
+    "bytes": 2384,
+    "sha256": "8867a0bed0b9c8b1f306021677ba24a5253e8b2c92319e478b9f7656e352955b",
+    "lines": 88
+  },
+  {
+    "path": "packages/cli/src/tui/Markdown.tsx",
+    "bytes": 9769,
+    "sha256": "e63410fbfb4507cde93503e406d6bf41df41dc6bf07e8f5ab96d7e5d3e06d77f",
+    "lines": 327
+  },
+  {
+    "path": "packages/cli/src/tui/Overlays.tsx",
+    "bytes": 28767,
+    "sha256": "d0bf9358240d513f53ca4db8cd30630a870ee65c15b8a16202e764c28d2fa541",
+    "lines": 881
+  },
+  {
+    "path": "packages/cli/src/tui/PermissionPrompt.tsx",
+    "bytes": 6485,
+    "sha256": "e7d20ceb2a62a6ca61447cbd92f347cd67767d66e1a110c2910a16422116d526",
+    "lines": 196
+  },
+  {
+    "path": "packages/cli/src/tui/PromptInput.tsx",
+    "bytes": 13651,
+    "sha256": "b4de82be103c591a4b26107076bbd55f4ea7b6b94f57ceec862ffe9b84c62b8c",
+    "lines": 438
+  },
+  {
+    "path": "packages/cli/src/tui/Sidebar.tsx",
+    "bytes": 10727,
+    "sha256": "1eee9832d1db7be45413016be51e7ee8d8e2748c9f0a6e1ed10db2c979030f9b",
+    "lines": 383
+  },
+  {
+    "path": "packages/cli/src/tui/StatusBar.tsx",
+    "bytes": 4722,
+    "sha256": "1bc5eabb153b52eb27742ccd5317eb8a179a853c9b761fa3ede86a383cca0248",
+    "lines": 152
+  },
+  {
+    "path": "packages/cli/src/tui/Transcript.tsx",
+    "bytes": 7396,
+    "sha256": "57fb89ddd7fef62821aae7f21305b7a9d97414b3d61ffe62bdfd523c3561601b",
+    "lines": 228
+  },
+  {
+    "path": "packages/cli/src/tui/commands.ts",
+    "bytes": 5575,
+    "sha256": "c0f3e0fa746e1fc80c281370176e3cef73314af5b61195897ebc4f4354f6f18b",
+    "lines": 191
+  },
+  {
+    "path": "packages/cli/src/tui/format.ts",
+    "bytes": 6677,
+    "sha256": "59888b2f6cd3321e76c6295d76b63c8145ce03689d8f623562609d4328bb9239",
+    "lines": 167
+  },
+  {
+    "path": "packages/cli/src/tui/layout.ts",
+    "bytes": 2550,
+    "sha256": "b4a3410fc50c6b57f61934aa2a72a2a3881927fa8d737dbe18a9394635d0819f",
+    "lines": 79
+  },
+  {
+    "path": "packages/cli/src/tui/theme.ts",
+    "bytes": 1570,
+    "sha256": "7f956e5f242415a1a516d5fdb07c1ad82710c693fde078302c27a86bfda59c26",
+    "lines": 63
+  },
+  {
+    "path": "packages/cli/src/tui/types.ts",
+    "bytes": 1063,
+    "sha256": "345e54fd1405ea8fcf1cab1f3c5e88543f25e21b3ca718e854964805702e4595",
+    "lines": 69
+  },
+  {
+    "path": "packages/cli/tsconfig.json",
+    "bytes": 208,
+    "sha256": "a04bc51cba1a4e7d239a9efeb9c86f94aec54e084a759bb45e9c1dfa08f43292",
+    "lines": 10
+  },
+  {
+    "path": "packages/core/package.json",
+    "bytes": 2086,
+    "sha256": "fbc50d7212325b8840356627f78900e109132d6a9daa09b8f4168cadd35067ee",
+    "lines": 79
+  },
+  {
+    "path": "packages/core/src/agent/agent.ts",
+    "bytes": 13049,
+    "sha256": "77e11d646cce1f38daa18905a96d12fd89558f3cb659f39b4fb0cccff03a30c6",
+    "lines": 397
+  },
+  {
+    "path": "packages/core/src/agent/modes.ts",
+    "bytes": 3284,
+    "sha256": "fe27c8bb86ef57d3d93e46b368d17cb252e71e56278bf9a68666513ded46d4a9",
+    "lines": 71
+  },
+  {
+    "path": "packages/core/src/agent/prompt.ts",
+    "bytes": 5455,
+    "sha256": "49d017d39b019f1ddae8e63910addca0cdd960ba48568b54463c68de50e73d0f",
+    "lines": 129
+  },
+  {
+    "path": "packages/core/src/agent/session.ts",
+    "bytes": 3911,
+    "sha256": "c20145a88631ea5b803dc62edb00b238df92fd43de2d469132343640985c466b",
+    "lines": 122
+  },
+  {
+    "path": "packages/core/src/config.ts",
+    "bytes": 11231,
+    "sha256": "966fb466e6d3e1a7eb14f89bdfcd9beb14f9173380ceb6596deb817f4ffadd11",
+    "lines": 351
+  },
+  {
+    "path": "packages/core/src/desktop/desktop-agent.ts",
+    "bytes": 5683,
+    "sha256": "a1972ac0463ba49e4de67496a2a5c65d2abb629c6b4790a566ef24db5bd25de7",
+    "lines": 206
+  },
+  {
+    "path": "packages/core/src/errors.ts",
+    "bytes": 761,
+    "sha256": "1412e4c459844c72df43da9adf82bcb716b8fd4904bc1907146b93f3c8aba763",
+    "lines": 32
+  },
+  {
+    "path": "packages/core/src/index.ts",
+    "bytes": 682,
+    "sha256": "8cac488d968d1b1f8726ab2cde0a139cd53d6ea906191dd16ad75fb96724e2bc",
+    "lines": 22
+  },
+  {
+    "path": "packages/core/src/models.ts",
+    "bytes": 4427,
+    "sha256": "f3dfaece89421b41e9aca4a96085fe5647da9ef048415029dd04ec3e0ba62749",
+    "lines": 120
+  },
+  {
+    "path": "packages/core/src/permissions.ts",
+    "bytes": 4915,
+    "sha256": "49a70ad063b755dad56de20920c211fc2cf2a71ce9a04873c187b3eca6800a81",
+    "lines": 150
+  },
+  {
+    "path": "packages/core/src/providers/anthropic.ts",
+    "bytes": 7812,
+    "sha256": "1d41e999eac357554cfafab9079f41293960f541f2ac27e429dd5233979fee14",
+    "lines": 208
+  },
+  {
+    "path": "packages/core/src/providers/google.ts",
+    "bytes": 7277,
+    "sha256": "e60f98300c81fa71d78fd7961ce49a43e983acb445e655839d5da5d343e3d7b9",
+    "lines": 208
+  },
+  {
+    "path": "packages/core/src/providers/http.ts",
+    "bytes": 2169,
+    "sha256": "2aea9d68aebb06d16df745813db266b0364a6d8ab7882e27204354f3a815fc94",
+    "lines": 63
+  },
+  {
+    "path": "packages/core/src/providers/index.ts",
+    "bytes": 3495,
+    "sha256": "202ca1fb5a4d69e5342475a05e122259facbd79932642e0bbf88ad6613da8531",
+    "lines": 105
+  },
+  {
+    "path": "packages/core/src/providers/openai.ts",
+    "bytes": 8062,
+    "sha256": "c52be66aa4f1e18626da7e5e0451556b733dc0717a02c3469226a4bedbc7e102",
+    "lines": 236
+  },
+  {
+    "path": "packages/core/src/providers/openrouter.ts",
+    "bytes": 2839,
+    "sha256": "c4535957d9ba010ff93cfb86095990dbbb691dfa933823a80eaf7ddfb601b208",
+    "lines": 101
+  },
+  {
+    "path": "packages/core/src/providers/presets.ts",
+    "bytes": 18282,
+    "sha256": "051881c8c20ea9344c3984d1006c2b5f558fd9c5e4ba69f7d64954cfffa04d0b",
+    "lines": 481
+  },
+  {
+    "path": "packages/core/src/theme.ts",
+    "bytes": 1121,
+    "sha256": "461ee6f5963ad567bbc28ebe06989ffa2c2b6584b804719856f1076b6ec7eeeb",
+    "lines": 48
+  },
+  {
+    "path": "packages/core/src/tools/fs.ts",
+    "bytes": 19888,
+    "sha256": "ec4ab8301f4863792f00efa3244e46d469097bf45b54005515077811f90d7405",
+    "lines": 523
+  },
+  {
+    "path": "packages/core/src/tools/index.ts",
+    "bytes": 1075,
+    "sha256": "0a1194224b8f6a6a6efa8c27a9a575e0935697a1068514885cb2810de2842df7",
+    "lines": 33
+  },
+  {
+    "path": "packages/core/src/tools/shell.ts",
+    "bytes": 7114,
+    "sha256": "d307badbbbf1bc58c9b7af31b9deafa60083e7643f16825f86866761b82a8a71",
+    "lines": 210
+  },
+  {
+    "path": "packages/core/src/types.ts",
+    "bytes": 4399,
+    "sha256": "4a728240043ed537e957d7fdf7e84dafd85c5a170548144dd993a3fe29955f65",
+    "lines": 164
+  },
+  {
+    "path": "packages/core/src/utils/diff.ts",
+    "bytes": 6187,
+    "sha256": "2d812d3bf39116db08159f962df84de9289f935a5fd3a3d47cddb7d4c364c169",
+    "lines": 213
+  },
+  {
+    "path": "packages/core/src/utils/paths.ts",
+    "bytes": 3524,
+    "sha256": "d35eae7a7f3cbc9cec074b777254940775a9a1f78ee832c86995542478ef7079",
+    "lines": 106
+  },
+  {
+    "path": "packages/core/src/utils/sse.ts",
+    "bytes": 1924,
+    "sha256": "c45f784915cb808e524d3d4dc18af59bd43af6dee06175e49d54d35f84f68990",
+    "lines": 59
+  },
+  {
+    "path": "packages/core/src/utils/text.ts",
+    "bytes": 2362,
+    "sha256": "a25bb9bd920729b42195b83781243234c4f6004572f8446e24993e643517b915",
+    "lines": 62
+  },
+  {
+    "path": "packages/core/test/agent.test.ts",
+    "bytes": 8433,
+    "sha256": "b006eee2a55f4a75f763cc17e0f8d20bc1eb3d03039ad89abf9de7ff01620506",
+    "lines": 254
+  },
+  {
+    "path": "packages/core/test/config.test.ts",
+    "bytes": 2257,
+    "sha256": "b10911c85fd2da235c43b234a12dc425014b0af64a8bd54ac766b67f467ea51e",
+    "lines": 62
+  },
+  {
+    "path": "packages/core/test/diff.test.ts",
+    "bytes": 2365,
+    "sha256": "e99960ef0f28ce0dcfb5fabf8489d25f7f0c3f0c4b529d2b2bceb2a4a9a7e1e8",
+    "lines": 61
+  },
+  {
+    "path": "packages/core/test/openrouter.test.ts",
+    "bytes": 4373,
+    "sha256": "bdc8f56d268479fa2ee998401a0a6e4b9b547ceabfb0cdc4a039c12e13a8c3b3",
+    "lines": 106
+  },
+  {
+    "path": "packages/core/test/paths.test.ts",
+    "bytes": 1023,
+    "sha256": "af7c09ea7ef6a16c918699c34e2748603dfe2ca4e97a9e159db7f070dda7d897",
+    "lines": 29
+  },
+  {
+    "path": "packages/core/test/permissions.test.ts",
+    "bytes": 3835,
+    "sha256": "5a454d2ab2d78ddfde15fb2a019efbfc5971c79a1c5f271826a770261bf734d8",
+    "lines": 100
+  },
+  {
+    "path": "packages/core/test/providers.test.ts",
+    "bytes": 4263,
+    "sha256": "f15fa976dc27b43642d2254a27aeb80033401dc8153cc86b8753731b2d074bcc",
+    "lines": 119
+  },
+  {
+    "path": "packages/core/tsconfig.json",
+    "bytes": 168,
+    "sha256": "2a173ebc32f14d33afd62404ea107c295ae5cdc4e0168b0c520ad5675e87f41c",
+    "lines": 9
+  },
+  {
+    "path": "packages/desktop/electron.vite.config.ts",
+    "bytes": 692,
+    "sha256": "da82c8667fad7b8850a2b7ac58771cf49b1c56906f2ae5de2806e43899065dc0",
+    "lines": 36
+  },
+  {
+    "path": "packages/desktop/package.json",
+    "bytes": 1776,
+    "sha256": "5ce88f713a14d65dcc5c0db4a79f8e9b50bd2fc52ca662eb036b978ad1457727",
+    "lines": 76
+  },
+  {
+    "path": "packages/desktop/public/icon.svg",
+    "bytes": 224,
+    "sha256": "80bc91cd46955d674ae5d30becb3828e2fb64906252a9c546bfebe10b1d8b82c",
+    "lines": 5
+  },
+  {
+    "path": "packages/desktop/src/main/config-store.ts",
+    "bytes": 2243,
+    "sha256": "556e52b3ae7bcbb5148ec028fd80d7773a9ebeb2d1889bd97e63a55b0a3c37cf",
+    "lines": 64
+  },
+  {
+    "path": "packages/desktop/src/main/index.ts",
+    "bytes": 9272,
+    "sha256": "193aa227bcad8efcce846ad18fea19b4c68e954e1f471c42faf344822d7e8486",
+    "lines": 289
+  },
+  {
+    "path": "packages/desktop/src/preload/index.ts",
+    "bytes": 2446,
+    "sha256": "e6fff65ac28e2bb3c9036e77e50c64e50b74a0b15bf7a709aed4517a8b3de205",
+    "lines": 40
+  },
+  {
+    "path": "packages/desktop/src/renderer/App.tsx",
+    "bytes": 16099,
+    "sha256": "932b2ccd68794917301eda519d89ac25d0bf988e9e575dcab5579f619c40470d",
+    "lines": 485
+  },
+  {
+    "path": "packages/desktop/src/renderer/api.ts",
+    "bytes": 3110,
+    "sha256": "b10fc7555f801617a5c39573be54a3e00019db8419b729793ad7efc2759c7463",
+    "lines": 80
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/InputArea.tsx",
+    "bytes": 6845,
+    "sha256": "21cd5118063090872a545cba8c7fd288b2aacbe69db052179f6a2cba2b163227",
+    "lines": 203
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/Markdown.tsx",
+    "bytes": 3784,
+    "sha256": "be21f83908052e7577d417c0dc86b1cce815d809c6035d885f4f20f5bdec9071",
+    "lines": 137
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/ModePickerModal.tsx",
+    "bytes": 2763,
+    "sha256": "f6159be3edce08e4148590832f7e14140cc15efd531f24b4585824400bce35a1",
+    "lines": 80
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/ModelPickerModal.tsx",
+    "bytes": 8273,
+    "sha256": "65493790796e0a64da2dbe0d27355e8090f57b63a0ed357e7c89c46de1aeac98",
+    "lines": 227
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/PermissionModal.tsx",
+    "bytes": 2526,
+    "sha256": "5aa367d32b316a7756cec8746361a6ab558740d7c2a39aac17a5bf5c56bbf1c2",
+    "lines": 69
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/SessionListModal.tsx",
+    "bytes": 2219,
+    "sha256": "bfabbdbb68586defd7264a3f4f53d6dcbafd2a2a3dfae81a57ac7255f70bde8e",
+    "lines": 61
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/SettingsModal.tsx",
+    "bytes": 12164,
+    "sha256": "f93b44c724521cc5f4a84000c7770330b3b36ad392ce45f6bbeb9fa4f3fa43b4",
+    "lines": 265
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/Sidebar.tsx",
+    "bytes": 4097,
+    "sha256": "a3c608ad81dd92e118bd8374a0fafb6741678afe79338989a1b5879c26ca5ad4",
+    "lines": 87
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/StatusBar.tsx",
+    "bytes": 2771,
+    "sha256": "f219701de17dffa929116b29a1651226b99cbfebc9d4189e34a823694e35b8e2",
+    "lines": 87
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/Transcript.tsx",
+    "bytes": 7371,
+    "sha256": "0df7bfc8a81b0b17344be71664af971f3c484527b60700fed9c55ae140d7b814",
+    "lines": 241
+  },
+  {
+    "path": "packages/desktop/src/renderer/components/WelcomeScreen.tsx",
+    "bytes": 2537,
+    "sha256": "938cbf3b26da8de5886ac69bc66667162967625bbc5d76a74a1ab2dfc229c7ba",
+    "lines": 65
+  },
+  {
+    "path": "packages/desktop/src/renderer/index.html",
+    "bytes": 631,
+    "sha256": "b975ed1a0547ce5bbd368e67adf16e70abe851adfaefe893dc9430065175f5a8",
+    "lines": 26
+  },
+  {
+    "path": "packages/desktop/src/renderer/index.tsx",
+    "bytes": 257,
+    "sha256": "8a4933ea6401c7248c132a8821c0b0d78298b4db4a4b8592ce22c4f48fd1ad3a",
+    "lines": 11
+  },
+  {
+    "path": "packages/desktop/src/renderer/styles.css",
+    "bytes": 29067,
+    "sha256": "f145229cd93ae5ff7b5c76b4a94498c9adf82e36a44e7f25196ad36b2b89a0aa",
+    "lines": 1608
+  },
+  {
+    "path": "packages/desktop/src/renderer/theme-sync.ts",
+    "bytes": 2284,
+    "sha256": "8d4c6cd454b8d1cf20aee2714870eb69c77d1a53d4eac75366e7a9617d9b1053",
+    "lines": 59
+  },
+  {
+    "path": "packages/desktop/tsconfig.json",
+    "bytes": 334,
+    "sha256": "d996501904ac1022841a521c0047201ff604a387d2019648563f7d080844cf56",
+    "lines": 17
+  },
+  {
+    "path": "packages/desktop/tsconfig.renderer.json",
+    "bytes": 345,
+    "sha256": "d429cfc1f1b25338d1d929a445f891f53958b32c890455102f3c4bbf6728d59c",
+    "lines": 15
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "bytes": 168514,
+    "sha256": "1c0ee745f8b9162219aff11488c2b25e7d05afbe7135c7ede5640c7191e6db66",
+    "lines": 5270
+  },
+  {
+    "path": "pnpm-workspace.yaml",
+    "bytes": 109,
+    "sha256": "038540f05aa464c0ef150dc459cce0f07537e94a4e717774795bf2b8aa303d35",
+    "lines": 8
+  },
+  {
+    "path": "tsconfig.base.json",
+    "bytes": 562,
+    "sha256": "aa28cde94bc2fc8b9b33bd4367c5a86ab54317382bc923a2b4bb3712830298f4",
+    "lines": 22
+  }
+]

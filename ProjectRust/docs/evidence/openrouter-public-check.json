@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "command": "coded models with an isolated config/environment and public OpenRouter catalog endpoint",
+  "endpoint": "https://openrouter.ai/api/v1/models",
+  "authenticated": false,
+  "model_rows": 473,
+  "live_catalog_augmentation": true,
+  "scope": "Model discovery only; no chat/completion requests or paid API usage",
+  "curated_model_count": 9
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "workspace_tests": {
+    "passed": 40,
+    "failed": 0,
+    "core": 39,
+    "cli": 1,
+    "desktop": 0
+  },
+  "original_tests_reference": 44,
+  "fmt": "PASS",
+  "clippy_workspace_all_targets_deny_warnings": "PASS",
+  "original_source_hashes": {
+    "files": 93,
+    "changed": 0,
+    "missing": 0,
+    "added": 0
+  },
+  "native_arm64_build": "PASS",
+  "native_ui_gate": "NOT_PASSED",
+  "screenshot": "BLACK_CAPTURE_NOT_ACCEPTED",
+  "native_ax": "TIMEOUT",
+  "release": "NOT_RUN",
+  "cross_platform": "NOT_VERIFIED",
+  "goal": "INCOMPLETE"
+}

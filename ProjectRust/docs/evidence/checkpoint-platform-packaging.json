@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "workspace_arm64_release_build": "PASS",
+  "workspace_arm64_release_tests": {
+    "passed": 59,
+    "failed": 0,
+    "log": "workspace-release-tests.log"
+  },
+  "x64_release_build": "PASS",
+  "x64_cli_version": "0.1.0",
+  "x64_runtime_mode": "Rosetta on arm64 host",
+  "x64_workspace_tests": {
+    "passed": 59,
+    "failed": 0,
+    "log": "workspace-macos-x64-release-tests-retry.log",
+    "initial_attempt": "FAILED_ENOSPC; preserved in workspace-macos-x64-release-tests.log",
+    "retry": "one Cargo job after own failed artifacts cleanup"
+  },
+  "x64_native_gui": {
+    "startup": "PASS",
+    "rendered_welcome": "PASS_OBSERVED_CUA_SCREENSHOT",
+    "native_folder_dialog": "PASS",
+    "isolated_home": "test-data/x64-native-home",
+    "test_bundle_id": "dev.coded.rust.x64-runtime",
+    "production_binary": "default release; copied then locally ad-hoc signed for test bundle",
+    "welcome_settings_shortcut": "NOT_WORKING_ORIGINAL_AND_RUST; repair pending",
+    "graceful_shutdown": "NOT_CONCLUSIVELY_VERIFIED; remaining own process terminated",
+    "full_ui_gate": "IN_PROGRESS"
+  },
+  "macos_packages": {
+    "arm64": "BLOCKED_MISSING_DISPATCH_0_2_0_NOTICE",
+    "x64": "BLOCKED_MISSING_DISPATCH_0_2_0_NOTICE"
+  },
+  "windows_ia32_check": "BLOCKED_WINDOWS_SDK_WINDOWS_H",
+  "windows_x64": "NOT_RUN",
+  "linux_x64_arm64": "NOT_RUN",
+  "workflow": "PREPARED_NOT_ACTIVATED_NOT_RUN",
+  "original_source_hashes": "93_PASS",
+  "full_check_clippy": "PASS_AT_EARLIER_MODEL_DISCOVERY_CHECKPOINT_RENEW_BEFORE_FINAL_DELIVERY",
+  "final_ui_security_data_performance_gates": "INCOMPLETE",
+  "release_binaries": {
+    "aarch64-apple-darwin": {
+      "coded": {
+        "path": "test-data/releases/aarch64-apple-darwin/coded",
+        "architecture": "arm64",
+        "sha256": "903485e1576c390ccae52787542e1acbd335897a3bc34f6d14dd2f910c11cb45"
+      },
+      "coded-desktop": {
+        "path": "test-data/releases/aarch64-apple-darwin/coded-desktop",
+        "architecture": "arm64",
+        "sha256": "9e8ef4cf850f924c0be41473fa6df942e883002803061af07e5f34432741f1aa"
+      }
+    },
+    "x86_64-apple-darwin": {
+      "coded": {
+        "path": "test-data/releases/x86_64-apple-darwin/coded",
+        "architecture": "x64",
+        "sha256": "daad4161e8b3039d6864f718c3ba5694f12fa45d9e609aab5960fcf1753f9888"
+      },
+      "coded-desktop": {
+        "path": "test-data/releases/x86_64-apple-darwin/coded-desktop",
+        "architecture": "x64",
+        "sha256": "d8c3e0a88ebab0bc4c2e74319ff752f7ba4a52ead718c657a01c62d82f45e348"
+      }
+    }
+  },
+  "tui_arm64": {
+    "platform": "Darwin arm64",
+    "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/target/release/coded",
+    "binary_sha256": "c03f062159c01172702c1ae24f76db8f218303019e9cc98fea35575f47e216a6",
+    "wide": [
+      120,
+      36
+    ],
+    "narrow": [
+      78,
+      24
+    ],
+    "checks": {
+      "startup": "PASS",
+      "dashboard": "PASS",
+      "live_model_discovery_picker": "PASS",
+      "real_http_stream": "PASS",
+      "tool_permission_allow": "PASS",
+      "stream_cancel": "PASS",
+      "autosave": "PASS",
+      "clear_resume": "PASS",
+      "help_overlay": "PASS",
+      "mode_switch": "PASS",
+      "theme_persistence": "PASS",
+      "word_delete": "PASS",
+      "kernel_resize": "PASS",
+      "ctrl_c_exit": "PASS",
+      "terminal_attributes_restored": "PASS",
+      "SIGTERM_terminal_restoration": "PASS",
+      "original_normal_screen_buffer": "PASS"
+    },
+    "exit_codes": {
+      "normal": 0,
+      "SIGTERM": 130
+    }
+  },
+  "tui_x64": {
+    "platform": "Darwin arm64",
+    "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/releases/x86_64-apple-darwin/coded",
+    "binary_sha256": "daad4161e8b3039d6864f718c3ba5694f12fa45d9e609aab5960fcf1753f9888",
+    "wide": [
+      120,
+      36
+    ],
+    "narrow": [
+      78,
+      24
+    ],
+    "checks": {
+      "startup": "PASS",
+      "dashboard": "PASS",
+      "live_model_discovery_picker": "PASS",
+      "real_http_stream": "PASS",
+      "tool_permission_allow": "PASS",
+      "stream_cancel": "PASS",
+      "autosave": "PASS",
+      "clear_resume": "PASS",
+      "help_overlay": "PASS",
+      "mode_switch": "PASS",
+      "theme_persistence": "PASS",
+      "word_delete": "PASS",
+      "kernel_resize": "PASS",
+      "ctrl_c_exit": "PASS",
+      "terminal_attributes_restored": "PASS",
+      "SIGTERM_terminal_restoration": "PASS",
+      "original_normal_screen_buffer": "PASS"
+    },
+    "exit_codes": {
+      "normal": 0,
+      "SIGTERM": 130
+    }
+  }
+}

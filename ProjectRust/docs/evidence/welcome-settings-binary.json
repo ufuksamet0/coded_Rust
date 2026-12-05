@@ -1,0 +1,26 @@
+{
+  "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/target/x86_64-apple-darwin/release/coded-desktop",
+  "sha256_before_local_test_signing": "a552b37ee7b3b49c9ba383d04963836c00654bcba2ebcc8dec806a9d7a3da3a8",
+  "bundle": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/Coded Welcome Settings.app",
+  "home": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/test-data/welcome-settings-home",
+  "runtime": "PASS_SCOPED",
+  "platform": "macOS x64 under Rosetta on arm64",
+  "startup_accessibility": "Initial background AX requests timed out; foreground activation through Finder recovered without code changes",
+  "checks": {
+    "welcome_settings_ctrl_comma": "PASS",
+    "welcome_settings_cmd_comma": "PASS",
+    "escape_closes_modal": "PASS",
+    "appearance_light_updates_welcome": "PASS_OBSERVED_SCREENSHOT",
+    "unknown_global_fields_preserved": "PASS",
+    "global_config_mode_0600": "PASS",
+    "cold_restart_restores_light": "PASS_OBSERVED_SCREENSHOT",
+    "cmd_q_process_exits": "PASS_AUTHORITATIVE_PROCESS_CHECK"
+  },
+  "limitations": [
+    "Initial modal AX children were absent until pointer interaction; full accessibility/focus gate remains open.",
+    "Window geometry persistence via Cmd+Q requires a separate resize/restart check.",
+    "Full workspace release tests after this delta failed compilation from ENOSPC; 11 current compatibility tests passed; prior 59-test results are historical."
+  ],
+  "signed_test_binary_sha256": "cbedf1f4ec36d6de047d575fe15c66171365a33fabbc9220ecea1863e4ab3de3",
+  "goal_complete": false
+}

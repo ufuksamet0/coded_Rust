@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "actions": {
+    "checkout": {
+      "version": "v7.0.1",
+      "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    "upload-artifact": {
+      "version": "v7.0.2",
+      "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+    }
+  },
+  "linuxdeploy": {
+    "x64": {
+      "asset_id": 817816807,
+      "url": "https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage",
+      "digest": "sha256:36afdc02a991409fc418c110ecc23b1d0e89b792b437551d64a165c585efb0a1",
+      "updated_at": "2026-12-01T14:38:56Z"
+    },
+    "arm64": {
+      "asset_id": 817815609,
+      "url": "https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-aarch64.AppImage",
+      "digest": "sha256:25703f02796c400e02126d3caa844048f6bc9701e38a723e3f2644346ecec287",
+      "updated_at": "2026-12-01T14:38:35Z"
+    }
+  },
+  "nsis": {
+    "version": "3.13",
+    "source": "https://nsis.sourceforge.io/Docs/AppendixF.html#v3.13",
+    "chocolatey_version": "3.13.0",
+    "chocolatey_source": "https://community.chocolatey.org/packages/nsis/3.13.0"
+  }
+}

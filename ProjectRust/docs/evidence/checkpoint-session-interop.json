@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "goal_complete": false,
+  "production_code_changes_this_checkpoint": false,
+  "default_tests": {
+    "passed": 66,
+    "log": "session-interop-default-tests-final.log"
+  },
+  "all_features_tests": {
+    "passed": 67,
+    "log": "session-interop-all-features-tests.log"
+  },
+  "interop": {
+    "passed": 20,
+    "result": "PASS",
+    "report": "session-cross-process.json",
+    "scope": "store methods in actual separate sequential original/Rust processes; isolated data"
+  },
+  "recovery": {
+    "passed": 2,
+    "source": "crates/coded-core/tests/session_recovery.rs",
+    "cases": [
+      "partial serialization before persist",
+      "replacement against nonempty directory"
+    ],
+    "verified": [
+      "previous target preserved",
+      "temporary file cleaned",
+      "subsequent save succeeds"
+    ],
+    "not_covered": [
+      "power loss",
+      "actual disk-full durability"
+    ]
+  },
+  "check": {
+    "result": "PASS",
+    "log": "session-interop-check.log",
+    "scope": "host all targets/all features"
+  },
+  "clippy": {
+    "result": "PASS",
+    "log": "session-interop-clippy-final.log",
+    "warnings": "denied"
+  },
+  "fmt": "PASS",
+  "python_syntax": "PASS",
+  "development_bridge_build": {
+    "result": "PASS",
+    "log": "session-bridge-build.log"
+  },
+  "original_preservation": {
+    "files": 93,
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "source_sha256": {
+    "crates/coded-core/src/session.rs": "e3eb96ea590808a09c8eaa420104148729946841dce0f21bf115c85b27aaf3cc",
+    "crates/coded-core/examples/session_bridge.rs": "ba6c5951147d44a275281c04a5f0587fa92f362f5eef1f49dbae6bff26726171",
+    "crates/coded-core/tests/session_recovery.rs": "cbb6a5123b8fae481d7862a3333b6c8237422b8136d57656904d9a9e431ff9c0",
+    "scripts/original-session-bridge.ts": "4e3be228d4f41b6a9b40e5bc195640a27d9d265453366dc95606dc2e59170cf6",
+    "scripts/verify_session_interop.py": "340843f04996d483ce912cb602c509212dabc276e512baacad0d109f9309affd"
+  },
+  "production_binaries_sha256": {
+    "target/debug/coded": "fc7d62c8888c240472b708c3a715dce63140fdaa280dac2bc41cf5c97ec7273b",
+    "target/debug/coded-desktop": "089537c63fecedc780c92a7b0bdf4f134b0f859b0f6a923a48046559347597d4"
+  },
+  "remaining": [
+    "frontend resume execution",
+    "native startup obstruction and complete early UI gate",
+    "ancestor symlink races and schema edge cases",
+    "complete TUI/native workflows and visuals",
+    "security and comparable performance",
+    "platform/package/license verification"
+  ],
+  "live_owned_handles": "none after test/bridge completion; inspected ps"
+}

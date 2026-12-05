@@ -6,6 +6,7 @@ export interface ProviderSetup {
   apiKey?: string;
   baseURL?: string;
   type?: 'openai' | 'anthropic' | 'google';
+  enabled?: boolean;
 }
 
 export function globalConfigPath(): string {
@@ -48,7 +49,23 @@ export function saveProvider(providerId: string, setup: ProviderSetup): string {
     ...(setup.apiKey ? { apiKey: setup.apiKey } : {}),
     ...(setup.baseURL ? { baseURL: setup.baseURL } : {}),
     ...(setup.type ? { type: setup.type } : {}),
+    ...(setup.enabled !== undefined ? { enabled: setup.enabled } : {}),
   };
+  config.providers = providers;
+  return writeGlobalConfig(config);
+}
+
+/**
+ * Remove the stored key and mark the provider as disabled. The `enabled: false`
+ * flag also wins over a key that is supplied through the environment.
+ */
+export function disconnectProvider(providerId: string): string {
+  const config = readGlobalConfig();
+  const providers = (config.providers as Record<string, Record<string, unknown>> | undefined) ?? {};
+  const existing = providers[providerId] ?? {};
+  const next: Record<string, unknown> = { ...existing, enabled: false };
+  delete next.apiKey;
+  providers[providerId] = next;
   config.providers = providers;
   return writeGlobalConfig(config);
 }

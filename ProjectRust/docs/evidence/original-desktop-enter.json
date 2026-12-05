@@ -1,0 +1,73 @@
+{
+  "source": "packages/desktop/src/renderer/components/InputArea.tsx",
+  "sha256": "21cd5118063090872a545cba8c7fd288b2aacbe69db052179f6a2cba2b163227",
+  "scope": "Original handler actions only; browser default Shift+Enter insertion is separately exercised in real egui tests.",
+  "cases": [
+    {
+      "modifiers": {},
+      "actions": [
+        {
+          "type": "preventDefault"
+        },
+        {
+          "type": "submit",
+          "value": "abİ😀cd"
+        }
+      ]
+    },
+    {
+      "modifiers": {
+        "shiftKey": true
+      },
+      "actions": []
+    },
+    {
+      "modifiers": {
+        "ctrlKey": true
+      },
+      "actions": [
+        {
+          "type": "change",
+          "value": "abİ😀cd\n"
+        }
+      ]
+    },
+    {
+      "modifiers": {
+        "metaKey": true
+      },
+      "actions": [
+        {
+          "type": "change",
+          "value": "abİ😀cd\n"
+        }
+      ]
+    },
+    {
+      "modifiers": {
+        "shiftKey": true,
+        "ctrlKey": true
+      },
+      "actions": [
+        {
+          "type": "change",
+          "value": "abİ😀cd\n"
+        }
+      ]
+    },
+    {
+      "modifiers": {
+        "altKey": true
+      },
+      "actions": [
+        {
+          "type": "preventDefault"
+        },
+        {
+          "type": "submit",
+          "value": "abİ😀cd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "platform": "macOS arm64",
+  "build": "cargo build -p coded-desktop --features capture",
+  "bundle": "isolated Coded Models.app",
+  "checks": {
+    "workspace_recent_open": "PASS",
+    "dynamic_HTTP_model_in_picker": "PASS",
+    "query_filter": "PASS",
+    "select_updates_model_and_returns_composer_focus": "PASS",
+    "selected_model_local_HTTP_chat": "PASS",
+    "session_metadata_model": "PASS"
+  },
+  "selected_model": "openrouter/fixture/live-model",
+  "saved_messages": 2,
+  "scope": "Controlled loopback provider only; actual request-body model assertion remains separate from this UI observation",
+  "complete_native_ui_gate": "NOT_PASSED"
+}

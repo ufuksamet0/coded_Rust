@@ -1,0 +1,133 @@
+{
+  "rust-tui-pty.json": {
+    "platform": "Darwin arm64",
+    "binary": "/Users/ufuksamet/Desktop/coded_main/ProjectRust/target/debug/coded",
+    "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+    "wide": [
+      120,
+      36
+    ],
+    "narrow": [
+      78,
+      24
+    ],
+    "palette_narrow": [
+      73,
+      24
+    ],
+    "SIGTERM_size": [
+      73,
+      24
+    ],
+    "checks": {
+      "startup": "PASS",
+      "dashboard": "PASS",
+      "live_model_discovery_picker": "PASS",
+      "real_http_stream": "PASS",
+      "tool_permission_allow": "PASS",
+      "stream_cancel": "PASS",
+      "autosave": "PASS",
+      "clear_resume": "PASS",
+      "help_overlay": "PASS",
+      "live_measured_token_rate": "PASS",
+      "compact_usage_status": "PASS",
+      "empty_usage_notice": "PASS",
+      "configured_context_budget": "PASS",
+      "cumulative_usage_summary": "PASS",
+      "per_turn_usage_sparkline": "PASS",
+      "rich_markdown_blocks": "PASS",
+      "syntax_keyword_ansi_color": "PASS",
+      "markdown_transcript_scrolling": "PASS",
+      "adaptive_command_palette": "PASS",
+      "zero_result_palette": "PASS",
+      "file_preview_ten_lines": "PASS",
+      "file_preview_selection": "PASS",
+      "file_eighth_candidate_visible": "PASS",
+      "file_completion_without_submit": "PASS",
+      "palette_argument_width_threshold": "PASS",
+      "Turkish_command_keyword": "PASS",
+      "fuzzy_command_execution": "PASS",
+      "recent_command_order": "PASS",
+      "completion_selection_visible_after_sixth_row": "PASS",
+      "mode_switch": "PASS",
+      "theme_persistence": "PASS",
+      "word_delete": "PASS",
+      "kernel_resize": "PASS",
+      "ctrl_c_exit": "PASS",
+      "terminal_attributes_restored": "PASS",
+      "SIGTERM_terminal_restoration": "PASS",
+      "original_normal_screen_buffer": "PASS"
+    },
+    "exit_codes": {
+      "normal": 0,
+      "SIGTERM": 130
+    }
+  },
+  "permission-pty.json": {
+    "platform": "Darwin arm64",
+    "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+    "checks": {
+      "diff_request_is_pending": "PASS",
+      "diff_arrows_and_page_window": "PASS",
+      "expanded_diff_restarts_at_first_row": "PASS",
+      "failed_editor_returns_to_raw_prompt": "PASS",
+      "VISUAL_editor_receives_actual_diff": "PASS",
+      "editor_runs_in_canonical_terminal": "PASS",
+      "review_temp_private_and_removed": "PASS",
+      "editor_does_not_apply_or_approve_changes": "PASS",
+      "normal_enter_allows_original_action": "PASS",
+      "dangerous_single_y_does_not_allow": "PASS",
+      "dangerous_always_shortcut_does_not_allow": "PASS",
+      "dangerous_ctrl_e_reviews_JSON": "PASS",
+      "dangerous_ctrl_c_denies": "PASS",
+      "new_request_resets_diff_expansion": "PASS",
+      "typed_confirmation_runs_only_isolated_action": "PASS",
+      "session_always_approval": "PASS",
+      "session_approval_reused": "PASS",
+      "short_terminal_keeps_approval_controls": "PASS",
+      "escape_denies_write": "PASS",
+      "terminal_restored": "PASS"
+    },
+    "exit_code": 0,
+    "scope": "real isolated PTY, loopback SSE, core tools and test-only editor; no production user data or user terminal"
+  },
+  "transcript-pty.json": {
+    "platform": "Darwin arm64",
+    "binary_sha256": "2c81a82ba3ff236771a8399d947fa19a2627a0256640b0f60c9ea5d27511c235",
+    "checks": {
+      "notice_keeps_chronological_position": "PASS",
+      "user_and_assistant_local_clock": "PASS",
+      "rounded_user_card": "PASS",
+      "tool_summary_stats_and_duration": "PASS",
+      "compact_tool_output_hides_later_lines": "PASS",
+      "alt_d_expands_actual_output": "PASS",
+      "slash_verbose_collapses_output": "PASS",
+      "error_tool_keeps_command_header": "PASS",
+      "running_tool_has_animated_bar_and_frame": "PASS",
+      "write_card_uses_numbered_diff": "PASS",
+      "session_saves_real_tool_metadata": "PASS",
+      "compact_preserves_visible_history": "PASS",
+      "clear_removes_previous_cards": "PASS",
+      "resume_restores_tool_diff_stats_and_summary": "PASS",
+      "theme_reload_retains_timeline_and_notices": "PASS",
+      "item_window_selects_latest_pair": "PASS",
+      "page_up_skips_three_items": "PASS",
+      "ctrl_down_returns_latest_items": "PASS",
+      "ctrl_up_uses_item_scroll": "PASS",
+      "scroll_reaches_banner": "PASS",
+      "overscroll_matches_empty_source_window": "PASS",
+      "resize_resets_item_scroll": "PASS",
+      "slash_notice_preserves_scroll": "PASS",
+      "new_prompt_resets_item_scroll": "PASS",
+      "multiline_height_independent_of_cursor": "PASS",
+      "input_footer_visible": "PASS",
+      "long_input_keeps_caret_in_view": "PASS",
+      "sidebar_uses_source_36_columns": "PASS",
+      "modal_hides_sidebar_and_composer": "PASS",
+      "short_completion_keeps_input_visible": "PASS",
+      "terminal_restored": "PASS"
+    },
+    "exit_code": 0,
+    "scope": "real isolated PTY, loopback provider and real core file/shell/session operations; no production user data"
+  }
+}

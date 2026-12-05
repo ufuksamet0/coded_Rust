@@ -1,0 +1,24 @@
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Coded v0.1.0  ● fixture/test · build                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭ Sohbet ──────────────────────────────────────────────────────────────────────╮
+│↑ 9 önceki mesaj · PgUp                                                       │
+│                                                                              │
+│◈ Coded 04:35                                                                 │
+│Streaming fixture: Merhaba İstanbul 😀. This response came through real local │
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ◈ Komutlar 15 sonuç                                                     tümü │
+│                                                                              │
+│ ❯ /model     [provider/model]  Modeli değiştir                               │
+│   /usage                       Bu oturumun token kullanımını göster          │
+│   /clear                       Sohbeti ve ekranı temizle                     │
+│   /theme     [dark|light]      Renk temasını değiştir                        │
+│                                                                              │
+│ ↑↓ gez · ⇥ tamamla · ⏎ çalıştır                                    1/15 · ↑↓ │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭ › Mesaj ─────────────────────────────────────────────────────────────────────╮
+│/                                                                             │
+│/ komutlar · @ dosya · ctrl+j satır                                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+● Hazır │ workspace │ build │ ctx 140/128k ▱▱▱▱▱▱ │ /help
