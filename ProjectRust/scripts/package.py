@@ -12,6 +12,7 @@ import struct
 import subprocess
 import tempfile
 from collect_licenses import collect
+from check_release import checksum_path, release_hashes
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGETS = {
@@ -133,5 +134,8 @@ def main():
     # CLI is a separate artifact, preserving its standalone installation model.
     cli=output/('coded-'+release+'-'+system+'-'+arch+extension);executable(source/('coded'+extension),cli)
     manifest={'target':args.target,'arch':arch,'version':release,'profile':args.profile,'build_performed':not args.skip_build,'build_profile_provenance':'built by this invocation' if not args.skip_build else 'caller-supplied binaries; consult build evidence','format':kind,'artifact':artifact.name,'artifact_sha256':sha(artifact),'artifact_bytes':artifact.stat().st_size,'cli':cli.name,'cli_sha256':sha(cli),'desktop_binary_sha256':sha(source/('coded-desktop'+extension)),'dependency_notice_count':notice_count,**extra}
-    (output/(stem+'.json')).write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps(manifest,indent=2))
+    manifest_path=output/(stem+'.json')
+    manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+    checksum_path(manifest_path).write_bytes(release_hashes(manifest_path).encode('ascii'))
+    print(json.dumps(manifest,indent=2))
 if __name__=='__main__': main()
