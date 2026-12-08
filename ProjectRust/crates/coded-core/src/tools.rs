@@ -422,6 +422,18 @@ fn file_matches(
     while let Some(rest) = pattern.strip_prefix("./") {
         pattern = rest;
     }
+    // Keep the native path in the separate, validated `path` argument.
+    // In a Windows glob, a backslash is an escape, not a directory separator.
+    #[cfg(windows)]
+    if matches!(
+        Path::new(pattern).components().next(),
+        Some(std::path::Component::Prefix(_) | std::path::Component::RootDir)
+    ) {
+        return Err(CodedError::new(
+            ErrorCode::Permission,
+            "Use a relative glob pattern with forward slashes; set the directory using path.",
+        ));
+    }
     let normalized = crate::glob_pattern::normalize_slashes(pattern);
     let pattern = normalized.as_str();
     if pattern.ends_with('/') {
