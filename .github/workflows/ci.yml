@@ -1,0 +1,105 @@
+name: Coded Rust CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  merge_group:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coded-rust-ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native:
+    name: Native (${{ matrix.target }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { runner: ubuntu-24.04, target: x86_64-unknown-linux-gnu, family: linux, suffix: '' }
+          - { runner: windows-2025, target: x86_64-pc-windows-msvc, family: windows, suffix: '.exe' }
+          - { runner: macos-15-intel, target: x86_64-apple-darwin, family: macos, suffix: '' }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+        working-directory: ProjectRust
+    env:
+      CARGO_TERM_COLOR: never
+      CARGO_BUILD_JOBS: '2'
+      PYTHON: ${{ matrix.family == 'windows' && 'python' || 'python3' }}
+      TARGET: ${{ matrix.target }}
+      SUFFIX: ${{ matrix.suffix }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Prepare evidence
+        run: mkdir -p ci-evidence test-data
+      - name: Linux native prerequisites
+        if: matrix.family == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential cmake pkg-config libgtk-3-dev libxkbcommon-dev libx11-dev libxi-dev libxrandr-dev libxcursor-dev libxinerama-dev libgl1-mesa-dev libegl1-mesa-dev libgl1-mesa-dri libwayland-dev libfontconfig1-dev xvfb xauth
+      - name: Ensure native Rust toolchain
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+          rustup target add "$TARGET" --toolchain stable
+          rustc --version --verbose | tee ci-evidence/rustc.txt
+          grep -Fx "host: $TARGET" ci-evidence/rustc.txt
+      - name: Check format
+        run: cargo fmt --all -- --check
+      - name: Lint workspace and feature configurations
+        run: |
+          cargo clippy --locked --workspace --all-targets --target "$TARGET" -- -D warnings
+          cargo clippy --locked --workspace --all-targets --all-features --target "$TARGET" -- -D warnings
+      - name: Test workspace, binaries, fixtures, and doctests
+        run: cargo test --locked --workspace --all-features --target "$TARGET" | tee ci-evidence/workspace-tests.txt
+      - name: Build release and check CLI entry points
+        run: |
+          cargo build --locked --workspace --release --target "$TARGET"
+          cargo test --locked --release -p coded-cli --test cli_process --target "$TARGET" | tee ci-evidence/release-cli-process.txt
+          "target/$TARGET/release/coded$SUFFIX" --version | tee ci-evidence/cli-version.txt
+          "target/$TARGET/release/coded$SUFFIX" --help > ci-evidence/cli-help.txt
+          test -s ci-evidence/cli-help.txt
+      - name: Exercise interactive terminal in a native Unix PTY
+        if: matrix.family != 'windows'
+        run: |
+          "$PYTHON" scripts/verify_tui_pty.py --binary "target/$TARGET/release/coded"
+          cp docs/evidence/rust-tui-pty.json ci-evidence/
+      - name: Build capture-enabled desktop smoke binary
+        run: cargo build --locked -p coded-desktop --release --features capture --target "$TARGET"
+      - name: Capture Linux GUI under Xvfb
+        if: matrix.family == 'linux'
+        run: LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a "$PYTHON" scripts/smoke_gui.py --binary "target/$TARGET/release/coded-desktop" --output "ci-evidence/gui.png"
+      - name: Capture native macOS or Windows GUI
+        if: matrix.family != 'linux'
+        run: '"$PYTHON" scripts/smoke_gui.py --binary "target/$TARGET/release/coded-desktop$SUFFIX" --output "ci-evidence/gui.png"'
+      - name: Upload test evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: coded-rust-ci-${{ matrix.target }}
+          path: ProjectRust/ci-evidence/
+          if-no-files-found: warn
+          retention-days: 14
+
+  gate:
+    name: Coded Rust required checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    needs: native
+    if: ${{ always() }}
+    env:
+      NATIVE_RESULT: ${{ needs.native.result }}
+    steps:
+      - name: Require every native job to pass
+        run: |
+          printf 'Native matrix result: %s\n' "$NATIVE_RESULT"
+          test "$NATIVE_RESULT" = success
