@@ -1,10 +1,14 @@
 #![allow(clippy::expect_used)]
+#[cfg(unix)]
+use coded_core::shell;
 use coded_core::{
-    config, shell,
+    config,
     tools::{ToolRegistry, apply_edit},
 };
 use serde_json::json;
-use std::{fs, path::Path, time::Duration};
+#[cfg(unix)]
+use std::time::Duration;
+use std::{fs, path::Path};
 use tokio_util::sync::CancellationToken;
 
 fn registry() -> ToolRegistry {
