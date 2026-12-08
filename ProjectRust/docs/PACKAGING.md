@@ -168,3 +168,19 @@ verifies the installed acknowledgement asset and exported text hashes against
 packaging/licenses/two-face-0.5.3+bat-0.27.0/sources.json. CLI also uses
 unicode-normalization 0.1.26 for Ink-compatible NFC wrapping. These collections
 do not close native-library, macOS dispatch, installer or runtime gates.
+
+## Candidate checksum verification
+
+Each packaging invocation also emits a per-target `Coded-<version>-<os>-<arch>.sha256`
+file covering the installer, standalone CLI, manifest, and both notice files.
+Keep these together in a target-specific directory. Before any distribution,
+verify the candidate with the same SemVer tag as its release:
+
+```sh
+python3 scripts/check_release.py dist/Coded-0.1.0-linux-x64.json --expected-tag v0.1.0
+```
+
+A checksum verifies integrity, not who published the files. Distribute the
+expected checksums through a trusted channel. macOS Developer ID/notarization,
+Windows signer verification, and Linux bundled native-license review are
+independent release gates; an unsigned local artifact is not a public release.
