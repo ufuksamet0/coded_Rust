@@ -12,6 +12,7 @@ import struct
 import subprocess
 import tempfile
 from collect_licenses import collect
+from check_release import checksum_path, numeric_version, release_hashes, require_version
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGETS = {
@@ -50,6 +51,7 @@ def executable(source,destination):
     shutil.copy2(source,destination);destination.chmod(0o755)
 def macos(args,source,output,stem,release):
     if platform.system()!='Darwin': raise RuntimeError('DMG creation requires macOS hdiutil/codesign')
+    native_version=numeric_version(release)
     with tempfile.TemporaryDirectory(prefix='.coded-dmg-',dir=output) as temporary:
         staging=Path(temporary);app=staging/'Coded.app';contents=app/'Contents'
         (contents/'MacOS').mkdir(parents=True);(contents/'Resources').mkdir()
@@ -57,7 +59,7 @@ def macos(args,source,output,stem,release):
         shutil.copy2(ROOT/'assets/icon.icns',contents/'Resources/icon.icns')
         shutil.copy2(ROOT/'LICENSE',contents/'Resources/LICENSE.txt')
         shutil.copy2(output/'THIRD_PARTY_NOTICES.txt',contents/'Resources/THIRD_PARTY_NOTICES.txt')
-        info={'CFBundleIdentifier':args.bundle_id,'CFBundleName':'Coded','CFBundleDisplayName':'Coded','CFBundleExecutable':'coded-desktop','CFBundleVersion':release,'CFBundleShortVersionString':release,'CFBundlePackageType':'APPL','CFBundleIconFile':'icon.icns','LSApplicationCategoryType':'public.app-category.developer-tools','NSHighResolutionCapable':True,'NSHumanReadableCopyright':'Copyright © 2024 Coded Contributors'}
+        info={'CFBundleIdentifier':args.bundle_id,'CFBundleName':'Coded','CFBundleDisplayName':'Coded','CFBundleExecutable':'coded-desktop','CFBundleVersion':native_version,'CFBundleShortVersionString':native_version,'CFBundlePackageType':'APPL','CFBundleIconFile':'icon.icns','LSApplicationCategoryType':'public.app-category.developer-tools','NSHighResolutionCapable':True,'NSHumanReadableCopyright':'Copyright © 2024 Coded Contributors'}
         # An explicitly requested test variant gets isolated data before signing.
         if args.test_home: info['LSEnvironment']={'CODED_HOME':str(args.test_home.resolve())}
         (contents/'Info.plist').write_bytes(plistlib.dumps(info))
@@ -76,14 +78,18 @@ def windows(args,source,output,stem,release,arch):
         if candidate.exists(): compiler=str(candidate)
     if not compiler: raise RuntimeError('NSIS makensis is required to generate the installer')
     destination=output/(stem+'.exe');prefix='/D' if os.name=='nt' else '-D'
-    numeric_version=release.split('-',1)[0].split('+',1)[0]+'.0'
-    definitions={'BINARY_DIR':source,'ASSETS_DIR':ROOT/'assets','LICENSE_FILE':ROOT/'LICENSE','OUTFILE':destination,'VERSION':release,'VERSION_NUMERIC':numeric_version,'ARCH':arch,'NOTICES_FILE':output/'THIRD_PARTY_NOTICES.txt'}
+    product_version=numeric_version(release)+'.0'
+    definitions={'BINARY_DIR':source,'ASSETS_DIR':ROOT/'assets','LICENSE_FILE':ROOT/'LICENSE','OUTFILE':destination,'VERSION':release,'VERSION_NUMERIC':product_version,'ARCH':arch,'NOTICES_FILE':output/'THIRD_PARTY_NOTICES.txt'}
     run([compiler]+[prefix+key+'='+str(value) for key,value in definitions.items()]+[ROOT/'packaging/windows/coded.nsi'])
     return destination,{'signing':'UNSIGNED','install_scope':'current user','installer_runtime':'NOT_RUN'}
 def linux(args,source,output,stem,release):
     if platform.system()!='Linux': raise RuntimeError('AppImage dependency bundling must run on Linux')
     deploy=args.linuxdeploy or shutil.which('linuxdeploy')
     if not deploy: raise RuntimeError('Provide --linuxdeploy with the official architecture-matched linuxdeploy tool')
+    # Resolve before run() changes cwd to the AppImage staging directory.
+    deploy=Path(deploy).resolve(strict=True)
+    if not deploy.is_file() or not os.access(deploy,os.X_OK):
+        raise RuntimeError('linuxdeploy must be an executable file: '+str(deploy))
     with tempfile.TemporaryDirectory(prefix='.coded-appimage-',dir=output) as temporary:
         staging=Path(temporary);appdir=staging/'Coded.AppDir';(appdir/'usr/bin').mkdir(parents=True)
         executable(source/'coded-desktop',appdir/'usr/bin/coded-desktop')
@@ -101,7 +107,9 @@ def linux(args,source,output,stem,release):
         return destination,{'linuxdeploy_sha256':sha(deploy),'runtime':'NOT_RUN','native_dependency_license_review':'REQUIRED_BEFORE_PUBLICATION'}
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--target',required=True,choices=TARGETS)
+    parser.add_argument('--target',choices=TARGETS)
+    parser.add_argument('--verify-version-only',action='store_true',help='Validate the Cargo version/tag without building or packaging')
+    parser.add_argument('--expected-tag',help='Require v<exact Cargo SemVer>')
     parser.add_argument('--profile',choices=['release','dev'],default='release')
     parser.add_argument('--skip-build',action='store_true')
     parser.add_argument('--binary-dir',type=Path)
@@ -110,7 +118,12 @@ def main():
     parser.add_argument('--test-home',type=Path,help='Explicit isolated local verification variant; not a distributable default')
     parser.add_argument('--sign-identity',help='Explicit signing identity; never selected automatically')
     parser.add_argument('--makensis');parser.add_argument('--linuxdeploy')
-    args=parser.parse_args();system,arch,kind=TARGETS[args.target]
+    args=parser.parse_args()
+    if args.verify_version_only:
+        print(require_version(version(),args.expected_tag));return
+    if args.target is None: parser.error('--target is required when packaging')
+    release=require_version(version(),args.expected_tag)
+    system,arch,kind=TARGETS[args.target]
     if system!='macos' and (args.test_home or args.sign_identity or args.bundle_id!='dev.coded.app'):
         parser.error('--test-home, --sign-identity and --bundle-id are macOS bundle options')
     output=args.output_dir.resolve();output.relative_to(ROOT);output.mkdir(parents=True,exist_ok=True)
@@ -125,7 +138,7 @@ def main():
         if actual!=arch: raise ValueError('Refusing to label '+actual+' binary as '+args.target)
     notice_count=collect(args.target,output/'THIRD_PARTY_NOTICES.txt')
     shutil.copy2(ROOT/'LICENSE',output/'LICENSE.txt')
-    release=version();stem='Coded-'+release+'-'+system+'-'+arch
+    stem='Coded-'+release+'-'+system+'-'+arch
     if args.test_home: stem+='-test'
     if system=='macos': artifact,extra=macos(args,source,output,stem,release)
     elif system=='windows': artifact,extra=windows(args,source,output,stem,release,arch)
@@ -133,5 +146,8 @@ def main():
     # CLI is a separate artifact, preserving its standalone installation model.
     cli=output/('coded-'+release+'-'+system+'-'+arch+extension);executable(source/('coded'+extension),cli)
     manifest={'target':args.target,'arch':arch,'version':release,'profile':args.profile,'build_performed':not args.skip_build,'build_profile_provenance':'built by this invocation' if not args.skip_build else 'caller-supplied binaries; consult build evidence','format':kind,'artifact':artifact.name,'artifact_sha256':sha(artifact),'artifact_bytes':artifact.stat().st_size,'cli':cli.name,'cli_sha256':sha(cli),'desktop_binary_sha256':sha(source/('coded-desktop'+extension)),'dependency_notice_count':notice_count,**extra}
-    (output/(stem+'.json')).write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps(manifest,indent=2))
+    manifest_path=output/(stem+'.json')
+    manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+    checksum_path(manifest_path).write_bytes(release_hashes(manifest_path).encode('ascii'))
+    print(json.dumps(manifest,indent=2))
 if __name__=='__main__': main()

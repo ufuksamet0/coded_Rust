@@ -6,6 +6,7 @@ import plistlib
 import subprocess
 import tempfile
 from package import binary_arch,sha,ROOT
+from check_release import numeric_version
 parser=argparse.ArgumentParser();parser.add_argument('manifest',type=Path);args=parser.parse_args();manifest=args.manifest.resolve();info=json.loads(manifest.read_text());artifact=manifest.parent/info['artifact']
 assert sha(artifact)==info['artifact_sha256'],'DMG changed since packaging'
 work=ROOT/'test-data';work.mkdir(exist_ok=True);installed=Path(tempfile.mkdtemp(prefix='installed-macos-',dir=work))/'Coded.app'
@@ -18,6 +19,8 @@ plist=plistlib.loads((installed/'Contents/Info.plist').read_bytes());binary=inst
 assert binary_arch(binary)==info['arch'],'Wrong package architecture'
 assert sha(binary)==info['app_binary_sha256'],'Installed executable differs from signed package stage'
 assert plist['CFBundleIdentifier']==info['bundle_id'],'Bundle identity changed'
+assert plist['CFBundleShortVersionString']==numeric_version(info['version']),'Bundle marketing version changed'
+assert plist['CFBundleVersion']==numeric_version(info['version']),'Bundle build version changed'
 assert (installed/'Contents/Resources/THIRD_PARTY_NOTICES.txt').stat().st_size>1000
 subprocess.run(['codesign','--verify','--deep','--strict',str(installed)],check=True)
 trust=subprocess.run(['spctl','--assess','--type','execute',str(installed)],stdout=subprocess.PIPE,stderr=subprocess.PIPE)

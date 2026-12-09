@@ -40,7 +40,8 @@ def repository_notices(package,base):
 def collect(target,output):
     metadata=json.loads(subprocess.check_output(['cargo','metadata','--locked','--format-version','1','--filter-platform',target],cwd=ROOT))
     packages={p['id']:p for p in metadata['packages']};nodes={n['id']:n for n in metadata['resolve']['nodes']}
-    pending=list(metadata['workspace_members']);selected=set()
+    workspace_members=set(metadata['workspace_members'])
+    pending=list(workspace_members);selected=set()
     while pending:
         identity=pending.pop()
         if identity in selected: continue
@@ -48,7 +49,9 @@ def collect(target,output):
         pending.extend(dep['pkg'] for dep in nodes[identity]['deps'] if any(k['kind'] in (None,'build') for k in dep['dep_kinds']))
     text=['Coded Rust third-party notices','Generated from Cargo.lock and actual dependency source license files.','Platform: '+target,'']
     missing=[];count=0
-    for p in sorted((packages[i] for i in selected if packages[i]['source']),key=lambda p:(p['name'],p['version'])):
+    # Cargo uses source=null for all path packages, not just first-party
+    # workspace members. Non-member vendored dependencies still need notices.
+    for p in sorted((packages[i] for i in selected-workspace_members),key=lambda p:(p['name'],p['version'])):
         base=Path(p['manifest_path']).parent.resolve();found=[]
         for file in base.rglob('*'):
             if not file.is_file():continue
@@ -61,7 +64,7 @@ def collect(target,output):
                 body=file.read_text(encoding='utf8')
             except (ValueError,UnicodeError,OSError):continue
             if body.strip():found.append((str(file.relative_to(base)),body))
-        if not found:found=repository_notices(p,base)
+        if not found and p['source']:found=repository_notices(p,base)
         if p['name']=='two-face':
             # Grammar dumps carry notices beyond the crate's MIT/Apache text.
             # Exported from the exact locked binary asset by syntax_assets.

@@ -18,10 +18,16 @@ fn cmd(root: &Path) -> Command {
         .env("CODED_HOME", root.join("home"))
         .env("PATH", std::env::var_os("PATH").unwrap_or_default())
         .env("NO_COLOR", "1")
+        .env("NO_PROXY", "127.0.0.1")
         .current_dir(root.join("work"))
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
         .stderr(Stdio::piped());
+    // Keep the Windows system directory available to native libraries.
+    #[cfg(windows)]
+    if let Some(system_root) = std::env::var_os("SystemRoot") {
+        command.env("SystemRoot", system_root);
+    }
     command
 }
 fn run(root: &Path, args: &[&str], input: Option<&str>) -> Output {
@@ -177,7 +183,9 @@ fn piped_ndjson_preserves_prompt_usage_and_stdout_framing() {
     );
     assert!(
         output.status.success(),
-        "{}",
+        "status={} stdout={} stderr={}",
+        output.status,
+        String::from_utf8_lossy(&output.stdout),
         String::from_utf8_lossy(&output.stderr)
     );
     assert!(output.stderr.is_empty());
@@ -215,7 +223,13 @@ fn print_text_and_missing_json_prompt_have_expected_streams() {
     let (url, _, server) = server(200, RESPONSE, false);
     config(root.path(), &url);
     let output = run(root.path(), &["-p", "hello"], None);
-    assert!(output.status.success());
+    assert!(
+        output.status.success(),
+        "status={} stdout={} stderr={}",
+        output.status,
+        String::from_utf8_lossy(&output.stdout),
+        String::from_utf8_lossy(&output.stderr)
+    );
     assert_eq!(String::from_utf8_lossy(&output.stdout), "Merhaba 😀\n");
     assert!(output.stderr.is_empty());
     server.join().expect("server");

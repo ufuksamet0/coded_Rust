@@ -71,6 +71,23 @@ impl PermissionEngine {
                 self.mode.name
             ));
         }
+        // Arbitrary shell programs inherit OS-user privileges; a broad setting
+        // must never stand in for approval of the exact command preview.
+        if category == PermissionCategory::Shell {
+            if self.mode.permissions.get(category) == PermissionPolicy::Deny {
+                return Authorization::Denied(format!(
+                    "{} mode does not allow shell actions.",
+                    self.mode.name
+                ));
+            }
+            return if interactive {
+                Authorization::NeedsApproval
+            } else {
+                Authorization::Denied(
+                    "Shell commands require an interactive, per-command approval.".into(),
+                )
+            };
+        }
         if matches(&self.rules.allow)
             || self
                 .mode
@@ -111,7 +128,9 @@ impl PermissionEngine {
         match answer {
             PermissionAnswer::Allow => Authorization::Allowed,
             PermissionAnswer::Always => {
-                self.session_allowed.insert(name.into());
+                if name != "run_command" {
+                    self.session_allowed.insert(name.into());
+                }
                 Authorization::Allowed
             }
             PermissionAnswer::Deny => Authorization::Denied("The user denied this action.".into()),

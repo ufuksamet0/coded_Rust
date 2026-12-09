@@ -19,5 +19,6 @@ pub mod sse;
 pub mod text;
 pub mod tools;
 pub mod types;
+mod workspace_files;
 
 pub use error::{CodedError, ErrorCode, Result};

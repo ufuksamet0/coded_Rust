@@ -290,7 +290,13 @@ async fn approval_runs_shell_and_returned_result_is_in_history() {
         .collect::<Vec<_>>()
         .await;
     answer.await.expect("answer task");
-    assert!(events.iter().any(|e|matches!(e,AgentEvent::ToolEnd{result,..} if result.content.contains("coded-ok") && result.is_error!=Some(true))));
+    assert!(events.iter().any(|e|matches!(
+        e,
+        AgentEvent::ToolEnd{result,..}
+        if result.content.contains("coded-ok") && result.is_error!=Some(true)
+            && result.metadata.as_ref().and_then(|m| m.get("permissionAudit"))
+                == Some(&json!({"category":"shell","risk":"os-shell","scope":"once","decision":"approved-once"}))
+    )));
 }
 
 #[tokio::test]

@@ -6,12 +6,10 @@ use crate::{
     providers::ToolSpec,
     shell, text,
     types::{JsonObject, ModeDefinition},
+    workspace_files::WorkspaceFiles,
 };
 use serde_json::{Value, json};
-use std::{
-    fs,
-    path::{Path, PathBuf},
-};
+use std::path::{Path, PathBuf};
 use tokio_util::sync::CancellationToken;
 
 #[derive(Debug, Clone)]
@@ -204,38 +202,6 @@ impl ToolRegistry {
     }
 }
 
-fn read_text(path: &Path) -> Result<String> {
-    let bytes = fs::read(path).map_err(|e| {
-        CodedError::caused_by(
-            ErrorCode::Tool,
-            format!("Could not read {}", path.display()),
-            e,
-        )
-    })?;
-    if text::is_probably_binary(&bytes) {
-        return Err(CodedError::tool(format!(
-            "File appears to be binary: {}",
-            path.display()
-        )));
-    }
-    Ok(String::from_utf8_lossy(&bytes).into_owned())
-}
-fn read_for_edit(path: &Path, display: &str) -> Result<String> {
-    let stat =
-        fs::metadata(path).map_err(|_| CodedError::tool(format!("File not found: {display}")))?;
-    if stat.is_dir() {
-        return Err(CodedError::tool(format!(
-            "{display} is a directory, not a file."
-        )));
-    }
-    if stat.len() > 2_000_000 {
-        return Err(CodedError::tool(format!(
-            "{display} is too large to edit ({} bytes).",
-            stat.len()
-        )));
-    }
-    read_text(path)
-}
 pub fn apply_edit(current: &str, old: &str, new: &str, replace_all: bool) -> Result<String> {
     if old.is_empty() {
         return Err(CodedError::tool("old_string must not be empty."));
@@ -299,11 +265,12 @@ fn preview(name: &str, input: &JsonObject, workspace: &Path) -> Result<ToolPrevi
         ),
         "write_file" | "edit_file" => {
             let display = string_arg(input, "path", None)?;
-            let absolute = paths::resolve_inside(workspace, display)?;
+            let files = WorkspaceFiles::open(workspace)?;
+            let path = files.path(display)?;
             let old = if name == "edit_file" {
-                Some(read_for_edit(&absolute, display)?)
+                Some(files.read_for_edit(&path, display)?)
             } else {
-                read_text(&absolute).ok()
+                files.read_text(&path, display, 2_000_000).ok()
             };
             let new = if name == "write_file" {
                 string_arg(input, "content", None)?.into()
@@ -326,14 +293,25 @@ fn preview(name: &str, input: &JsonObject, workspace: &Path) -> Result<ToolPrevi
         _ => name.into(),
     });
     if name == "run_command" {
-        let cwd = input.get("cwd").and_then(Value::as_str).unwrap_or(".");
-        if cwd != "." {
-            p.reason = Some(format!(
-                "in {}",
-                paths::relative_display(workspace, &paths::resolve_inside(workspace, cwd)?)
+        let command = string_arg(input, "command", None)?.trim();
+        if command.is_empty() || command.len() > 16 * 1024 || command.chars().any(char::is_control)
+        {
+            return Err(CodedError::tool(
+                "Use a non-empty, single-line shell command (at most 16 KiB).",
             ));
         }
-        p.warning = dangerous_warning(input.get("command").and_then(Value::as_str).unwrap_or(""));
+        let cwd = input
+            .get("cwd")
+            .and_then(Value::as_str)
+            .filter(|s| !s.is_empty())
+            .unwrap_or(".");
+        p.reason = Some(format!(
+            "in {}",
+            paths::relative_display(workspace, &paths::resolve_inside(workspace, cwd)?)
+        ));
+        p.warning = Some(dangerous_warning(command).unwrap_or_else(|| {
+            "This shell command runs with your OS permissions. Approval applies only to this request.".into()
+        }));
     }
     Ok(p)
 }
@@ -386,31 +364,29 @@ fn should_ignore(name: &str) -> bool {
     ]
     .contains(&name)
 }
-fn glob_ignore(entry: &walkdir::DirEntry) -> bool {
-    let name = entry.file_name().to_string_lossy();
-    if entry.depth() > 0
-        && ([
-            "node_modules",
-            ".git",
-            "dist",
-            "build",
-            "out",
-            ".next",
-            ".nuxt",
-            ".turbo",
-            ".venv",
-            "coverage",
-            "__pycache__",
-            "venv",
-            "target",
-        ]
-        .contains(&name.as_ref()))
+fn glob_ignore(name: &str, is_file: bool) -> bool {
+    if [
+        "node_modules",
+        ".git",
+        "dist",
+        "build",
+        "out",
+        ".next",
+        ".nuxt",
+        ".turbo",
+        ".venv",
+        "coverage",
+        "__pycache__",
+        "venv",
+        "target",
+    ]
+    .contains(&name)
     {
         return true;
     }
-    entry.file_type().is_file()
+    is_file
         && (name.ends_with(".lock")
-            || ["package-lock.json", "pnpm-lock.yaml", "yarn.lock"].contains(&name.as_ref()))
+            || ["package-lock.json", "pnpm-lock.yaml", "yarn.lock"].contains(&name))
 }
 fn file_matches(
     root: &Path,
@@ -421,6 +397,18 @@ fn file_matches(
     let mut pattern = pattern;
     while let Some(rest) = pattern.strip_prefix("./") {
         pattern = rest;
+    }
+    // Keep the native path in the separate, validated `path` argument.
+    // In a Windows glob, a backslash is an escape, not a directory separator.
+    #[cfg(windows)]
+    if matches!(
+        Path::new(pattern).components().next(),
+        Some(std::path::Component::Prefix(_) | std::path::Component::RootDir)
+    ) {
+        return Err(CodedError::new(
+            ErrorCode::Permission,
+            "Use a relative glob pattern with forward slashes; set the directory using path.",
+        ));
     }
     let normalized = crate::glob_pattern::normalize_slashes(pattern);
     let pattern = normalized.as_str();
@@ -469,29 +457,50 @@ fn file_matches(
     } else {
         search_pattern.split('/').count()
     };
+    let scoped = WorkspaceFiles::open(workspace)?;
+    let start = scoped.relative(&search_root)?;
     let mut matches = Vec::new();
-    for entry in walkdir::WalkDir::new(&search_root)
-        .max_depth(max_depth)
-        .follow_links(false)
-        .into_iter()
-        .filter_entry(|e| !glob_ignore(e))
-    {
+    let mut dirs = vec![(PathBuf::new(), 0_usize)];
+    let mut visited = 0_usize;
+    while let Some((dir, depth)) = dirs.pop() {
         if cancel.is_cancelled() {
             return Err(CodedError::new(ErrorCode::Aborted, "Aborted by the user."));
         }
-        let Ok(entry) = entry else {
+        let Ok(entries) = scoped.dir.read_dir(start.join(&dir)) else {
             continue;
         };
-        if !entry.file_type().is_file() {
-            continue;
-        }
-        let relative = paths::relative_display(&search_root, entry.path());
-        if matcher.is_match(&relative)? {
-            matches.push(if rebase {
-                format!("{prefix}{relative}")
-            } else {
-                relative
-            });
+        for entry in entries.filter_map(std::result::Result::ok) {
+            visited += 1;
+            if visited > 200_000 {
+                return Err(CodedError::tool(
+                    "The file search exceeded its workspace entry budget. Narrow the directory.",
+                ));
+            }
+            if visited.is_multiple_of(128) && cancel.is_cancelled() {
+                return Err(CodedError::new(ErrorCode::Aborted, "Aborted by the user."));
+            }
+            let Ok(kind) = entry.file_type() else {
+                continue;
+            };
+            let name = entry.file_name();
+            if glob_ignore(&name.to_string_lossy(), kind.is_file()) {
+                continue;
+            }
+            let relative = dir.join(name);
+            if kind.is_dir() && depth + 1 < max_depth.min(128) {
+                dirs.push((relative, depth + 1));
+            } else if kind.is_file() {
+                let relative = relative
+                    .to_string_lossy()
+                    .replace(std::path::MAIN_SEPARATOR, "/");
+                if matcher.is_match(&relative)? {
+                    matches.push(if rebase {
+                        format!("{prefix}{relative}")
+                    } else {
+                        relative
+                    });
+                }
+            }
         }
     }
     matches.sort_by(|a, b| a.encode_utf16().cmp(b.encode_utf16()));
@@ -510,8 +519,9 @@ fn run_fs(
     match name {
         "read_file" => {
             let display = string_arg(input, "path", None)?;
-            let absolute = paths::resolve_inside(workspace, display)?;
-            let stat = match fs::metadata(&absolute) {
+            let files = WorkspaceFiles::open(workspace)?;
+            let path = files.path(display)?;
+            let stat = match files.dir.metadata(&path) {
                 Ok(s) => s,
                 Err(_) => return Ok(ToolOutput::error(format!("File not found: {display}"))),
             };
@@ -526,7 +536,7 @@ fn run_fs(
                     stat.len()
                 )));
             }
-            let content = read_text(&absolute)?;
+            let content = files.read_text(&path, display, 2_000_000)?;
             let lines: Vec<&str> = content.split('\n').collect();
             let offset = number_arg(input, "offset", 1.0).floor().max(1.0) as usize;
             let limit = number_arg(input, "limit", 2000.0)
@@ -557,12 +567,20 @@ fn run_fs(
         }
         "list_dir" => {
             let display = string_arg(input, "path", Some("."))?;
-            let root = paths::resolve_inside(workspace, display)?;
+            let files = WorkspaceFiles::open(workspace)?;
+            let path = files.path(display)?;
+            let root = files.dir.open_dir(path).map_err(|e| {
+                CodedError::caused_by(
+                    ErrorCode::Tool,
+                    "Could not list the workspace directory.",
+                    e,
+                )
+            })?;
             let depth = number_arg(input, "depth", 2.0).floor().clamp(1.0, 3.0) as usize;
             let mut lines = vec![];
             let mut truncated = false;
             fn walk(
-                dir: &Path,
+                dir: &cap_std::fs::Dir,
                 prefix: &str,
                 level: usize,
                 depth: usize,
@@ -576,7 +594,7 @@ fn run_fs(
                 if cancel.is_cancelled() {
                     return Err(CodedError::new(ErrorCode::Aborted, "Aborted by the user."));
                 }
-                let mut entries = match fs::read_dir(dir) {
+                let mut entries = match dir.entries() {
                     Ok(e) => e.filter_map(std::result::Result::ok).collect::<Vec<_>>(),
                     Err(_) => {
                         lines.push(format!("{prefix}(unreadable)"));
@@ -599,8 +617,11 @@ fn run_fs(
                     }
                     if entry.file_type().is_ok_and(|t| t.is_dir()) {
                         lines.push(format!("{prefix}{name}/"));
+                        let Ok(child) = entry.open_dir() else {
+                            continue;
+                        };
                         walk(
-                            &entry.path(),
+                            &child,
                             &format!("{prefix}  "),
                             level + 1,
                             depth,
@@ -676,11 +697,12 @@ fn run_fs(
         }
         "write_file" | "edit_file" => {
             let display = string_arg(input, "path", None)?;
-            let absolute = paths::resolve_inside(workspace, display)?;
+            let files = WorkspaceFiles::open(workspace)?;
+            let path = files.path(display)?;
             let old = if name == "edit_file" {
-                Some(read_for_edit(&absolute, display)?)
+                Some(files.read_for_edit(&path, display)?)
             } else {
-                read_text(&absolute).ok()
+                files.read_text(&path, display, 2_000_000).ok()
             };
             let new = if name == "write_file" {
                 string_arg(input, "content", None)?.to_owned()
@@ -707,20 +729,7 @@ fn run_fs(
             if cancel.is_cancelled() {
                 return Err(CodedError::new(ErrorCode::Aborted, "Aborted by the user."));
             }
-            // Recheck immediately before mutation; the tools never intentionally escape the workspace.
-            paths::resolve_inside(workspace, display)?;
-            if let Some(parent) = absolute.parent() {
-                fs::create_dir_all(parent).map_err(|e| {
-                    CodedError::caused_by(
-                        ErrorCode::Tool,
-                        "Could not create parent directories.",
-                        e,
-                    )
-                })?;
-            }
-            fs::write(&absolute, &new).map_err(|e| {
-                CodedError::caused_by(ErrorCode::Tool, format!("Could not write {display}"), e)
-            })?;
+            files.write_text(&path, display, &new)?;
             let (_, difference, stat) = change(display, old.as_deref(), &new);
             let content = if name == "write_file" {
                 format!(
@@ -763,50 +772,6 @@ async fn grep(
             )));
         }
     };
-    let mut args = vec![
-        "--line-number".into(),
-        "--no-heading".into(),
-        "--color".into(),
-        "never".into(),
-        "--max-columns".into(),
-        "400".into(),
-        "--max-count".into(),
-        "20".into(),
-    ];
-    if !sensitive {
-        args.push("--ignore-case".into());
-    }
-    if let Some(glob) = input.get("glob").and_then(Value::as_str) {
-        args.extend(["-g".into(), glob.into()]);
-    }
-    args.extend(["--".into(), pattern.into()]);
-    let rg = shell::execute("rg", &args, &root, 20_000, 12 * 1024 * 1024, cancel).await?;
-    if rg.aborted {
-        return Err(CodedError::new(ErrorCode::Aborted, "Aborted by the user."));
-    }
-    if rg.code == Some(1) {
-        return Ok(ToolOutput::plain(format!("No matches for /{pattern}/.")));
-    }
-    if rg.code == Some(0) || !rg.stdout.is_empty() {
-        let lines: Vec<&str> = rg
-            .stdout
-            .trim()
-            .split('\n')
-            .filter(|l| !l.is_empty())
-            .collect();
-        if lines.is_empty() {
-            return Ok(ToolOutput::plain("No matches."));
-        }
-        let suffix = if lines.len() > max {
-            format!("\n… {} more matches.", lines.len() - max)
-        } else {
-            String::new()
-        };
-        return Ok(ToolOutput::meta(
-            lines[..lines.len().min(max)].join("\n") + &suffix,
-            json!({"count":lines.len()}),
-        ));
-    }
     let pattern = pattern.to_owned();
     let glob = input
         .get("glob")
@@ -815,6 +780,7 @@ async fn grep(
         .to_owned();
     let cancel = cancel.clone();
     tokio::task::spawn_blocking(move || {
+        let scoped = WorkspaceFiles::open(&root)?;
         let files = file_matches(&root, &glob, &root, &cancel)?;
         let mut results = Vec::new();
         let mut scanned = 0;
@@ -825,14 +791,10 @@ async fn grep(
             if results.len() >= max {
                 break;
             }
-            let absolute = paths::resolve_inside(&root, file)?;
-            if fs::metadata(&absolute)
-                .ok()
-                .is_none_or(|m| m.len() > 1_000_000)
-            {
+            let Ok(path) = scoped.path(file) else {
                 continue;
-            }
-            let Ok(content) = read_text(&absolute) else {
+            };
+            let Ok(content) = scoped.read_text(&path, file, 1_000_000) else {
                 continue;
             };
             scanned += 1;

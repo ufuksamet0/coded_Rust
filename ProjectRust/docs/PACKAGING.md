@@ -12,6 +12,44 @@ Packaging is implemented but distribution readiness is incomplete. Nothing has
 been published or uploaded. Run commands from `ProjectRust/`; Python 3.9 or newer
 is a development dependency. The application itself does not require Python.
 
+## Stage 01 distribution candidate gate
+
+The repository-root `.github/workflows/distribution-candidate.yml` is a
+candidate job, not a publication job. A manual run or an existing `v*` tag
+push runs candidate checks. The tag must exactly equal the locked Cargo SemVer
+prefixed with `v`; an invalid version stops before compiling packages. All
+hashes describe the final files collected in the candidate. Local ad-hoc
+macOS signing, Windows unsigned installers, and AppImage integrity checks are
+not production signing. The job's token is read-only; it creates no tags or
+GitHub Releases, and failed target jobs upload evidence, not distribution
+candidates. A successful target is not approval to distribute it.
+
+- Windows: the desktop executable installs as `CodedDesktop.exe` and the
+  CLI as `coded.exe`. Their previous names differed only by case and collided
+  on normal Windows directories. The verifier runs on a disposable Actions
+  runner, checks both installer payload hashes and the actual CLI entry point,
+  then verifies uninstall and isolated-data preservation. An old Electron
+  installer upgrade remains unverified.
+- macOS: the artifact/manifest retain full SemVer while
+  `CFBundleVersion` and `CFBundleShortVersionString` use the numeric core in
+  the local candidate. For a production signing lane, authorized maintainers
+  must allocate a monotonically increasing build version separately when
+  needed, verify Developer ID signatures of the app and any separately shipped
+  CLI, and verify the notarized/stapled artifact on a clean target. No
+  signing identity or notary service is selected here.
+- Linux: CI runs `--appimage-extract` on its own just-built AppImage in a
+  temporary directory without installing it. This checks the outer runtime
+  and extracted executable architecture, notice hashes, and launcher location.
+  Bundled native-library notice review, packaged desktop startup, and Linux
+  compatibility outside the tested runners are separate gates.
+
+Before public distribution, use a maintainer-authorized signing environment
+for Windows Authenticode (installer and relevant executables) or Apple
+Developer ID/notarization. Recompute the digest/manifest after final signing or
+stapling, verify signatures and final artifact SHA-256 on the target, and keep
+credential material out of logs, artifacts and source control. No release
+publication or production credentials are involved in this candidate workflow.
+
 ## Earlier platform/package checkpoint
 
 The table records the platform/package checkpoint. Current configuration/UI
@@ -81,13 +119,24 @@ recorded VCS revision and caches the text and URL/hash provenance in
 `packaging/licenses/`. It does not infer a missing copyright notice from package
 authors or copy an unrelated project's notice.
 
-The macOS dependency `dispatch 0.2.0` declares MIT but contains no license text
-in its archive or recorded repository revision
-`82d6c7a5b75dc0c71c3f46f87bb6c16a476f7748`. The upstream issue is
-[Missing MIT license text](https://github.com/SSheldon/rust-dispatch/issues/18).
-The collector fails before generating a misleadingly complete distribution.
-Resolve this through authoritative release-applicable notice text or a verified
-dependency replacement. No contact or issue comment was sent by this work.
+The unpatched macOS graph used `winit 0.30.13 → objc2-foundation 0.2.2
+(dispatch feature) → dispatch 0.2.0`. That old dispatch archive and its
+published VCS revision did not include the full MIT notice, and
+[the upstream report](https://github.com/SSheldon/rust-dispatch/issues/18)
+does not provide a release-applicable replacement. Do not use the Foundation
+notice for the omitted dispatch crate.
+
+The candidate takes a narrow replacement path: the checksum-verified
+`objc2-foundation 0.2.2` snapshot retains its original type and feature
+interfaces but routes its synchronous call to the already-used `dispatch2`.
+The vendor directory includes the exact Foundation license and provenance.
+The notice collector now treats selected non-workspace path dependencies as
+third party and requires their bundled notices. It remains fail-closed.
+This avoids a coordinated winit/glutin/AccessKit upgrade; it does not prove
+macOS migration or distribution until both locked macOS target trees exclude
+old dispatch, notices collect successfully, and native release and DMG
+verification pass. No licensing exception, new signature or publication is
+part of this change.
 
 Windows x64/ia32 notice collections cover 322 packages each; Linux x64 covers
 405 and arm64 covers 404. These are dependency notice counts, not feature or
@@ -128,10 +177,10 @@ distribution artifact.
 
 ## Platform CI
 
-`.github/workflows/rust-platforms.yml` is a manual workflow template inside
-ProjectRust. GitHub will not discover it there. Activating it requires a later
-repository-root workflow change; no original root files were changed and no CI
-run has been dispatched.
+`ProjectRust/.github/workflows/rust-platforms.yml` was a starter template
+outside GitHub's discovery directory. The root candidate workflow described
+above is the path relevant to this change. Distinguish workflow presence from
+an executed run and a verified release.
 
 The six original target combinations each run format/check/Clippy/tests/doc
 tests/release build, native CLI startup and packaging. Unix jobs run isolated
@@ -168,3 +217,19 @@ verifies the installed acknowledgement asset and exported text hashes against
 packaging/licenses/two-face-0.5.3+bat-0.27.0/sources.json. CLI also uses
 unicode-normalization 0.1.26 for Ink-compatible NFC wrapping. These collections
 do not close native-library, macOS dispatch, installer or runtime gates.
+
+## Candidate checksum verification
+
+Each packaging invocation also emits a per-target `Coded-<version>-<os>-<arch>.sha256`
+file covering the installer, standalone CLI, manifest, and both notice files.
+Keep these together in a target-specific directory. Before any distribution,
+verify the candidate with the same SemVer tag as its release:
+
+```sh
+python3 scripts/check_release.py dist/Coded-0.1.0-linux-x64.json --expected-tag v0.1.0
+```
+
+A checksum verifies integrity, not who published the files. Distribute the
+expected checksums through a trusted channel. macOS Developer ID/notarization,
+Windows signer verification, and Linux bundled native-license review are
+independent release gates; an unsigned local artifact is not a public release.

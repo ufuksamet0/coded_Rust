@@ -40,19 +40,19 @@ FunctionEnd
 
 Section "Coded" Main
   SetOutPath "$INSTDIR"
-  File /oname=Coded.exe "${BINARY_DIR}\coded-desktop.exe"
+  File /oname=CodedDesktop.exe "${BINARY_DIR}\coded-desktop.exe"
   File /oname=coded.exe "${BINARY_DIR}\coded.exe"
   File /oname=LICENSE.txt "${LICENSE_FILE}"
   File /oname=THIRD_PARTY_NOTICES.txt "${NOTICES_FILE}"
   File /oname=icon.ico "${ASSETS_DIR}\icon.ico"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
   CreateDirectory "$SMPROGRAMS\Coded"
-  CreateShortCut "$SMPROGRAMS\Coded\Coded.lnk" "$INSTDIR\Coded.exe"
+  CreateShortCut "$SMPROGRAMS\Coded\Coded.lnk" "$INSTDIR\CodedDesktop.exe"
   CreateShortCut "$SMPROGRAMS\Coded\Uninstall.lnk" "$INSTDIR\Uninstall.exe"
   WriteRegStr HKCU "Software\Coded" "Install_Dir" "$INSTDIR"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "DisplayName" "Coded"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "DisplayVersion" "${VERSION}"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "DisplayIcon" "$INSTDIR\Coded.exe"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "DisplayIcon" "$INSTDIR\CodedDesktop.exe"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "UninstallString" '$"$INSTDIR\Uninstall.exe$"'
   WriteRegDWORD HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "NoModify" 1
   WriteRegDWORD HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Coded" "NoRepair" 1
@@ -66,7 +66,7 @@ Section "Uninstall"
   Delete "$SMPROGRAMS\Coded\Coded.lnk"
   Delete "$SMPROGRAMS\Coded\Uninstall.lnk"
   RMDir "$SMPROGRAMS\Coded"
-  Delete "$INSTDIR\Coded.exe"
+  Delete "$INSTDIR\CodedDesktop.exe"
   Delete "$INSTDIR\coded.exe"
   Delete "$INSTDIR\LICENSE.txt"
   Delete "$INSTDIR\THIRD_PARTY_NOTICES.txt"
