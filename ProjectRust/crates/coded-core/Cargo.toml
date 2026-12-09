@@ -20,8 +20,8 @@ reqwest.workspace = true
 futures-util.workspace = true
 async-stream.workspace = true
 picomatch-rs = "=0.1.0"
-walkdir.workspace = true
 regress.workspace = true
+cap-std = "=4.0.3"
 
 [target.'cfg(unix)'.dependencies]
 nix = { workspace = true, features = ["feature"] }

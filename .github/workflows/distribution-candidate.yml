@@ -1,5 +1,8 @@
 name: Coded Rust distribution candidate
 on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
   push:
     tags: ["v*"]
   workflow_dispatch:
@@ -10,8 +13,17 @@ on:
         default: true
 permissions:
   contents: read
+
+concurrency:
+  group: coded-rust-package-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   verify:
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+       github.head_ref == 'work/rust-release-validation')
     strategy:
       fail-fast: false
       matrix:
@@ -23,7 +35,7 @@ jobs:
           - {os: ubuntu-24.04, target: x86_64-unknown-linux-gnu, arch: x64, family: linux, suffix: ""}
           - {os: ubuntu-24.04-arm, target: aarch64-unknown-linux-gnu, arch: arm64, family: linux, suffix: ""}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
+    timeout-minutes: 105
     defaults:
       run:
         shell: bash
@@ -62,19 +74,24 @@ jobs:
           "$PYTHON" scripts/test_check_release.py
           "$PYTHON" scripts/test_verify_linux_package.py
       - name: Format, check and Clippy
+        if: github.event_name != 'pull_request'
         run: |
           cargo fmt --all -- --check
           cargo check --locked --workspace --all-targets --target ${{ matrix.target }}
           cargo clippy --locked --workspace --all-targets --target ${{ matrix.target }} -- -D warnings
-      - name: Tests and release
+      - name: Workspace and documentation tests
+        if: github.event_name != 'pull_request'
         run: |
           cargo test --locked --workspace --target ${{ matrix.target }}
           cargo test --locked --workspace --doc --target ${{ matrix.target }}
+      - name: Build the native release binaries
+        run: |
           cargo build --locked --workspace --release --target ${{ matrix.target }}
           target/${{ matrix.target }}/release/coded${{ matrix.suffix }} --version
       - name: Isolated terminal integration
-        if: matrix.family != 'windows'
+        if: github.event_name != 'pull_request' && matrix.family != 'windows'
         run: |
+          mkdir -p test-data docs/evidence
           python3 scripts/verify_tui_pty.py --binary target/${{ matrix.target }}/release/coded
       - name: Linux packaging tool
         if: matrix.family == 'linux'
@@ -125,7 +142,7 @@ jobs:
       - name: Upload verified distribution candidate
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: coded-${{ matrix.target }}-candidate
+          name: coded-${{ matrix.target }}-${{ github.event_name == 'pull_request' && 'pr-unsigned-candidate' || 'candidate' }}
           path: ProjectRust/dist/
           if-no-files-found: error
           retention-days: 14

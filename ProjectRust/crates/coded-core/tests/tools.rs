@@ -244,3 +244,25 @@ async fn file_tools_require_an_existing_workspace_directory() {
         .expect_err("file root is rejected");
     assert_eq!(bad.code, coded_core::ErrorCode::Permission);
 }
+
+#[tokio::test]
+async fn scoped_replacement_publishes_complete_contents_and_removes_temporary_file() {
+    let root = tempfile::tempdir().expect("isolated workspace");
+    let parent = root.path().join("nested");
+    fs::create_dir(&parent).expect("parent");
+    let existing = parent.join("sample.txt");
+    fs::write(&existing, "first revision").expect("seed");
+    let new = "second revision\n".repeat(1000);
+    run(
+        "write_file",
+        json!({"path":"nested/sample.txt","content":new}),
+        root.path(),
+    )
+    .await
+    .expect("scoped atomic replacement");
+    assert_eq!(
+        fs::read_to_string(&existing).expect("complete revision"),
+        new
+    );
+    assert_eq!(fs::read_dir(parent).expect("directory").count(), 1);
+}

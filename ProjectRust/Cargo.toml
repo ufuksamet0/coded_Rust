@@ -1,6 +1,7 @@
 [workspace]
 members = ["crates/coded-core", "crates/coded-cli", "crates/coded-desktop"]
 resolver = "2"
+exclude = ["vendor/objc2-foundation-0.2.2"]
 
 [workspace.package]
 version = "0.1.0"
@@ -51,3 +52,7 @@ debug = 0
 incremental = false
 opt-level = 1
 strip = "none"
+
+# Preserve winit 0.30’s Foundation API while replacing legacy dispatch with dispatch2.
+[patch.crates-io]
+objc2-foundation = { path = "vendor/objc2-foundation-0.2.2" }

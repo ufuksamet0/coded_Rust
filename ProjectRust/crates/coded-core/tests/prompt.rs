@@ -91,8 +91,17 @@ async fn full_system_prompt_matches_original_project_context_cases() {
             case["expected"].as_str()
         }
         .expect("expected");
-        if normalize(actual, &workspace) != expected {
-            failures.push(case["name"].as_str().expect("name").to_owned());
+        let actual = normalize(actual, &workspace);
+        if actual != expected {
+            let line = actual
+                .split('\n')
+                .zip(expected.split('\n'))
+                .position(|(a, b)| a != b)
+                .map(|i| i + 1);
+            failures.push(format!(
+                "{} (first differing line: {line:?})",
+                case["name"].as_str().expect("name")
+            ));
         }
     }
     assert!(

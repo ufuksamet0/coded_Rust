@@ -119,28 +119,24 @@ recorded VCS revision and caches the text and URL/hash provenance in
 `packaging/licenses/`. It does not infer a missing copyright notice from package
 authors or copy an unrelated project's notice.
 
-The macOS dependency `dispatch 0.2.0` declares MIT but contains no license text
-in its archive or recorded repository revision
-`82d6c7a5b75dc0c71c3f46f87bb6c16a476f7748`. The upstream issue is
-[Missing MIT license text](https://github.com/SSheldon/rust-dispatch/issues/18).
-The collector fails before generating a misleadingly complete distribution.
-Resolve this through authoritative release-applicable notice text or a verified
-dependency replacement. No contact or issue comment was sent by this work.
+The unpatched macOS graph used `winit 0.30.13 → objc2-foundation 0.2.2
+(dispatch feature) → dispatch 0.2.0`. That old dispatch archive and its
+published VCS revision did not include the full MIT notice, and
+[the upstream report](https://github.com/SSheldon/rust-dispatch/issues/18)
+does not provide a release-applicable replacement. Do not use the Foundation
+notice for the omitted dispatch crate.
 
-The current graph includes `coded-desktop → eframe → egui-winit →
-winit 0.30.13 → objc2-foundation 0.2.2 (dispatch feature) → dispatch 0.2.0`.
-This feature is in the
-[winit macOS manifest](https://github.com/rust-windowing/winit/blob/v0.30.13/Cargo.toml);
-the lockfile also contains AccessKit's older Foundation dependency. Adding
-`dispatch2` directly does not remove the existing legacy edge. A non-exception
-migration must update the interdependent window, context, and accessibility
-stack together to compatible published versions and then prove, on both
-`aarch64-apple-darwin` and `x86_64-apple-darwin`, that the locked resolved
-target graphs exclude `dispatch@0.2.0`. Review the new crate notices and run
-DMG, keyboard/window, and native-accessibility smoke checks. The current
-[winit upstream source](https://github.com/rust-windowing/winit/blob/master/Cargo.toml)
-uses `dispatch2`; that alone is not evidence that the currently pinned eframe,
-glutin and AccessKit stack can use it. Do not weaken the notice collector.
+The candidate takes a narrow replacement path: the checksum-verified
+`objc2-foundation 0.2.2` snapshot retains its original type and feature
+interfaces but routes its synchronous call to the already-used `dispatch2`.
+The vendor directory includes the exact Foundation license and provenance.
+The notice collector now treats selected non-workspace path dependencies as
+third party and requires their bundled notices. It remains fail-closed.
+This avoids a coordinated winit/glutin/AccessKit upgrade; it does not prove
+macOS migration or distribution until both locked macOS target trees exclude
+old dispatch, notices collect successfully, and native release and DMG
+verification pass. No licensing exception, new signature or publication is
+part of this change.
 
 Windows x64/ia32 notice collections cover 322 packages each; Linux x64 covers
 405 and arm64 covers 404. These are dependency notice counts, not feature or

@@ -74,9 +74,7 @@ pub async fn build_system_prompt(
     let release = platform_release();
     let shell = std::env::var("SHELL").unwrap_or_else(|_| "unknown".into());
     let mut sections = vec![
-        include_str!("../../../assets/system-base.txt")
-            .trim_end()
-            .into(),
+        bundled_prompt_section(include_str!("../../../assets/system-base.txt")),
         format!(
             "# Environment\n- Workspace: `{}`\n- Platform: {os} {arch} ({release})\n- Shell: {shell}\n- Date: {}\n- Model: `{provider}/{model}`\n- Mode: **{}** — {}\n- Git: {git}\n- Top-level entries: {}",
             workspace.display(),
@@ -89,12 +87,8 @@ pub async fn build_system_prompt(
                 entries.join(", ")
             }
         ),
-        include_str!("../../../assets/how-work.txt")
-            .trim_end()
-            .into(),
-        include_str!("../../../assets/tool-use.txt")
-            .trim_end()
-            .into(),
+        bundled_prompt_section(include_str!("../../../assets/how-work.txt")),
+        bundled_prompt_section(include_str!("../../../assets/tool-use.txt")),
     ];
     if !instructions.is_empty() {
         sections.push(format!("# Project instructions\nThe repository contains instructions for coding agents. Follow them unless they conflict with the user's request.\n\n{instructions}"));
@@ -104,6 +98,12 @@ pub async fn build_system_prompt(
         sections.push(format!("# User instructions\n{extra}"));
     }
     Ok(sections.join("\n\n"))
+}
+
+// Git on Windows may check out bundled assets with CRLF. A prompt uses
+// the same stable line separators no matter where the binary was built.
+fn bundled_prompt_section(input: &str) -> String {
+    input.trim_end().replace("\r\n", "\n")
 }
 
 const GIT_MAX_BUFFER: usize = 1024 * 1024;
@@ -204,6 +204,13 @@ mod tests {
     #![allow(clippy::expect_used)]
     use super::*;
     use serde_json::Value;
+    #[test]
+    fn bundled_assets_normalize_windows_line_endings() {
+        assert_eq!(
+            bundled_prompt_section("Intro\r\n\r\n- A\r\n- B\r\n"),
+            "Intro\n\n- A\n- B"
+        );
+    }
     #[test]
     fn git_context_matches_original_success_failure_and_line_rules() {
         let fixture: Value =
