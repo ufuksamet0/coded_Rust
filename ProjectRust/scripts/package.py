@@ -86,6 +86,10 @@ def linux(args,source,output,stem,release):
     if platform.system()!='Linux': raise RuntimeError('AppImage dependency bundling must run on Linux')
     deploy=args.linuxdeploy or shutil.which('linuxdeploy')
     if not deploy: raise RuntimeError('Provide --linuxdeploy with the official architecture-matched linuxdeploy tool')
+    # Resolve before run() changes cwd to the AppImage staging directory.
+    deploy=Path(deploy).resolve(strict=True)
+    if not deploy.is_file() or not os.access(deploy,os.X_OK):
+        raise RuntimeError('linuxdeploy must be an executable file: '+str(deploy))
     with tempfile.TemporaryDirectory(prefix='.coded-appimage-',dir=output) as temporary:
         staging=Path(temporary);appdir=staging/'Coded.AppDir';(appdir/'usr/bin').mkdir(parents=True)
         executable(source/'coded-desktop',appdir/'usr/bin/coded-desktop')

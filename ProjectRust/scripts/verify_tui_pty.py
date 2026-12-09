@@ -110,8 +110,9 @@ with tempfile.TemporaryDirectory(prefix='coded-pty-', dir=ROOT/'test-data') as i
         send(b'\x1b')
         send(b'/usage\r');expect('Henüz token kullanılmadı.')
         send(b'stream fixture\r');expect('came through real local');expect('HTTP SSE.');expect('Hazır')
-        send(b'permission fixture\r');expect('Onay gerekli');expect('run_command')
-        send(b'y');expect('Native approved shell');expect('Hazır')
+        send(b'permission fixture\r');expect('Tehlikeli işlem');expect('run_command')
+        # Shell actions require a typed, one-shot confirmation.
+        send(b'evet\r');expect('Native approved shell');expect('Hazır')
         send(b'slow fixture\r');expect('Yazıyor')
         expect('tok/s')
         assert re.search(r'[1-9][0-9]* tok/s',screen.text()), 'Live output did not produce a positive measured rate'
@@ -132,7 +133,10 @@ with tempfile.TemporaryDirectory(prefix='coded-pty-', dir=ROOT/'test-data') as i
         saved=list((home/'sessions').rglob('*.json'))
         assert len(saved)==1, saved
         data=json.loads(saved[0].read_text())
-        assert any(m.get('role')=='tool' and 'Native approved shell' in str(m) for m in data['messages'])
+        shell_results=[m['result'] for m in data['messages']
+                       if m.get('role')=='tool' and m.get('result',{}).get('name')=='run_command']
+        assert len(shell_results)==1 and 'Native approved shell' in shell_results[0]['content']
+        assert shell_results[0]['metadata']['permissionAudit']['decision']=='approved-once'
         assert any(m.get('role')=='assistant' and 'local HTTP SSE' in m.get('content','') for m in data['messages']), 'Provider text was not preserved in the session'
         send(b'/clear\r');expect('Hazır')
         send(b'/sessions\r');expect('Oturumlar');expect('stream fixture')

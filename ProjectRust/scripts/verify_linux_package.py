@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import os
 from pathlib import Path
 import platform
 import subprocess
@@ -10,6 +11,10 @@ import tempfile
 
 from check_release import require_local_file, release_hashes, sha256
 from package import binary_arch
+
+
+def launcher_is_executable(path):
+    return os.access(path, os.X_OK)
 
 
 def verify(manifest):
@@ -28,7 +33,9 @@ def verify(manifest):
             check=True, timeout=120, stdout=subprocess.DEVNULL,
             stdin=subprocess.DEVNULL,
         )
-        root = Path(tmp) / "squashfs-root"
+        root = Path(tmp).resolve() / "squashfs-root"
+        if not root.is_dir() or root.is_symlink():
+            raise ValueError("AppImage did not extract to a local bundle directory")
         desktop = require_local_file(root / "usr/bin", "coded-desktop")
         if binary_arch(desktop) != record["arch"]:
             raise ValueError("AppImage payload has the wrong architecture")
@@ -43,6 +50,8 @@ def verify(manifest):
         launcher = root / "AppRun"
         if not launcher.is_file() or not launcher.resolve().is_relative_to(root):
             raise ValueError("AppImage launcher is missing or outside the bundle")
+        if not launcher_is_executable(launcher):
+            raise ValueError("AppImage launcher is not executable")
     return {
         "artifact": artifact.name,
         "extraction": "PASS",
