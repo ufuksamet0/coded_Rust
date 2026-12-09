@@ -90,13 +90,34 @@ async fn compare_fixture(portable: bool) {
     for case in fixture["cases"].as_array().expect("cases") {
         let mut input = case["input"].as_object().expect("input").clone();
         let workspace_text = workspace.to_string_lossy().replace('\\', "/");
-        if let Some(pattern) = input.get_mut("pattern") {
-            *pattern = json!(
-                pattern
-                    .as_str()
-                    .expect("pattern")
-                    .replace("<WORKSPACE>", &workspace_text)
+        let source_pattern = input["pattern"].as_str().expect("pattern").to_owned();
+        let windows_relative = if cfg!(windows) {
+            source_pattern.strip_prefix("<WORKSPACE>/")
+        } else {
+            None
+        };
+        if let Some(relative) = windows_relative {
+            // Windows accepts the directory separately, not in the pattern.
+            // Keep checking the denied rooted input and the portable result.
+            let mut rooted_input = input.clone();
+            rooted_input.insert(
+                "pattern".into(),
+                json!(source_pattern.replace("<WORKSPACE>", &workspace_text)),
             );
+            let rejected = registry
+                .run(
+                    "glob",
+                    rooted_input,
+                    workspace.clone(),
+                    CancellationToken::new(),
+                )
+                .await
+                .expect_err("Windows rooted glob pattern must be rejected");
+            assert_eq!(rejected.code, coded_core::ErrorCode::Permission);
+            input.insert("pattern".into(), json!(relative));
+        } else {
+            let pattern = source_pattern.replace("<WORKSPACE>", &workspace_text);
+            input.insert("pattern".into(), json!(pattern));
         }
         let result = registry
             .run("glob", input, workspace.clone(), CancellationToken::new())
@@ -115,9 +136,16 @@ async fn compare_fixture(portable: bool) {
         } else {
             case.get("expectedRust").unwrap_or(&case["expected"])
         };
-        if actual != *expected {
-            failures
-                .push(json!({"input":case["input"],"actual":actual,"expected":case["expected"]}));
+        let mut expected = expected.clone();
+        if windows_relative.is_some() {
+            let output = expected["content"]
+                .as_str()
+                .expect("expected content")
+                .replace("<WORKSPACE>/", "");
+            expected["content"] = json!(output);
+        }
+        if actual != expected {
+            failures.push(json!({"input":case["input"],"actual":actual,"expected":expected}));
         }
     }
     assert!(

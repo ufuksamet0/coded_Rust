@@ -36,15 +36,24 @@ def require_local_file(directory, name):
     return path
 
 
-def release_hashes(manifest_path, expected_tag=None):
-    if manifest_path.is_symlink():
-        raise ValueError("Refusing a symbolic-link manifest")
-    release = json.loads(manifest_path.read_text(encoding="utf-8"))
-    version = release.get("version")
+def require_version(version, expected_tag=None):
     if not isinstance(version, str) or not VERSION.fullmatch(version):
         raise ValueError("Invalid release version")
     if expected_tag is not None and expected_tag != "v" + version:
         raise ValueError("Release tag does not match the package version")
+    return version
+
+
+def numeric_version(version):
+    """Native bundle/install metadata cannot carry SemVer suffixes."""
+    return re.split(r"[-+]", require_version(version), maxsplit=1)[0]
+
+
+def release_hashes(manifest_path, expected_tag=None):
+    if manifest_path.is_symlink():
+        raise ValueError("Refusing a symbolic-link manifest")
+    release = json.loads(manifest_path.read_text(encoding="utf-8"))
+    require_version(release.get("version"), expected_tag)
     directory = manifest_path.parent
     pairs = {}
     occupied_names = {name.casefold() for name in (*SUPPORT_FILES, manifest_path.name)}

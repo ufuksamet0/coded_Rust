@@ -92,13 +92,19 @@ pub fn resolve_inside_with_home(workspace: &Path, input: &str, home: &Path) -> R
             ),
         ));
     }
-    let real_root = real_ancestor(&root).map_err(|e| {
+    let real_root = std::fs::canonicalize(&root).map_err(|e| {
         CodedError::caused_by(
             ErrorCode::Permission,
-            "Could not inspect workspace path safely.",
+            "Could not inspect workspace directory safely.",
             e,
         )
     })?;
+    if !std::fs::metadata(&real_root).is_ok_and(|m| m.is_dir()) {
+        return Err(CodedError::new(
+            ErrorCode::Permission,
+            "Workspace must be an existing directory.",
+        ));
+    }
     let real_target = real_ancestor(&target).map_err(|e| {
         CodedError::caused_by(
             ErrorCode::Permission,

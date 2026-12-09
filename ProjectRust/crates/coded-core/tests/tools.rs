@@ -223,3 +223,24 @@ async fn shell_timeout_and_cancellation_stop_process_groups() {
         .expect("cancel");
     assert!(stopped.aborted);
 }
+
+#[tokio::test]
+async fn file_tools_require_an_existing_workspace_directory() {
+    let dir = tempfile::tempdir().expect("isolated test directory");
+    let missing = dir.path().join("missing-workspace");
+    let bad = run(
+        "write_file",
+        json!({"path":"note.txt","content":"sample"}),
+        &missing,
+    )
+    .await
+    .expect_err("missing root is rejected");
+    assert_eq!(bad.code, coded_core::ErrorCode::Permission);
+    assert!(!missing.exists());
+    let file = dir.path().join("not-a-directory");
+    fs::write(&file, "sample").expect("fixture");
+    let bad = run("list_dir", json!({}), &file)
+        .await
+        .expect_err("file root is rejected");
+    assert_eq!(bad.code, coded_core::ErrorCode::Permission);
+}

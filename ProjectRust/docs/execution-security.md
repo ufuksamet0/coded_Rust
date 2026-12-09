@@ -4,6 +4,18 @@ Status: source review of baseline `0c1c66f`; proposed controls below are not
 claims about current runtime enforcement. Applies to model-requested
 `run_command` across CLI, TUI and desktop. OS-user permissions still apply.
 
+The Stage 01 change now requires an interactive one-shot approval for every
+model-requested raw shell command across all frontends. Mode denial and project
+denial still win; project allow lists, session approval, `--yes`, and global
+automatic approval do not grant raw shell. The request must have a bounded,
+single-line command and a valid workspace-relative starting-directory
+preview before it can be approved. A session-wide choice in existing clients
+is treated as an allow-once for raw shell. Tool results include a
+`permissionAudit` object with decision, scope and risk, without duplicating
+command contents or output. Existing conversation storage is unchanged and is
+not a security log or secret sanitizer. These controls **do not** sandbox the
+shell or prove atomic filesystem containment.
+
 ## What must be protected
 
 - The selected workspace and unrelated files, especially credentials and user

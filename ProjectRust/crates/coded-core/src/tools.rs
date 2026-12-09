@@ -326,14 +326,25 @@ fn preview(name: &str, input: &JsonObject, workspace: &Path) -> Result<ToolPrevi
         _ => name.into(),
     });
     if name == "run_command" {
-        let cwd = input.get("cwd").and_then(Value::as_str).unwrap_or(".");
-        if cwd != "." {
-            p.reason = Some(format!(
-                "in {}",
-                paths::relative_display(workspace, &paths::resolve_inside(workspace, cwd)?)
+        let command = string_arg(input, "command", None)?.trim();
+        if command.is_empty() || command.len() > 16 * 1024 || command.chars().any(char::is_control)
+        {
+            return Err(CodedError::tool(
+                "Use a non-empty, single-line shell command (at most 16 KiB).",
             ));
         }
-        p.warning = dangerous_warning(input.get("command").and_then(Value::as_str).unwrap_or(""));
+        let cwd = input
+            .get("cwd")
+            .and_then(Value::as_str)
+            .filter(|s| !s.is_empty())
+            .unwrap_or(".");
+        p.reason = Some(format!(
+            "in {}",
+            paths::relative_display(workspace, &paths::resolve_inside(workspace, cwd)?)
+        ));
+        p.warning = Some(dangerous_warning(command).unwrap_or_else(|| {
+            "This shell command runs with your OS permissions. Approval applies only to this request.".into()
+        }));
     }
     Ok(p)
 }

@@ -1258,7 +1258,9 @@ impl CodedApp {
                         if ui.button("Allow Once").clicked() {
                             answer = Some(PermissionAnswer::Allow);
                         }
-                        if ui.button("Always Allow").clicked() {
+                        if request.category != coded_core::types::PermissionCategory::Shell
+                            && ui.button("Always Allow").clicked()
+                        {
                             answer = Some(PermissionAnswer::Always);
                         }
                     });
@@ -1919,7 +1921,7 @@ mod accessibility_tests {
     }
 
     #[test]
-    fn permission_dialog_exposes_all_decisions_in_named_modal() {
+    fn shell_permission_dialog_only_offers_one_shot_approval() {
         let (_dir, ctx, mut app) = isolated_app();
         let names = dialog_labels(&mut app, &ctx, "Permission Required", |app| {
             let (answer, _receiver) = tokio::sync::oneshot::channel();
@@ -1936,17 +1938,12 @@ mod accessibility_tests {
                 answer,
             });
         });
-        for label in [
-            "Permission Required",
-            "run_command",
-            "Deny",
-            "Allow Once",
-            "Always Allow",
-        ] {
+        for label in ["Permission Required", "run_command", "Deny", "Allow Once"] {
             assert!(
                 names.iter().any(|name| name == label),
                 "missing {label}: {names:?}"
             );
         }
+        assert!(!names.iter().any(|name| name == "Always Allow"));
     }
 }

@@ -82,12 +82,24 @@ jobs:
         if: matrix.family != 'linux'
         run: '"$PYTHON" scripts/smoke_gui.py --binary "target/$TARGET/release/coded-desktop$SUFFIX" --output "ci-evidence/gui.png"'
       - name: Upload test evidence
+        id: upload_evidence
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: coded-rust-ci-${{ matrix.target }}
           path: ProjectRust/ci-evidence/
           if-no-files-found: warn
+          retention-days: 14
+
+      - name: Retry evidence upload
+        if: ${{ always() && steps.upload_evidence.outcome == 'failure' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: coded-rust-ci-${{ matrix.target }}
+          path: ProjectRust/ci-evidence/
+          if-no-files-found: warn
+          overwrite: true
           retention-days: 14
 
   gate:

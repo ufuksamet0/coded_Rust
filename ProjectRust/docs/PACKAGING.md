@@ -12,6 +12,44 @@ Packaging is implemented but distribution readiness is incomplete. Nothing has
 been published or uploaded. Run commands from `ProjectRust/`; Python 3.9 or newer
 is a development dependency. The application itself does not require Python.
 
+## Stage 01 distribution candidate gate
+
+The repository-root `.github/workflows/distribution-candidate.yml` is a
+candidate job, not a publication job. A manual run or an existing `v*` tag
+push runs candidate checks. The tag must exactly equal the locked Cargo SemVer
+prefixed with `v`; an invalid version stops before compiling packages. All
+hashes describe the final files collected in the candidate. Local ad-hoc
+macOS signing, Windows unsigned installers, and AppImage integrity checks are
+not production signing. The job's token is read-only; it creates no tags or
+GitHub Releases, and failed target jobs upload evidence, not distribution
+candidates. A successful target is not approval to distribute it.
+
+- Windows: the desktop executable installs as `CodedDesktop.exe` and the
+  CLI as `coded.exe`. Their previous names differed only by case and collided
+  on normal Windows directories. The verifier runs on a disposable Actions
+  runner, checks both installer payload hashes and the actual CLI entry point,
+  then verifies uninstall and isolated-data preservation. An old Electron
+  installer upgrade remains unverified.
+- macOS: the artifact/manifest retain full SemVer while
+  `CFBundleVersion` and `CFBundleShortVersionString` use the numeric core in
+  the local candidate. For a production signing lane, authorized maintainers
+  must allocate a monotonically increasing build version separately when
+  needed, verify Developer ID signatures of the app and any separately shipped
+  CLI, and verify the notarized/stapled artifact on a clean target. No
+  signing identity or notary service is selected here.
+- Linux: CI runs `--appimage-extract` on its own just-built AppImage in a
+  temporary directory without installing it. This checks the outer runtime
+  and extracted executable architecture, notice hashes, and launcher location.
+  Bundled native-library notice review, packaged desktop startup, and Linux
+  compatibility outside the tested runners are separate gates.
+
+Before public distribution, use a maintainer-authorized signing environment
+for Windows Authenticode (installer and relevant executables) or Apple
+Developer ID/notarization. Recompute the digest/manifest after final signing or
+stapling, verify signatures and final artifact SHA-256 on the target, and keep
+credential material out of logs, artifacts and source control. No release
+publication or production credentials are involved in this candidate workflow.
+
 ## Earlier platform/package checkpoint
 
 The table records the platform/package checkpoint. Current configuration/UI
@@ -89,6 +127,21 @@ The collector fails before generating a misleadingly complete distribution.
 Resolve this through authoritative release-applicable notice text or a verified
 dependency replacement. No contact or issue comment was sent by this work.
 
+The current graph includes `coded-desktop → eframe → egui-winit →
+winit 0.30.13 → objc2-foundation 0.2.2 (dispatch feature) → dispatch 0.2.0`.
+This feature is in the
+[winit macOS manifest](https://github.com/rust-windowing/winit/blob/v0.30.13/Cargo.toml);
+the lockfile also contains AccessKit's older Foundation dependency. Adding
+`dispatch2` directly does not remove the existing legacy edge. A non-exception
+migration must update the interdependent window, context, and accessibility
+stack together to compatible published versions and then prove, on both
+`aarch64-apple-darwin` and `x86_64-apple-darwin`, that the locked resolved
+target graphs exclude `dispatch@0.2.0`. Review the new crate notices and run
+DMG, keyboard/window, and native-accessibility smoke checks. The current
+[winit upstream source](https://github.com/rust-windowing/winit/blob/master/Cargo.toml)
+uses `dispatch2`; that alone is not evidence that the currently pinned eframe,
+glutin and AccessKit stack can use it. Do not weaken the notice collector.
+
 Windows x64/ia32 notice collections cover 322 packages each; Linux x64 covers
 405 and arm64 covers 404. These are dependency notice counts, not feature or
 platform test results. Linux native libraries bundled by linuxdeploy still need
@@ -128,10 +181,10 @@ distribution artifact.
 
 ## Platform CI
 
-`.github/workflows/rust-platforms.yml` is a manual workflow template inside
-ProjectRust. GitHub will not discover it there. Activating it requires a later
-repository-root workflow change; no original root files were changed and no CI
-run has been dispatched.
+`ProjectRust/.github/workflows/rust-platforms.yml` was a starter template
+outside GitHub's discovery directory. The root candidate workflow described
+above is the path relevant to this change. Distinguish workflow presence from
+an executed run and a verified release.
 
 The six original target combinations each run format/check/Clippy/tests/doc
 tests/release build, native CLI startup and packaging. Unix jobs run isolated

@@ -6,7 +6,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from check_release import checksum_path, release_hashes
+from check_release import checksum_path, numeric_version, release_hashes, require_version
 
 
 class ReleaseManifestTest(unittest.TestCase):
@@ -46,6 +46,13 @@ class ReleaseManifestTest(unittest.TestCase):
         self.write_manifest()
         with self.assertRaisesRegex(ValueError, "filename"):
             release_hashes(self.path)
+
+    def test_prerelease_version_stays_in_tag_not_native_metadata(self):
+        version = "1.2.3-beta.2+build.4"
+        self.assertEqual(require_version(version, "v" + version), version)
+        self.assertEqual(numeric_version(version), "1.2.3")
+        with self.assertRaisesRegex(ValueError, "tag"):
+            require_version(version, "v1.2.3")
 
     def test_invalid_versions_are_rejected(self):
         for version in ("01.2.3", "1.2.3-01", "1.2", "v1.2.3"):

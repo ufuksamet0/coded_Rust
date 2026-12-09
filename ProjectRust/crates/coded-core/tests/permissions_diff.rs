@@ -113,7 +113,7 @@ fn approval_memory_reset_and_mode_updates() {
         Authorization::NeedsApproval
     );
     assert!(
-        matches!(engine.decide("run_command",Category::Shell,false),Authorization::Denied(ref s) if s.contains("--yes"))
+        matches!(engine.decide("run_command",Category::Shell,false),Authorization::Denied(ref s) if s.contains("per-command approval"))
     );
     assert_eq!(
         engine.answer("run_command", PermissionAnswer::Allow),
@@ -126,7 +126,7 @@ fn approval_memory_reset_and_mode_updates() {
     engine.answer("run_command", PermissionAnswer::Always);
     assert_eq!(
         engine.decide("run_command", Category::Shell, true),
-        Authorization::Allowed
+        Authorization::NeedsApproval
     );
     build.permissions.shell = PermissionPolicy::Deny;
     engine.update_mode(build.clone());
@@ -156,4 +156,27 @@ fn custom_modes_replace_existing_ids_and_keep_original_defaults() {
         modes::get_mode(&cfg, "unknown").expect("fallback").name,
         "Custom Build"
     );
+}
+
+#[test]
+fn shell_keeps_per_command_approval_with_broad_flags() {
+    let cfg = config::defaults().expect("config");
+    let build = modes::get_mode(&cfg, "build").expect("mode");
+    let engine = PermissionEngine::new(
+        build,
+        config::PermissionRules {
+            allow: vec!["shell".into(), "run_command".into()],
+            deny: vec![],
+        },
+        true,
+        true,
+    );
+    assert_eq!(
+        engine.decide("run_command", Category::Shell, true),
+        Authorization::NeedsApproval
+    );
+    assert!(matches!(
+        engine.decide("run_command", Category::Shell, false),
+        Authorization::Denied(_)
+    ));
 }

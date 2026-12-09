@@ -316,9 +316,20 @@ impl Agent {
                 text::utf16_slice(raw.as_str().unwrap_or(""), 0, 500)
             ));
         }
+        let shell = tool.category == crate::types::PermissionCategory::Shell;
         let mut decision =
             self.permissions
                 .decide(&call.name, tool.category, self.options.confirm.is_some());
+        let mut approval = "policy-denied";
+        let audit = |mut result: ToolResult, decision: &str| {
+            if shell {
+                result.metadata.get_or_insert_with(Default::default).insert(
+                    "permissionAudit".into(),
+                    json!({"category":"shell","risk":"os-shell","scope":"once","decision":decision}),
+                );
+            }
+            result
+        };
         if decision == Authorization::NeedsApproval {
             let preview = self
                 .tools
@@ -326,6 +337,15 @@ impl Agent {
                 .await;
             let (summary, diff, reason, warning) = match preview {
                 Ok(p) => (p.summary, p.diff, p.reason, p.warning),
+                Err(_) if shell => {
+                    return audit(
+                        error(
+                            "Shell command refused: a valid, safe-to-display preview is required."
+                                .into(),
+                        ),
+                        "preview-denied",
+                    );
+                }
                 Err(_) => (
                     format!("{} {}", call.name, json!(call.input)),
                     None,
@@ -344,19 +364,32 @@ impl Agent {
                     warning,
                 };
                 let answer = tokio::select! {_=cancel.cancelled()=>PermissionAnswer::Deny,answer=confirm.confirm(request)=>answer};
+                approval = if answer == PermissionAnswer::Deny {
+                    "user-denied"
+                } else {
+                    "approved-once"
+                };
+                let answer = if shell && answer == PermissionAnswer::Always {
+                    PermissionAnswer::Allow
+                } else {
+                    answer
+                };
                 decision = self.permissions.answer(&call.name, answer);
             }
         }
         if let Authorization::Denied(reason) = decision {
-            return error(format!(
-                "Permission denied: {reason}. Do not retry the same action; adapt or ask the user."
-            ));
+            return audit(
+                error(format!(
+                    "Permission denied: {reason}. Do not retry the same action; adapt or ask the user."
+                )),
+                approval,
+            );
         }
         if decision != Authorization::Allowed {
             return error("Permission denied: not allowed. Do not retry the same action; adapt or ask the user.".into());
         }
         let start = Instant::now();
-        match self
+        let result = match self
             .tools
             .run(
                 &call.name,
@@ -388,7 +421,8 @@ impl Agent {
                 error("Aborted by the user.".into())
             }
             Err(failure) => error(format!("{} failed: {}", call.name, failure.message)),
-        }
+        };
+        audit(result, approval)
     }
 }
 
